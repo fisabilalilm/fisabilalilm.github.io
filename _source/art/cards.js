@@ -1,0 +1,23 @@
+// Draws the course art (960x540) and the share pictures (1200x630) into site_assets. Run: node _source/art/cards.js [slug ...]
+const {chromium}=require('playwright'),fs=require('fs'),path=require('path');const A=path.resolve(__dirname,'../site_assets'),C=path.resolve(__dirname,'../content');
+const site=JSON.parse(fs.readFileSync(C+'/site.json')),font=fs.readFileSync(A+'/fonts.css','utf8').replace(/url\(\/assets\/fonts\/([^)]+)\)/g,(m,f)=>`url(data:font/woff2;base64,${fs.readFileSync(A+'/fonts/'+f).toString('base64')})`);
+const logo='data:image/png;base64,'+fs.readFileSync(A+'/logo-512.png').toString('base64');
+const P=(f,a,b,n)=>{let s='';for(let i=0;i<=n;i++){const t=a+(b-a)*i/n,[x,y]=f(t);s+=(i?'L':'M')+x.toFixed(1)+' '+y.toFixed(1)}return s};
+const ART={
+ // a closed curve that winds three times around a fixed point: the winding number, Lecture 1
+ topology:()=>{const c=P(t=>{const r=150+58*Math.cos(4*t/3+0.4);return[480+1.45*r*Math.cos(t),270+r*Math.sin(t)]},0,6*Math.PI,900);
+  return `<path d="${c}" fill="none" stroke="#2bb3c0" stroke-width="18" opacity=".18"/><path d="${c}" fill="none" stroke="#5fd6df" stroke-width="5"/><circle cx="480" cy="270" r="26" fill="#f2b84b" opacity=".25"/><circle cx="480" cy="270" r="12" fill="#f2b84b"/>`},
+ // the first levels of the harmonic oscillator, each wave drawn at its own energy
+ quantum:()=>{const H=[x=>1,x=>2*x,x=>4*x*x-2,x=>8*x**3-12*x],N=n=>1/Math.sqrt(2**n*[1,1,2,6][n]);let s=`<path d="${P(x=>[480+92*x,480-46*x*x],-3.05,3.05,200)}" fill="none" stroke="#f2b84b" stroke-width="5"/>`;
+  for(let n=0;n<4;n++){const y=480-46*(2*n+1),w=Math.sqrt(2*n+1);s+=`<line x1="${480-92*w}" x2="${480+92*w}" y1="${y}" y2="${y}" stroke="#7486ad" stroke-width="2"/><path d="${P(x=>[480+92*x,y-50*N(n)*H[n](x)*Math.exp(-x*x/2)],-4,4,300)}" fill="none" stroke="#5fd6df" stroke-width="4.5"/>`}return s}};
+const page=(w,h,inner)=>`<html><head><style>${font}*{margin:0;box-sizing:border-box}body{width:${w}px;height:${h}px;background:radial-gradient(circle at 50% 45%,#17264f,#0a1330 75%);color:#fff;overflow:hidden}</style></head><body>${inner}</body></html>`;
+const svg=(k,st)=>`<svg viewBox="0 0 960 540" style="${st}">${ART[k]()}</svg>`;
+(async()=>{const b=await chromium.launch(),p=await b.newPage();const shot=async(w,h,html,f,o)=>{await p.setViewportSize({width:w,height:h});await p.setContent(html);await p.evaluate(()=>document.fonts.ready);await p.screenshot({path:f,...o})};
+ const extra=process.argv.slice(2).map(f=>JSON.parse(fs.readFileSync(f))),courses=site.courses.concat(extra);const card=(l,art,kick,title,sub)=>{const ar=l==='ar';return page(1200,630,`<div dir="${ar?'rtl':'ltr'}" style="position:absolute;inset:0;font-family:${ar?'Tajawal':'Inter,Tajawal'};padding:64px 70px;display:flex;flex-direction:column;justify-content:space-between">
+  ${art?svg(art,`position:absolute;${ar?'left:-85px':'right:-85px'};top:120px;width:700px;opacity:.95`):`<img src="${logo}" style="position:absolute;${ar?'left:80px':'right:80px'};top:135px;width:360px;border-radius:50%">`}
+  <div style="display:flex;align-items:center;gap:18px;font-weight:800;font-size:34px;position:relative">${art?`<img src="${logo}" width="72" height="72" style="border-radius:50%">`:''}${site['name_'+l]}</div>
+  <div style="position:relative;max-width:${art?600:620}px"><div style="color:#f2b84b;font-weight:700;font-size:32px;margin-bottom:14px">${kick}</div><div style="font-weight:800;font-size:${title.length>34?56:66}px;line-height:1.25;text-wrap:balance">${title}</div></div>
+  <div style="font-size:28px;color:#cdd7ec;position:relative">${sub}</div></div>`)};
+ for(const l of ['ar','en']){const ar=l==='ar';await shot(1200,630,card(l,null,ar?'مقرّرات، وأفلام، ومقاطع قصيرة':'Courses, films and short videos',site['tagline_'+l],'fisabilalilm.com'),`${A}/share-${l}.jpg`,{type:'jpeg',quality:84});
+  for(const c of courses){const d=c.inline||JSON.parse(fs.readFileSync(C+'/'+c.data));await shot(1200,630,card(l,c.slug,c['count_'+l],d.title[l],`fisabilalilm.com/${c.slug}`),`${c.out||A}/share-${c.slug}-${l}.jpg`,{type:'jpeg',quality:84})}}
+ for(const c of courses)await shot(960,540,page(960,540,svg(c.slug,'width:960px;height:540px')),`/tmp/art-${c.slug}.png`,{});await b.close()})();
