@@ -1,0 +1,317 @@
+{
+ "title": {
+  "ar": "مقدّمة في ميكانيكا الكمّ",
+  "en": "Introduction to quantum mechanics"
+ },
+ "lectures": 37,
+ "every_lecture": {
+  "ar": "مقرّر كامل مصوّر: 37 درسًا في نحو 29 ساعة، من الدالّة الموجيّة إلى ذرّة الهيدروجين واللفّ المغزلي والإحصاء الكمّيّ.",
+  "en": "A complete recorded course: 37 lessons, about 29 hours, from the wave function to the hydrogen atom, spin and quantum statistics."
+ },
+ "units": [
+  {
+   "ar": "الدالّة الموجيّة",
+   "en": "The wave function",
+   "lectures": [
+    {
+     "lecture": 1,
+     "id": "DJlYOvRy-RY",
+     "seconds": 965,
+     "title_ar": "مقدّمة المقرّر",
+     "title_en": "Preface"
+    },
+    {
+     "lecture": 2,
+     "id": "fkkvfiOVWJQ",
+     "seconds": 560,
+     "title_ar": "المعادلة الموجيّة",
+     "title_en": "The wave equation"
+    },
+    {
+     "lecture": 3,
+     "id": "Uzi9DGkZlDk",
+     "seconds": 1558,
+     "title_ar": "التفسير الإحصائي",
+     "title_en": "The statistical interpretation"
+    },
+    {
+     "lecture": 4,
+     "id": "7P7h0ATrPkM",
+     "seconds": 1902,
+     "title_ar": "الاحتمالات: المتغيّرات المنفصلة",
+     "title_en": "Probability: discrete variables"
+    },
+    {
+     "lecture": 5,
+     "id": "-n5-1hTNo-o",
+     "seconds": 995,
+     "title_ar": "الاحتمالات: المتغيّرات المتّصلة",
+     "title_en": "Probability: continuous variables"
+    },
+    {
+     "lecture": 6,
+     "id": "xNpE8tLcEfY",
+     "seconds": 2092,
+     "title_ar": "معايرة الدالّة الموجيّة",
+     "title_en": "Normalization"
+    },
+    {
+     "lecture": 7,
+     "id": "k8mmgmrPZMo",
+     "seconds": 2133,
+     "title_ar": "الزخم (كمّيّة الحركة)",
+     "title_en": "Momentum"
+    },
+    {
+     "lecture": 8,
+     "id": "B9ivLRYhH3E",
+     "seconds": 779,
+     "title_ar": "مبدأ عدم اليقين",
+     "title_en": "The uncertainty principle"
+    },
+    {
+     "lecture": 9,
+     "id": "6-v98Ovh90Y",
+     "seconds": 2773,
+     "title_ar": "حلّ مسائل الفصل الأوّل",
+     "title_en": "Problem set, chapter 1"
+    }
+   ]
+  },
+  {
+   "ar": "معادلة شرودنغر المستقلّة عن الزمن",
+   "en": "The time-independent Schrödinger equation",
+   "lectures": [
+    {
+     "lecture": 10,
+     "id": "GE0z0Tf0eOM",
+     "seconds": 4345,
+     "title_ar": "الحالات المستقرّة",
+     "title_en": "Stationary states"
+    },
+    {
+     "lecture": 11,
+     "id": "ztwy6q-Geoc",
+     "seconds": 3955,
+     "title_ar": "بئر الجهد اللانهائية",
+     "title_en": "The infinite square well"
+    },
+    {
+     "lecture": 12,
+     "id": "RnjK82kKOdQ",
+     "seconds": 6174,
+     "title_ar": "المتذبذب التوافقي: الطريقة الجبرية",
+     "title_en": "The harmonic oscillator: algebraic method"
+    },
+    {
+     "lecture": 13,
+     "id": "NTAbQhO4UI8",
+     "seconds": 3748,
+     "title_ar": "المتذبذب التوافقي: الطريقة التحليلية",
+     "title_en": "The harmonic oscillator: analytic method"
+    },
+    {
+     "lecture": 14,
+     "id": "UvLTHSLb6CU",
+     "seconds": 3691,
+     "title_ar": "الجسيم الحرّ",
+     "title_en": "The free particle"
+    },
+    {
+     "lecture": 15,
+     "id": "-WYGHDAEBx8",
+     "seconds": 4639,
+     "title_ar": "جهد دالّة دلتا",
+     "title_en": "The delta-function potential"
+    },
+    {
+     "lecture": 16,
+     "id": "LUW2vViMVrY",
+     "seconds": 2362,
+     "title_ar": "بئر الجهد المحدودة",
+     "title_en": "The finite square well"
+    }
+   ]
+  },
+  {
+   "ar": "الصياغة الرياضية",
+   "en": "The formalism",
+   "lectures": [
+    {
+     "lecture": 17,
+     "id": "Btzn-alukWI",
+     "seconds": 1753,
+     "title_ar": "فضاء هلبرت",
+     "title_en": "Hilbert space"
+    },
+    {
+     "lecture": 18,
+     "id": "L9JvDKXsn88",
+     "seconds": 1756,
+     "title_ar": "الكمّيّات المرصودة",
+     "title_en": "Observables"
+    },
+    {
+     "lecture": 19,
+     "id": "5SLFrQTFryE",
+     "seconds": 2540,
+     "title_ar": "الدوالّ الذاتية لمؤثّر هرميتي",
+     "title_en": "Eigenfunctions of a Hermitian operator"
+    },
+    {
+     "lecture": 20,
+     "id": "xIm-tUbulD0",
+     "seconds": 1668,
+     "title_ar": "التفسير الإحصائي المعمّم",
+     "title_en": "The generalized statistical interpretation"
+    },
+    {
+     "lecture": 21,
+     "id": "WX_biR0PRaw",
+     "seconds": 3183,
+     "title_ar": "مبدأ عدم اليقين المعمّم",
+     "title_en": "The generalized uncertainty principle"
+    },
+    {
+     "lecture": 22,
+     "id": "GAgX1U5gAIM",
+     "seconds": 1825,
+     "title_ar": "عدم اليقين بين الطاقة والزمن",
+     "title_en": "The energy-time uncertainty principle"
+    },
+    {
+     "lecture": 23,
+     "id": "H729hU8Kk0Y",
+     "seconds": 2023,
+     "title_ar": "ترميز ديراك",
+     "title_en": "Dirac notation",
+     "date": "2019-09-16T07:28:48+00:00"
+    }
+   ]
+  },
+  {
+   "ar": "ميكانيكا الكمّ في ثلاثة أبعاد",
+   "en": "Quantum mechanics in three dimensions",
+   "lectures": [
+    {
+     "lecture": 24,
+     "id": "kjLUoH7_gI0",
+     "seconds": 3656,
+     "title_ar": "معادلة شرودنغر في الإحداثيات الكروية",
+     "title_en": "The Schrödinger equation in spherical coordinates",
+     "date": "2019-09-17T08:14:37+00:00"
+    },
+    {
+     "lecture": 25,
+     "id": "4PtzrG_wnrc",
+     "seconds": 2834,
+     "title_ar": "ذرّة الهيدروجين",
+     "title_en": "The hydrogen atom",
+     "date": "2019-09-17T08:44:12+00:00"
+    },
+    {
+     "lecture": 26,
+     "id": "LL1GWwoUYIM",
+     "seconds": 423,
+     "title_ar": "طيف ذرّة الهيدروجين",
+     "title_en": "The spectrum of hydrogen",
+     "date": "2019-09-19T06:55:27+00:00"
+    },
+    {
+     "lecture": 27,
+     "id": "pj25aGJCNz8",
+     "seconds": 4354,
+     "title_ar": "الزخم الزاوي",
+     "title_en": "Angular momentum",
+     "date": "2019-09-19T07:14:06+00:00"
+    },
+    {
+     "lecture": 28,
+     "id": "VKCoZyMVl-8",
+     "seconds": 3217,
+     "title_ar": "اللفّ المغزلي",
+     "title_en": "Spin",
+     "date": "2019-09-22T08:31:17+00:00"
+    },
+    {
+     "lecture": 29,
+     "id": "9r5Qju2ic9U",
+     "seconds": 3684,
+     "title_ar": "الإلكترون في مجال مغناطيسي",
+     "title_en": "Electron in a magnetic field",
+     "date": "2019-09-22T08:58:49+00:00"
+    },
+    {
+     "lecture": 30,
+     "id": "C2X0tzYF2ww",
+     "seconds": 3634,
+     "title_ar": "جمع الزخم الزاوي",
+     "title_en": "Addition of angular momentum",
+     "date": "2019-09-23T08:48:13+00:00"
+    }
+   ]
+  },
+  {
+   "ar": "الجسيمات المتطابقة",
+   "en": "Identical particles",
+   "lectures": [
+    {
+     "lecture": 31,
+     "id": "caVU7Hy3Czg",
+     "seconds": 2951,
+     "title_ar": "أنظمة الجسيمين",
+     "title_en": "Two-particle systems",
+     "date": "2019-09-23T09:11:34+00:00"
+    },
+    {
+     "lecture": 32,
+     "id": "JTgRjB_muz4",
+     "seconds": 2271,
+     "title_ar": "قوى التبادل",
+     "title_en": "Exchange forces",
+     "date": "2019-09-25T08:41:47+00:00"
+    },
+    {
+     "lecture": 33,
+     "id": "d9dBXJEhDvI",
+     "seconds": 3986,
+     "title_ar": "الذرّات",
+     "title_en": "Atoms",
+     "date": "2019-09-25T10:21:44+00:00"
+    },
+    {
+     "lecture": 34,
+     "id": "d1y1enuK0ZA",
+     "seconds": 5775,
+     "title_ar": "الأجسام الصلبة",
+     "title_en": "Solids",
+     "date": "2019-09-26T08:04:57+00:00"
+    },
+    {
+     "lecture": 35,
+     "id": "lfAr-hyiQNc",
+     "seconds": 2040,
+     "title_ar": "الميكانيكا الإحصائية الكمّيّة",
+     "title_en": "Quantum statistical mechanics",
+     "date": "2019-09-26T08:27:59+00:00"
+    },
+    {
+     "lecture": 36,
+     "id": "rvYZC1VLsj0",
+     "seconds": 3421,
+     "title_ar": "الميكانيكا الإحصائية الكمّيّة: الحالة العامّة",
+     "title_en": "Quantum statistical mechanics: the general case",
+     "date": "2019-09-29T15:36:10+00:00"
+    },
+    {
+     "lecture": 37,
+     "id": "5AIsicgN4a8",
+     "seconds": 4294,
+     "title_ar": "التوزيع الأكثر احتمالًا",
+     "title_en": "The most probable configuration",
+     "date": "2019-09-30T07:09:14+00:00"
+    }
+   ]
+  }
+ ]
+}

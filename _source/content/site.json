@@ -99,6 +99,23 @@
    "desc_ar": "مقرّر (كورس) جامعيّ مجّانيّ بالعربية في فيزياء المادة الطوبولوجية: 32 محاضرة من الصفر، من عدد اللفّ وطور بيري إلى العوازل الطوبولوجية، مع البراهين وبرامج المحاكاة والمسائل المحلولة.",
    "desc_en": "A free university course in Arabic on topological matter: 32 lectures from zero, from winding numbers and the Berry phase to topological insulators, with proofs, simulation code and solved problems.",
    "workload": "PT16H"
+  },
+  {
+   "slug": "quantum",
+   "kind": "lessons",
+   "data": "quantum.json",
+   "playlist": "PLAgzdZjelZa52NdnW8hYCPP6m6U62cPi-",
+   "short_ar": "ميكانيكا الكمّ",
+   "short_en": "Quantum mechanics",
+   "count_ar": "مقرّر كامل، 37 درسًا",
+   "count_en": "Complete course, 37 lessons",
+   "rhythm_ar": "كلّ الدروس متاحة الآن",
+   "rhythm_en": "All lessons are available now",
+   "seo_ar": "كورس كامل مجّانيّ بالعربية",
+   "seo_en": "full free course in Arabic",
+   "desc_ar": "كورس كامل مجّانيّ في ميكانيكا الكمّ بالعربية: 37 درسًا في نحو 29 ساعة، من الدالّة الموجيّة وبئر الجهد والمتذبذب التوافقي إلى ذرّة الهيدروجين واللفّ المغزلي.",
+   "desc_en": "A complete free quantum mechanics course in Arabic: 37 lessons, about 29 hours, from the wave function, square wells and the harmonic oscillator to the hydrogen atom and spin.",
+   "workload": "PT29H"
   }
  ]
 }
