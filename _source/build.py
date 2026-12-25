@@ -101,7 +101,7 @@ def player(i, title, tall=False):
     return f'<iframe id="ytplayer" class="player{" tall" if tall else ""}" data-video="{i}" src="https://www.youtube-nocookie.com/embed/{i}?rel=0" title="{E(title)}" allowfullscreen allow="autoplay; encrypted-media; picture-in-picture; fullscreen"></iframe>'
 def actions(title): return f'<p class="actions"><a class="btn" href="{SUB}" rel="noopener">{T("اشترك في القناة", "Subscribe")}</a><button class="btn ghost" type="button" data-share="{E(title)}">{T("شارك الصفحة", "Share this page")}</button></p>'
 def video_ld(i, name, text, thumb, day, seconds=None, clips=None, url=""):
-    d = {"@type": "VideoObject", "name": name, "description": text, "thumbnailUrl": [thumb], "uploadDate": day, "embedUrl": f"https://www.youtube.com/embed/{i}", "inLanguage": "ar", "publisher": {"@type": "Organization", "name": SITE["name_ar"], "url": URL + "/"}}
+    d = {"@type": "VideoObject", "name": name, "description": text, "thumbnailUrl": [thumb], **({"uploadDate": day} if day else {}), "embedUrl": f"https://www.youtube.com/embed/{i}", "inLanguage": "ar", "publisher": {"@type": "Organization", "name": SITE["name_ar"], "url": URL + "/"}}
     if seconds: d["duration"] = f"PT{int(round(seconds))}S"
     if clips and seconds:
         ends = [c["t"] for c in clips[1:]] + [seconds]
@@ -150,15 +150,16 @@ def lecture(c, n, d, live):
     INDEX.append({"u": path, "x": 1, "ka": f"{c['short_ar']}، المحاضرة {n}", "ke": f"{c['short_en']}, Lecture {n}", "ar": d["title"]["ar"], "en": d["title"]["en"], "sa": d["question"]["ar"], "se": d["question"]["en"],
         "b": " ".join(d["summary"]["ar"] + d["summary"]["en"] + [x[k] for x in d["results"] + d["chapters"] for k in ("ar", "en")] + [x["text"] for k in ("ar", "en") for x in (tr or {}).get(k, [])])})
 
+term = lambda x: f'<small lang="en"><bdi>\x01{E(x["title_en"])}\x02\x03</bdi></small>'      # Arabic page only
 def lesson(c, u, x, total):
     n, i, path = x["lecture"], x["id"], f"/{c['slug']}/{x['lecture']}/"; ct = c["data"]["title"]
     way = [HOME, (f"/{c['slug']}/", c["short_ar"], c["short_en"]), (None, f"الدرس {n} من {total}", f"Lesson {n} of {total}")]
     pn = "".join(f'<a href="/{c["slug"]}/{k}/">{T(a, e)}</a>' for k, a, e in ((n - 1, "الدرس السابق", "Previous lesson"), (n + 1, "الدرس التالي", "Next lesson")) if 1 <= k <= total)
-    rest = "".join(f'<li>{"<div aria-current=true>" if y is x else f'<a href="/{c["slug"]}/{y["lecture"]}/">'}<span class="n">{y["lecture"]}</span><span><b>{T(y["title_ar"], y["title_en"])}</b></span><em dir="ltr">{clock(y["seconds"])}</em>{"</div>" if y is x else "</a>"}</li>' for y in u["lectures"])
-    body = head(x["title_ar"], x["title_en"], f'<p class="lec-q">{T(f"{ct["ar"]}، {u["ar"]}", f"{ct["en"]}, {u["en"]}")}</p>', crumbs(*way)) + f'<section class="block"><div class="wrap narrow">{player(i, x["title_ar"])}{actions(x["title_ar"])}<div class="pn">{pn}</div><div class="panel unit"><h2>{T(u["ar"], u["en"])}</h2><ul class="lectures">{rest}</ul></div></div></section>'
+    rest = "".join(f'<li>{"<div aria-current=true>" if y is x else f'<a href="/{c["slug"]}/{y["lecture"]}/">'}<span class="n">{y["lecture"]}</span><span><b>{T(y["title_ar"], y["title_en"])}</b>{term(y)}</span><em dir="ltr">{clock(y["seconds"])}</em>{"</div>" if y is x else "</a>"}</li>' for y in u["lectures"])
+    body = head(x["title_ar"], x["title_en"], f'<p class="lec-q">{T(f"{x["title_en"]}، {u["ar"]}", u["en"])}</p>', crumbs(*way)) + f'<section class="block"><div class="wrap narrow">{player(i, x["title_ar"])}{actions(x["title_ar"])}<div class="pn">{pn}</div><div class="panel unit"><h2>{T(u["ar"], u["en"])}</h2><ul class="lectures">{rest}</ul></div></div></section>'
     desc = (f"{x['title_ar']}. الدرس {n} من {total} في مقرّر {ct['ar']}، شرح مجّانيّ كامل بالعربية. {u['ar']}.", f"{x['title_en']}. Lesson {n} of {total} of {ct['en']}, taught in Arabic, free. {u['en']}.")
-    vid = video_ld(i, f"{x['title_ar']} | {ct['ar']}", desc[0], f"https://i.ytimg.com/vi/{i}/hqdefault.jpg", x["date"], x["seconds"])
-    add(path, (f"{x['title_ar']} | {c['short_ar']}، الدرس {n}", f"{x['title_en']} | {c['short_en']} in Arabic, Lesson {n}"), desc, body, "course", (f"/assets/share-{c['slug']}-ar.jpg", f"/assets/share-{c['slug']}-en.jpg", 1200, 630), lambda lang: [vid, crumb_ld(lang, way)], vid)
+    vid = video_ld(i, f"{x['title_ar']} | {ct['ar']}", desc[0], f"https://i.ytimg.com/vi/{i}/hqdefault.jpg", x.get("date"), x["seconds"])
+    add(path, (f"{x['title_ar']} | {c['short_ar']}، الدرس {n}", f"{x['title_en']} | {c['short_en']} in Arabic, Lesson {n}"), desc, body, "course", (f"/assets/share-{c['slug']}-ar.jpg", f"/assets/share-{c['slug']}-en.jpg", 1200, 630), lambda lang: ([vid] if x.get("date") else []) + [crumb_ld(lang, way)], vid)
     INDEX.append({"u": path, "x": 1, "ka": f"{c['short_ar']}، الدرس {n}", "ke": f"{c['short_en']}, Lesson {n}", "ar": x["title_ar"], "en": x["title_en"], "sa": u["ar"], "se": u["en"], "b": ct["ar"] + " " + ct["en"]})
 
 def course(c):
@@ -174,7 +175,7 @@ def course(c):
         rows = ""
         for x in u["lectures"]:
             n = x["lecture"]
-            if c["kind"] == "lessons": lesson(c, u, x, total); rows += f'<li><a href="/{slug}/{n}/"><span class="n">{n}</span><span><b>{T(x["title_ar"], x["title_en"])}</b></span><em dir="ltr">{clock(x["seconds"])}</em></a></li>'; continue
+            if c["kind"] == "lessons": lesson(c, u, x, total); rows += f'<li><a href="/{slug}/{n}/"><span class="n">{n}</span><span><b>{T(x["title_ar"], x["title_en"])}</b>{term(x)}</span><em dir="ltr">{clock(x["seconds"])}</em></a></li>'; continue
             inner = f'<span class="n">{n}</span><span><b>{T(x["title_ar"], x["title_en"])}</b><small>{T(x["question_ar"], x["question_en"])}</small></span>'
             rows += f'<li><a href="/{slug}/{n}/">{inner}</a></li>' if n in L else f'<li><div>{inner}<em>{T("قريبًا", "Coming")}</em></div></li>'
             if n not in L: INDEX.append({"u": f"/{slug}/", "x": 1, "ka": f"{c['short_ar']}، المحاضرة {n} (قريبًا)", "ke": f"{c['short_en']}, Lecture {n} (coming)", "ar": x["title_ar"], "en": x["title_en"], "sa": x["question_ar"], "se": x["question_en"], "b": u["ar"] + " " + u["en"]})
@@ -253,7 +254,7 @@ def main():
             main_part = re.sub(r"<section class=\"block\">(?:(?!<section).)*(?:المزيد من|More from|تعلّم من الصفر).*", "", doc[doc.index("<main"):doc.index("</main>")], flags=re.S)
             h = hashlib.md5((doc[:doc.index("<meta property")] + main_part).encode()).hexdigest()[:12]; old = seen.get(u, {}); mod[u] = old if old.get("h") == h else {"h": h, "d": f"{NOW:%Y-%m-%d}"}
             v = p["video"] if lang == "ar" else None
-            vx = f"<video:video><video:thumbnail_loc>{X(v['thumbnailUrl'][0])}</video:thumbnail_loc><video:title>{X(v['name'])}</video:title><video:description>{X(v['description'][:2000])}</video:description><video:player_loc>{X(v['embedUrl'])}</video:player_loc>" + (f"<video:duration>{v['duration'][2:-1]}</video:duration>" if v.get("duration") else "") + f"<video:publication_date>{v['uploadDate']}</video:publication_date></video:video>" if v else ""
+            vx = f"<video:video><video:thumbnail_loc>{X(v['thumbnailUrl'][0])}</video:thumbnail_loc><video:title>{X(v['name'])}</video:title><video:description>{X(v['description'][:2000])}</video:description><video:player_loc>{X(v['embedUrl'])}</video:player_loc>" + (f"<video:duration>{v['duration'][2:-1]}</video:duration>" if v.get("duration") else "") + (f"<video:publication_date>{v['uploadDate']}</video:publication_date>" if v.get("uploadDate") else "") + "</video:video>" if v else ""
             urls += f"<url><loc>{URL}{u}</loc><lastmod>{mod[u]['d']}</lastmod>{vx}</url>\n"
     json.dump(mod, open(f"{HERE}/lastmod.json", "w"), indent=0, sort_keys=True)
     write("search-index.json", json.dumps(INDEX, ensure_ascii=False))
