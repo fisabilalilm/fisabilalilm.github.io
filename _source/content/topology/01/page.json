@@ -1,0 +1,189 @@
+{
+ "course": {
+  "ar": "المادة الطوبولوجية: من الصفر إلى حدود البحث",
+  "en": "Topological matter: from zero to the edge of research"
+ },
+ "lecture": 1,
+ "title": {
+  "ar": "العدد الذي لا يخطئ",
+  "en": "The number that does not err"
+ },
+ "question": {
+  "ar": "لماذا تعطي الشريحة الملوّثة العدد نفسه في كلّ مختبر؟",
+  "en": "Why does a dirty chip give the same number in every laboratory?"
+ },
+ "needs": {
+  "ar": "التفاضل والتكامل، والأعداد المركّبة",
+  "en": "Calculus and complex numbers"
+ },
+ "summary": {
+  "ar": [
+   "في ليلة من فبراير 1980، ثبت قلم في مختبر في غرونوبل عند عدد واحد، ولم تستطع الشوائب أن تحرّكه. من أين يأتي عدد لا يخطئ في مادة مليئة بالعيوب؟",
+   "هذه المحاضرة الأولى من مقرّر كامل في المادة الطوبولوجية (topological matter)، من الصفر إلى أبحاث اليوم، بالعربية الفصحى، مع البراهين والمحاكاة. نبني فيها عدد اللفّ (winding number) من أوّله، ونبرهن أنّه عدد صحيح دائمًا، وأنّ الشوائب لا تغيّره ما بقيت الفجوة (gap) مفتوحة، ثمّ نراه حيًّا في حلقة من موصل فائق (superconductor)."
+  ],
+  "en": [
+   "One night in February 1980 a pen in a laboratory in Grenoble stopped at one number, and no impurity could move it. Where does a number that cannot err come from, in a material full of defects?",
+   "This is the first lecture of a full course on topological matter, from zero to current research, in standard Arabic with English captions, with proofs and simulations. We build the winding number from the beginning, prove that it is always an integer and that impurities cannot change it as long as the gap stays open, and then see it alive in a ring of superconductor."
+  ]
+ },
+ "results": [
+  {
+   "ar": "الإغلاق يصنع العدد الصحيح: كلّ منحنى مغلق لا يمرّ بالصفر يلفّ حوله عددًا صحيحًا من المرّات",
+   "en": "Closing makes the integer: a closed curve that does not pass through zero winds round it a whole number of times"
+  },
+  {
+   "ar": "الفجوة تحمي العدد: لا يغيّره أيّ تشويه ما دام المنحنى لا يلمس الصفر",
+   "en": "The gap protects the integer: no deformation changes it as long as the curve does not touch zero"
+  },
+  {
+   "ar": "حيث يجب أن يتغيّر العدد، تنغلق الفجوة: إن اختلف العدد بين الداخل والخارج فبينهما صفر",
+   "en": "Where the integer has to change, the gap closes: if the number differs between inside and outside, there is a zero in between"
+  },
+  {
+   "ar": "الفيض المغناطيسيّ في حلقة من موصل فائق يأتي بدرجات مقدار كلّ منها h/2e",
+   "en": "The magnetic flux in a superconducting ring comes in steps of h/2e"
+  }
+ ],
+ "video": {
+  "youtube_id": "ghoQ218LOqw",
+  "premiere": "2027-01-04T18:00:00Z",
+  "title_ar": "لماذا تعطي الشريحة الملوّثة عددًا لا يخطئ أبدًا؟ | المادة الطوبولوجية، المحاضرة 1",
+  "title_en": "Why does a dirty chip never get this number wrong? | Topological Matter, Lecture 1 (in Arabic)",
+  "language": "ar",
+  "duration_s": 1747.6
+ },
+ "chapters": [
+  {
+   "t": 0,
+   "ar": "اللغز",
+   "en": "The puzzle"
+  },
+  {
+   "t": 267,
+   "ar": "من أين يأتي العدد الصحيح؟",
+   "en": "Where does the integer come from?"
+  },
+  {
+   "t": 654,
+   "ar": "لماذا لا تغيّره الشوائب؟",
+   "en": "Why can impurities not change it?"
+  },
+  {
+   "t": 883,
+   "ar": "كيف يتغيّر العدد؟",
+   "en": "How does the number change?"
+  },
+  {
+   "t": 1103,
+   "ar": "العدد يفرض وجود الصفر",
+   "en": "The number forces a zero to exist"
+  },
+  {
+   "t": 1294,
+   "ar": "عدد صحيح في قطعة معدن",
+   "en": "An integer in a piece of metal"
+  },
+  {
+   "t": 1535,
+   "ar": "السبّورة كلّها",
+   "en": "The whole board"
+  }
+ ],
+ "files": [
+  {
+   "kind": "notes",
+   "name": "L01_notes.pdf",
+   "bytes": 445574,
+   "ar": "النصّ الكامل مع البراهين، والأشكال، وستّ مسائل مع حلولها، والمراجع",
+   "en": "Full text with proofs, figures, six problems with solutions, references"
+  },
+  {
+   "kind": "code",
+   "name": "L01_code.zip",
+   "bytes": 2066427,
+   "ar": "محاكاة شبكة إلكترونات في مجال مغناطيسيّ (معادلة شرودنغر)، وحلقة موصل فائق (معادلة غينزبورغ ولانداو)، ورسم كلّ الأشكال",
+   "en": "Simulation of a lattice of electrons in a magnetic field (Schrödinger equation), of a superconducting ring (Ginzburg-Landau equation), and all figures"
+  },
+  {
+   "kind": "cover",
+   "name": "L01_cover.jpg",
+   "bytes": 518221
+  },
+  {
+   "kind": "captions_ar",
+   "name": "L01_ar.srt",
+   "bytes": 41772
+  },
+  {
+   "kind": "captions_en",
+   "name": "L01_en.srt",
+   "bytes": 37677
+  }
+ ],
+ "references": [
+  {
+   "text": "K. von Klitzing, 25 Years of Quantum Hall Effect (QHE): A Personal View on the Discovery, Physics and Applications of this Quantum Effect, Séminaire Poincaré (2004). The night of 4 to 5 February 1980.",
+   "url": null
+  },
+  {
+   "text": "K. v. Klitzing, G. Dorda, M. Pepper, Phys. Rev. Lett. 45, 494 (1980). doi:10.1103/PhysRevLett.45.494",
+   "url": "https://doi.org/10.1103/PhysRevLett.45.494"
+  },
+  {
+   "text": "K. von Klitzing, The Quantized Hall Effect, Nobel Lecture, 9 December 1985; p. 316 and Fig. 10, p. 327. nobelprize.org",
+   "url": "https://www.nobelprize.org/prizes/physics/1985/klitzing/lecture/"
+  },
+  {
+   "text": "R. Ribeiro-Palau et al., Nat. Nanotechnol. 10, 965 (2015), arXiv:1504.06511",
+   "url": "https://arxiv.org/abs/1504.06511"
+  },
+  {
+   "text": "S. Basu, D. J. Velleman, On Gauss's first proof of the fundamental theorem of algebra, arXiv:1704.06585",
+   "url": "https://arxiv.org/abs/1704.06585"
+  },
+  {
+   "text": "B. S. Deaver, W. M. Fairbank, Phys. Rev. Lett. 7, 43 (1961). doi:10.1103/PhysRevLett.7.43",
+   "url": "https://doi.org/10.1103/PhysRevLett.7.43"
+  },
+  {
+   "text": "R. Doll, M. Näbauer, Phys. Rev. Lett. 7, 51 (1961). doi:10.1103/PhysRevLett.7.51",
+   "url": "https://doi.org/10.1103/PhysRevLett.7.51"
+  },
+  {
+   "text": "J. File, R. G. Mills, Phys. Rev. Lett. 10, 93 (1963), Table I. doi:10.1103/PhysRevLett.10.93",
+   "url": "https://doi.org/10.1103/PhysRevLett.10.93"
+  },
+  {
+   "text": "J. S. Langer, V. Ambegaokar, Phys. Rev. 164, 498 (1967); see also W. A. Little, Phys. Rev. 156, 396 (1967).",
+   "url": null
+  },
+  {
+   "text": "L. Kramer, W. Zimmermann, Physica D 16, 221 (1985).",
+   "url": null
+  },
+  {
+   "text": "L. S. Tuckerman, D. Barkley, Physica D 46, 57 (1990).",
+   "url": null
+  },
+  {
+   "text": "Yang et al., arXiv:2611.34069 (2026), Fig. 3d.",
+   "url": "https://arxiv.org/abs/2611.34069"
+  },
+  {
+   "text": "C. Kittel, Introduction to Solid State Physics, 8th ed. (Wiley, 2005), chapter 10.",
+   "url": null
+  },
+  {
+   "text": "M. Tinkham, Introduction to Superconductivity, 2nd ed. (McGraw–Hill, 1996), chapters 1, 4 and 8.",
+   "url": null
+  },
+  {
+   "text": "T. Needham, Visual Complex Analysis (Oxford, 1997), chapter 7: Winding Numbers and Topology. The best second reading for steps 1 to 4.",
+   "url": null
+  },
+  {
+   "text": "N. D. Mermin, The topological theory of defects in ordered media, Rev. Mod. Phys. 51, 591 (1979). For step 4 and for Lecture 2.",
+   "url": null
+  }
+ ]
+}

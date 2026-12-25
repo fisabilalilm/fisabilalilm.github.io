@@ -1,0 +1,21 @@
+{
+  "domain": "fisabilalilm.com",
+  "name_ar": "في سبيل العلم", "name_en": "Fi Sabil al-Ilm",
+  "youtube": "https://www.youtube.com/@FiSabilAlIlm",
+  "tagline_ar": "علوم بالعربية، من الفكرة الأولى إلى أبحاث اليوم",
+  "tagline_en": "Science in Arabic, from the first idea to today's research",
+  "lede_ar": "مقرّر جامعيّ كامل، وأفلام علمية، ومقاطع قصيرة، في مكان واحد. كلّها مجّانية.",
+  "lede_en": "A full university course, science films and short videos in one place. All free.",
+  "shows": [
+    {"slug":"ziad","kind":"films","playlist":"PLHinac8Wcb0c","ar":"أفلام زياد وبرغي","en":"Ziad and Burghi films"},
+    {"slug":"yaqzan","kind":"films","playlist":"PLFwFXryPosZ8","ar":"ملفات يقظان","en":"Yaqzan's Files"},
+    {"slug":"impossible","kind":"films","playlist":"PLWSAZeGOQxHk","ar":"كان مستحيلًا","en":"It Was Impossible"},
+    {"slug":"proton","kind":"shorts","playlist":"PLCmiENOvXX7k","ar":"بروتون وإلكترون","en":"Proton and Electron"},
+    {"slug":"danger","kind":"shorts","playlist":"PLeX2jepSDxo0","ar":"فيزياء الخطر","en":"Physics of Danger"},
+    {"slug":"happened","kind":"shorts","playlist":"PLHns94X9EATY","ar":"حصل فعلاً","en":"It Really Happened"},
+    {"slug":"see","kind":"shorts","playlist":"PLHiwn0NwVOn0","ar":"شوف بعينك","en":"See It Yourself"},
+    {"slug":"lab","kind":"shorts","playlist":"PLZmGRAsv5hEk","ar":"طازة من المعمل","en":"Fresh from the Lab"},
+    {"slug":"puzzles","kind":"shorts","playlist":"PLR3LbTAPETls","ar":"ألغاز","en":"Puzzles"},
+    {"slug":"build","kind":"shorts","playlist":"PLDZ491KZPG6U","ar":"كيف تبني؟","en":"How Do You Build It?"}
+  ]
+}
