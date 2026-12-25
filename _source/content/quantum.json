@@ -5,7 +5,7 @@
  },
  "lectures": 37,
  "every_lecture": {
-  "ar": "مقرّر كامل مصوّر: 37 درسًا في نحو 29 ساعة، من الدالّة الموجيّة إلى ذرّة الهيدروجين والسبين والإحصاء الكمّيّ.",
+  "ar": "مقرّر كامل مصوّر: 37 درسًا في نحو 29 ساعة، من الدالّة الموجيّة إلى ذرّة الهيدروجين واللفّ المغزلي والإحصاء الكمّيّ.",
   "en": "A complete recorded course: 37 lessons, about 29 hours, from the wave function to the hydrogen atom, spin and quantum statistics."
  },
  "units": [
@@ -229,7 +229,7 @@
      "lecture": 28,
      "id": "VKCoZyMVl-8",
      "seconds": 3217,
-     "title_ar": "السبين (اللفّ المغزلي)",
+     "title_ar": "اللفّ المغزلي",
      "title_en": "Spin",
      "date": "2019-09-22T08:31:17+00:00"
     },
