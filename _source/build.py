@@ -128,9 +128,9 @@ def main():
         rows = ""
         for x in u["lectures"]:
             n = x["lecture"]; has = n in L
-            inner = f'<span class="n">{n}</span><span><b>{AR(x["title_ar"])}</b><small>{T(x["question_ar"], x["question_en"])}</small></span>'
+            inner = f'<span class="n">{n}</span><span><b>{T(x["title_ar"], x["title_en"])}</b><small>{T(x["question_ar"], x["question_en"])}</small></span>'
             rows += f'<li><a href="/topology/{n}/">{inner}</a></li>' if has else f'<li><div>{inner}<em>{T("قريبًا", "Coming")}</em></div></li>'
-            if not has: index.append({"u": "/topology/", "ka": f"المحاضرة {n} (قريبًا)", "ke": f"Lecture {n} (coming)", "ar": x["title_ar"], "en": x["title_ar"], "sa": x["question_ar"], "se": x["question_en"], "b": u["ar"] + " " + u["en"]})
+            if not has: index.append({"u": "/topology/", "ka": f"المحاضرة {n} (قريبًا)", "ke": f"Lecture {n} (coming)", "ar": x["title_ar"], "en": x["title_en"], "sa": x["question_ar"], "se": x["question_en"], "b": u["ar"] + " " + u["en"]})
         units += f'<div class="panel unit"><h3>{T(u["ar"], u["en"])}</h3><ul class="lectures">{rows}</ul></div>'
     ct = COURSE["title"]; newest = "".join(lcard(n, L[n][1], len(L) == 1) for n in sorted(L, reverse=True)[:3])
     body = head(ct["ar"], ct["en"], f'<p class="lede">{T(COURSE["every_lecture"]["ar"], COURSE["every_lecture"]["en"])}</p><p class="kv">{T("محاضرة جديدة كلّ اثنين وأربعاء، بدءًا من 4 يناير 2027", "A new lecture every Monday and Wednesday, from 4 January 2027")}</p>', crumbs(HOME, (None, T("المقرّر", "Course"))))
