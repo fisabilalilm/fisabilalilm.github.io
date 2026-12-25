@@ -1,0 +1,299 @@
+{
+ "about": "English names for the website, so that people who search in English find the Arabic pages. videos: one line per video, 'en' = the title in English, 'terms' = the standard English names (2 to 4, most important first). topology: the standard names of each lecture.",
+ "videos": {
+  "0DnUv3u8Zj0": {
+   "en": "Why do you sneeze when you look at the Sun?",
+   "terms": ["photic sneeze reflex", "ACHOO syndrome"]
+  },
+  "1XRGkKXyz8o": {
+   "en": "Why does the door handle shock you in winter?",
+   "terms": ["static electricity", "electrostatic discharge", "dry air"]
+  },
+  "1oU8arj5KU4": {
+   "en": "What if you never slept again?",
+   "terms": ["sleep deprivation", "Randy Gardner experiment"]
+  },
+  "4MgaOK1VyzA": {
+   "en": "Try not to yawn during this video",
+   "terms": ["contagious yawning"]
+  },
+  "5ETZ6blfSUQ": {
+   "en": "The Moon moves away from us every year",
+   "terms": ["lunar recession", "Earth-Moon distance", "tides"]
+  },
+  "5WxG6_-G7dk": {
+   "en": "Three days alive in a sunken ship",
+   "terms": ["Harrison Okene", "shipwreck survival", "air pocket"]
+  },
+  "60VtT-L9Jcs": {
+   "en": "The sound that set out more than a billion years ago",
+   "terms": ["gravitational waves", "LIGO", "black hole merger"]
+  },
+  "7e961BrgaKc": {
+   "en": "A city at the bottom of the sea, built by a thief",
+   "terms": ["hydrothermal vents", "black smokers", "scaly-foot snail", "deep sea"]
+  },
+  "8RAAYHhbPL4": {
+   "en": "Two teams dug towards each other under the sea. Did they meet?",
+   "terms": ["Channel Tunnel", "tunnel engineering", "surveying"]
+  },
+  "AGFSuqQDdaU": {
+   "en": "Why does a healing wound itch?",
+   "terms": ["wound healing", "itching"]
+  },
+  "BEX_TRbHg48": {
+   "en": "How long would it take to drive to the Moon?",
+   "terms": ["Earth-Moon distance"]
+  },
+  "BMARaxbB1ns": {
+   "en": "Seventeen camels and an impossible will",
+   "terms": ["17 camels problem", "fractions", "math puzzle"]
+  },
+  "BppybSiQNug": {
+   "en": "Why did Newton put a needle beside his eye?",
+   "terms": ["Isaac Newton", "prism", "visible spectrum", "light and color"]
+  },
+  "CT8P4JrCb88": {
+   "en": "Nine days lost in the Sahara",
+   "terms": ["Mauro Prosperi", "Marathon des Sables", "desert survival"]
+  },
+  "C_VkwJlT5rw": {
+   "en": "If you were as small as an ant and fell ten floors, would you get hurt?",
+   "terms": ["terminal velocity", "air resistance", "square-cube law"]
+  },
+  "Cab6V89iKHE": {
+   "en": "Why do your fingers wrinkle in water?",
+   "terms": ["finger wrinkling", "vasoconstriction"]
+  },
+  "DLDSl8CQrl0": {
+   "en": "Is Van Gogh's painting a real sky?",
+   "terms": ["Van Gogh", "night sky", "astronomy"]
+  },
+  "DwB0ezylgQE": {
+   "en": "Who took a photograph in the dark?",
+   "terms": ["radioactivity", "Henri Becquerel", "Marie Curie", "uranium"]
+  },
+  "E3rVv4abkSI": {
+   "en": "Lost at sea and thirsty: should you drink the water?",
+   "terms": ["seawater", "dehydration", "osmosis"]
+  },
+  "HHsC4O8oK_M": {
+   "en": "What is above your head at the deepest point of the ocean?",
+   "terms": ["Mariana Trench", "Challenger Deep", "water pressure"]
+  },
+  "HPur4C3o-K8": {
+   "en": "Fallen into icy water: don't swim in the first minute",
+   "terms": ["cold water shock", "cold shock response", "hypothermia"]
+  },
+  "IEZR6KSE4e8": {
+   "en": "The runaway no camera could catch",
+   "terms": ["attosecond physics", "attosecond pulses", "electron motion"]
+  },
+  "MbLaAw7meiU": {
+   "en": "The small battery is missing and your child looks fine",
+   "terms": ["button battery ingestion", "child safety"]
+  },
+  "Mixi5H59RF4": {
+   "en": "If you scream in space, who will hear you?",
+   "terms": ["sound in a vacuum", "sound waves"]
+  },
+  "OGDLjRxIMTI": {
+   "en": "A tyre bursts at 120 km/h: the first thing your foot does is wrong",
+   "terms": ["tire blowout", "driving safety"]
+  },
+  "OpN2GZpi1GQ": {
+   "en": "Why does a cat always land on its feet?",
+   "terms": ["cat righting reflex", "falling cat problem", "angular momentum"]
+  },
+  "R0ykKAAF6aQ": {
+   "en": "A room full of smoke: don't stand up and run",
+   "terms": ["smoke inhalation", "fire safety"]
+  },
+  "RbraQD0EJmg": {
+   "en": "Why can't you tickle yourself?",
+   "terms": ["self-tickling", "cerebellum", "sensory prediction"]
+  },
+  "SuRrQayzHxk": {
+   "en": "The colour only five people have seen",
+   "terms": ["olo color", "cone cells", "retina", "human vision"]
+  },
+  "V0rADyHf2p4": {
+   "en": "If you landed on Jupiter, where would you stand?",
+   "terms": ["Jupiter", "gas giant"]
+  },
+  "VROReAfwXL8": {
+   "en": "Two atomic bombs in three days, and he lived",
+   "terms": ["Tsutomu Yamaguchi", "Hiroshima", "Nagasaki"]
+  },
+  "WMFb-th-cXE": {
+   "en": "What if your city sank in honey?",
+   "terms": ["viscosity", "honey"]
+  },
+  "Xq7TKZ8wZpI": {
+   "en": "Who is behind the mask? The oldest known way to break a code",
+   "terms": ["Al-Kindi", "frequency analysis", "cryptanalysis", "substitution cipher"]
+  },
+  "_tZUyDWzc4g": {
+   "en": "Who is knocking on the submarine's door at the bottom of the sea?",
+   "terms": ["deep sea", "Mariana Trench", "water pressure", "submarine"]
+  },
+  "_xPzL1FyiLU": {
+   "en": "How did they lift concrete 600 metres before it set?",
+   "terms": ["Burj Khalifa", "concrete pumping", "vortex shedding", "wind engineering"]
+  },
+  "a6vCfESfPxo": {
+   "en": "In space without a suit: would you explode?",
+   "terms": ["vacuum of space", "ebullism", "spacesuit"]
+  },
+  "aFQXUTz9xOU": {
+   "en": "Why does your stomach growl?",
+   "terms": ["stomach growling", "borborygmus", "digestion"]
+  },
+  "bdIAl9RW5fQ": {
+   "en": "What if every tree grew one metre a day?",
+   "terms": ["tree growth"]
+  },
+  "f998wUG257s": {
+   "en": "The sky should be violet. Why do we see it blue?",
+   "terms": ["Rayleigh scattering", "why is the sky blue", "human vision"]
+  },
+  "fMoV4_JdJWc": {
+   "en": "What if the Earth suddenly stopped turning?",
+   "terms": ["Earth's rotation", "inertia"]
+  },
+  "gMUB0Wrtrgk": {
+   "en": "A child falls into the canal: why can jumping in drown you both?",
+   "terms": ["drowning rescue", "water safety"]
+  },
+  "gUUf16efgV4": {
+   "en": "The wolf, the sheep and the bundle of grass",
+   "terms": ["river crossing puzzle", "wolf goat and cabbage problem", "logic puzzle"]
+  },
+  "hwqCeG9klfI": {
+   "en": "Why does your face turn red when you are embarrassed?",
+   "terms": ["blushing", "vasodilation"]
+  },
+  "kfWtlEVpics": {
+   "en": "Onion spray flies faster than a cough",
+   "terms": ["onion tears", "onion droplets"]
+  },
+  "n3Fjl9-C72M": {
+   "en": "Why can mixing two bathroom cleaners kill you?",
+   "terms": ["chlorine gas", "bleach", "toxic gas"]
+  },
+  "nDR41sxUhAU": {
+   "en": "What if cats grew one metre a day?",
+   "terms": ["square-cube law"]
+  },
+  "oNmV1kPST8U": {
+   "en": "If everyone jumped at once, would the Earth move?",
+   "terms": ["conservation of momentum", "mass of the Earth"]
+  },
+  "orPBZZent84": {
+   "en": "The pyramids stood on a river. Where did it go?",
+   "terms": ["Ahramat Branch", "Nile", "Giza pyramids"]
+  },
+  "pvUt1qFmMMk": {
+   "en": "The egg that won't break in your hand",
+   "terms": ["eggshell strength", "arch shape", "compression"]
+  },
+  "qGptoL9iYkI": {
+   "en": "Why does your recorded voice sound so strange?",
+   "terms": ["bone conduction", "voice recording"]
+  },
+  "qeDk7v7qT2g": {
+   "en": "Why did they accuse the pigeon?",
+   "terms": ["cosmic microwave background", "Penzias and Wilson", "Big Bang"]
+  },
+  "rH3COhFclwQ": {
+   "en": "The man who put his head in a proton beam",
+   "terms": ["Anatoli Bugorski", "particle accelerator", "proton beam"]
+  },
+  "ss2hmBUhJJg": {
+   "en": "Two doors, two guards and one question",
+   "terms": ["knights and knaves", "liar puzzle", "logic puzzle"]
+  },
+  "ub2w0Ywn0Ak": {
+   "en": "If the Sun were an orange, where would the nearest star be?",
+   "terms": ["Proxima Centauri", "distance to the nearest star", "scale of space"]
+  },
+  "uxL5VyRe2gc": {
+   "en": "A moon is leaking into space. Who broke it?",
+   "terms": ["Enceladus", "Saturn", "water plumes", "subsurface ocean"]
+  },
+  "vPN_DQzftEc": {
+   "en": "A jump into a tunnel through the Earth: when do you arrive?",
+   "terms": ["gravity tunnel", "simple harmonic motion"]
+  },
+  "wAG37zC6ENM": {
+   "en": "Why does your eyelid twitch?",
+   "terms": ["eyelid twitching", "myokymia"]
+  },
+  "x0sm7fiK7h8": {
+   "en": "Why do onions really make you cry?",
+   "terms": ["onion tears", "lachrymatory factor"]
+  },
+  "y-yiX8viN6k": {
+   "en": "She fell three kilometres over the Amazon and lived",
+   "terms": ["Juliane Koepcke", "LANSA Flight 508"]
+  },
+  "y1-CT2--dW8": {
+   "en": "Why did farmers paint their cows like zebras?",
+   "terms": ["zebra stripes", "biting flies"]
+  },
+  "y1JqDNHk9mc": {
+   "en": "The heater fell into the bathtub: don't reach for it",
+   "terms": ["electric shock", "electrocution", "electrical safety"]
+  },
+  "y7LPo49AXN4": {
+   "en": "What if you squeezed the Earth to the size of a marble?",
+   "terms": ["black hole", "Schwarzschild radius"]
+  },
+  "yaxWo3MolWo": {
+   "en": "1518: hundreds of people danced for days",
+   "terms": ["dancing plague of 1518", "Strasbourg"]
+  },
+  "z2p1UzagPmo": {
+   "en": "Jump leads: why can the battery explode in your face?",
+   "terms": ["jump start", "car battery", "hydrogen gas"]
+  },
+  "z8cbAwHxqpo": {
+   "en": "Does sugar make children hyperactive?",
+   "terms": ["sugar and hyperactivity", "science myth"]
+  }
+ },
+ "topology": {
+  "1": ["winding number", "integer quantum Hall effect", "flux quantization"],
+  "2": ["vortex", "topological defect", "Berezinskii-Kosterlitz-Thouless transition"],
+  "3": ["skyrmion", "topological charge", "chiral magnet"],
+  "4": ["two-level system", "Bloch sphere", "Pauli matrices"],
+  "5": ["tight-binding model", "Bloch theorem", "band structure"],
+  "6": ["Berry phase", "geometric phase"],
+  "7": ["Berry curvature", "Chern number"],
+  "8": ["SSH model", "polyacetylene", "topological insulator"],
+  "9": ["edge states", "bulk-boundary correspondence"],
+  "10": ["Thouless pump", "quantized charge transport"],
+  "11": ["Landau levels", "cyclotron motion"],
+  "12": ["quantum Hall plateau", "disorder", "localization"],
+  "13": ["TKNN formula", "Hall conductance", "Chern number"],
+  "14": ["Hofstadter butterfly"],
+  "15": ["graphene", "Dirac fermions"],
+  "16": ["Haldane model", "Chern insulator"],
+  "17": ["anomalous velocity", "anomalous Hall effect", "altermagnets"],
+  "18": ["quantum anomalous Hall effect", "magnetic topological insulator"],
+  "19": ["Kramers pairs", "time-reversal symmetry"],
+  "20": ["quantum spin Hall effect", "topological insulator"],
+  "21": ["Z2 invariant"],
+  "22": ["3D topological insulator", "axion electrodynamics"],
+  "23": ["Weyl points", "Weyl semimetal"],
+  "24": ["chiral anomaly"],
+  "25": ["Kitaev chain", "Majorana zero modes", "topological superconductor"],
+  "26": ["braiding", "non-Abelian anyons", "topological quantum computing"],
+  "27": ["tenfold way", "periodic table of topological insulators"],
+  "28": ["topological crystalline insulator", "crystal symmetry"],
+  "29": ["fractional quantum Hall effect", "Laughlin state"],
+  "30": ["anyons", "topological order"],
+  "31": ["fractional Chern insulator"],
+  "32": ["topological waves", "equatorial waves"]
+ }
+}
