@@ -7,4 +7,5 @@ The website of في سبيل العلم (Fi Sabil al-Ilm): the Arabic course on 
 - `python3 _source/build.py` writes the finished pages to the root of this repository, which GitHub Pages serves.
 
 A lecture's notes, code, captions and transcript are added to its folder only at its premiere.
+The `3b05b4c688d033231c143eca9dbac829.txt` file proves to Bing that we own the site (IndexNow). Keep it.
 Lecture addresses are permanent: `/topology/1/` to `/topology/32/`.
