@@ -96,7 +96,7 @@
    "rhythm_en": "A new lecture every Monday and Wednesday, from 4 January 2027",
    "seo_ar": "مقرّر جامعيّ مجّانيّ بالعربية",
    "seo_en": "free university course in Arabic",
-   "desc_ar": "مقرّر (كورس) جامعيّ مجّانيّ بالعربية في فيزياء المادة الطوبولوجية: 32 محاضرة من الصفر، من عدد اللفّ وطور بيري إلى العوازل الطوبولوجية، مع البراهين وبرامج المحاكاة والمسائل المحلولة.",
+   "desc_ar": "مقرّر (كورس) جامعيّ مجّانيّ بالعربية في فيزياء المادة الطوبولوجية: 32 محاضرة من الصفر، من عدد اللفّات وطور بيري إلى العوازل الطوبولوجية، مع البراهين وبرامج المحاكاة والمسائل المحلولة.",
    "desc_en": "A free university course in Arabic on topological matter: 32 lectures from zero, from winding numbers and the Berry phase to topological insulators, with proofs, simulation code and solved problems.",
    "workload": "PT16H"
   },
@@ -113,7 +113,7 @@
    "rhythm_en": "All lessons are available now",
    "seo_ar": "كورس كامل مجّانيّ بالعربية",
    "seo_en": "full free course in Arabic",
-   "desc_ar": "كورس كامل مجّانيّ في ميكانيكا الكمّ بالعربية: 37 درسًا في نحو 29 ساعة، من الدالّة الموجيّة وبئر الجهد والمتذبذب التوافقي إلى ذرّة الهيدروجين واللفّ المغزلي.",
+   "desc_ar": "كورس كامل مجّانيّ في ميكانيكا الكمّ بالعربية: 37 درسًا في نحو 29 ساعة، من الدالّة الموجيّة وبئر الجهد والمتذبذب التوافقي إلى ذرّة الهيدروجين والسبين.",
    "desc_en": "A complete free quantum mechanics course in Arabic: 37 lessons, about 29 hours, from the wave function, square wells and the harmonic oscillator to the hydrogen atom and spin.",
    "workload": "PT29H"
   }

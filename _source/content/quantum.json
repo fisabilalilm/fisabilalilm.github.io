@@ -5,7 +5,7 @@
  },
  "lectures": 37,
  "every_lecture": {
-  "ar": "مقرّر كامل مصوّر: 37 درسًا في نحو 29 ساعة، من الدالّة الموجيّة إلى ذرّة الهيدروجين واللفّ المغزلي والإحصاء الكمّيّ.",
+  "ar": "مقرّر كامل مصوّر: 37 درسًا في نحو 29 ساعة، من الدالّة الموجيّة إلى ذرّة الهيدروجين والسبين والإحصاء الكمّيّ.",
   "en": "A complete recorded course: 37 lessons, about 29 hours, from the wave function to the hydrogen atom, spin and quantum statistics."
  },
  "units": [
@@ -52,7 +52,7 @@
      "lecture": 6,
      "id": "xNpE8tLcEfY",
      "seconds": 2092,
-     "title_ar": "معايرة الدالّة الموجيّة",
+     "title_ar": "تطبيع الدالّة الموجيّة",
      "title_en": "Normalization"
     },
     {
@@ -66,7 +66,7 @@
      "lecture": 8,
      "id": "B9ivLRYhH3E",
      "seconds": 779,
-     "title_ar": "مبدأ عدم اليقين",
+     "title_ar": "مبدأ الارتياب (عدم اليقين)",
      "title_en": "The uncertainty principle"
     },
     {
@@ -148,7 +148,7 @@
      "lecture": 18,
      "id": "L9JvDKXsn88",
      "seconds": 1756,
-     "title_ar": "الكمّيّات المرصودة",
+     "title_ar": "الكمّيّات القابلة للرصد",
      "title_en": "Observables"
     },
     {
@@ -169,14 +169,14 @@
      "lecture": 21,
      "id": "WX_biR0PRaw",
      "seconds": 3183,
-     "title_ar": "مبدأ عدم اليقين المعمّم",
+     "title_ar": "مبدأ الارتياب المعمّم",
      "title_en": "The generalized uncertainty principle"
     },
     {
      "lecture": 22,
      "id": "GAgX1U5gAIM",
      "seconds": 1825,
-     "title_ar": "عدم اليقين بين الطاقة والزمن",
+     "title_ar": "الارتياب بين الطاقة والزمن",
      "title_en": "The energy-time uncertainty principle"
     },
     {
@@ -229,7 +229,7 @@
      "lecture": 28,
      "id": "VKCoZyMVl-8",
      "seconds": 3217,
-     "title_ar": "اللفّ المغزلي",
+     "title_ar": "السبين (اللفّ المغزلي)",
      "title_en": "Spin",
      "date": "2019-09-22T08:31:17+00:00"
     },
@@ -307,7 +307,7 @@
      "lecture": 37,
      "id": "5AIsicgN4a8",
      "seconds": 4294,
-     "title_ar": "التوزيع الأكثر احتمالًا",
+     "title_ar": "التشكيلة الأكثر احتمالًا",
      "title_en": "The most probable configuration",
      "date": "2019-09-30T07:09:14+00:00"
     }
