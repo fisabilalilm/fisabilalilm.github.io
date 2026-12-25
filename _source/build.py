@@ -133,7 +133,8 @@ def main():
             if not has: index.append({"u": "/topology/", "ka": f"المحاضرة {n} (قريبًا)", "ke": f"Lecture {n} (coming)", "ar": x["title_ar"], "en": x["title_en"], "sa": x["question_ar"], "se": x["question_en"], "b": u["ar"] + " " + u["en"]})
         units += f'<div class="panel unit"><h3>{T(u["ar"], u["en"])}</h3><ul class="lectures">{rows}</ul></div>'
     ct = COURSE["title"]; newest = "".join(lcard(n, L[n][1], len(L) == 1) for n in sorted(L, reverse=True)[:3])
-    body = head(ct["ar"], ct["en"], f'<p class="lede">{T(COURSE["every_lecture"]["ar"], COURSE["every_lecture"]["en"])}</p><p class="kv">{T("محاضرة جديدة كلّ اثنين وأربعاء، بدءًا من 4 يناير 2027", "A new lecture every Monday and Wednesday, from 4 January 2027")}</p>', crumbs(HOME, (None, T("المقرّر", "Course"))))
+    pl = f'<p><a href="https://www.youtube.com/playlist?list={E(SITE["course_playlist"])}" rel="noopener">{T("قائمة المحاضرات على يوتيوب", "The lectures as a YouTube playlist")}</a></p>' if SITE.get("course_playlist") else ""
+    body = head(ct["ar"], ct["en"], f'<p class="lede">{T(COURSE["every_lecture"]["ar"], COURSE["every_lecture"]["en"])}</p><p class="kv">{T("محاضرة جديدة كلّ اثنين وأربعاء، بدءًا من 4 يناير 2027", "A new lecture every Monday and Wednesday, from 4 January 2027")}</p>{pl}', crumbs(HOME, (None, T("المقرّر", "Course"))))
     body += block("أحدث المحاضرات", "Latest lectures", f'<div class="cards">{newest}</div>')
     body += block("ما تحتاج إليه", "What you need", f'<div class="panel"><p>{T(COURSE["needs"]["ar"], COURSE["needs"]["en"])}</p></div>') + block("خطّة المقرّر", "The full plan", units)
     write("topology/index.html", page("/topology/", f"{ct['ar']} | {SITE['name_ar']}", COURSE["every_lecture"]["ar"] + " " + COURSE["needs"]["ar"], body, "course", f"/topology/{min(L)}/cover.jpg",
