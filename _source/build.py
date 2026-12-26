@@ -175,12 +175,21 @@ def lecture(c, d, live, sessions):
         "b": " ".join(lterms(c, key) + d["summary"]["ar"] + d["summary"]["en"] + [x[k] for x in d["results"] + d["chapters"] for k in ("ar", "en")] + [x["text"] for k in ("ar", "en") for x in (tr or {}).get(k, [])])})
 
 term = lambda x: f'<small lang="en"><bdi>\x01{E(x["title_en"])}\x02\x03</bdi></small>'      # Arabic page only
+def guided(c):      # "guided" in site.json: the course's guided version (questions, exams, certificate) on the course site; the videos stay free
+    g = c.get("guided")
+    if not g: return ""
+    what = T("كلّ الفيديوهات مجّانيّة، وستبقى كذلك. المقرّر الموجّه يسير معك من أوّل درس إلى آخره: أسئلة بعد كلّ جزء من الفيديو تشرح لك خطأك، وإجابات مكتوبة وشفهيّة تقارنها بإجابات نموذجيّة، واختبار لكلّ درس، وامتحان لكلّ وحدة، وامتحان نهائيّ، ثمّ شهادة إتمام تحمل رابطًا للتحقّق منها.", "All videos are free and stay free. The guided course takes you from the first lesson to the last: questions after each part of a video, with an explanation of every mistake, written and spoken answers to compare with model answers, a test for each lesson, an exam for each unit and a final exam. At the end you get a certificate of completion with a link to verify it. The course is in Arabic.")
+    pay = T(f'''الاشتراك {g["price"]} {"دولارات" if g["price"] <= 10 else "دولارًا"} مرّة واحدة. إن لم يعجبك المقرّر خلال 14 يومًا، استرددت المبلغ كاملًا. الشهادة من «{SITE["name_ar"]}»، وليست معتمدة من جهة رسميّة.''', f'''One payment of ${g["price"]}, with a full refund within 14 days if you do not like it. The certificate comes from {SITE["name_en"]} and is not an accredited qualification.''')
+    return block("المقرّر الموجّه مع شهادة", "Guided course with a certificate", f'<div class="panel"><p>{what}</p><p>{pay}</p><div class="actions"><a class="btn" href="{E(g["url"])}#1">{T("جرّب الدرس الأوّل مجّانًا", "Try Lesson 1 for free")}</a><a class="btn ghost" href="{E(g["url"])}">{T("خريطة المقرّر", "See the whole course")}</a></div></div>', id="guided")
+def practice(c, n):
+    g = c.get("guided")
+    return f'<p class="note"><a href="{E(g["url"])}#{n}">{T(f"تدرّب على هذا الدرس: أسئلته وشروحها واختباره في المقرّر الموجّه{" (الدرس الأوّل مجّانيّ)" if n == 1 else ""}", f"Practise this lesson: questions, explanations and a test in the guided course{" (Lesson 1 is free)" if n == 1 else ""}")}</a></p>' if g else ""
 def lesson(c, u, x, total):
     n, i, path = x["lecture"], x["id"], f"/{c['slug']}/{x['lecture']}/"; ct = c["data"]["title"]
     way = [HOME, (f"/{c['slug']}/", c["short_ar"], c["short_en"]), (None, f"الدرس {n} من {total}", f"Lesson {n} of {total}")]
     pn = "".join(f'<a href="/{c["slug"]}/{k}/">{T(a, e)}</a>' for k, a, e in ((n - 1, "الدرس السابق", "Previous lesson"), (n + 1, "الدرس التالي", "Next lesson")) if 1 <= k <= total)
     rest = "".join(f'<li>{"<div aria-current=true>" if y is x else f'<a href="/{c["slug"]}/{y["lecture"]}/">'}<span class="n">{y["lecture"]}</span><span><b>{T(y["title_ar"], y["title_en"])}</b>{term(y)}</span><em dir="ltr">{clock(y["seconds"])}</em>{"</div>" if y is x else "</a>"}</li>' for y in u["lectures"])
-    body = head(x["title_ar"], x["title_en"], f'<p class="lec-q">{T(f"{x["title_en"]}، {u["ar"]}", u["en"])}</p>', crumbs(*way)) + f'<section class="block"><div class="wrap narrow">{player(i, x["title_ar"])}{actions(x["title_ar"])}<div class="pn">{pn}</div><div class="panel unit"><h2>{T(u["ar"], u["en"])}</h2><ul class="lectures">{rest}</ul></div></div></section>'
+    body = head(x["title_ar"], x["title_en"], f'<p class="lec-q">{T(f"{x["title_en"]}، {u["ar"]}", u["en"])}</p>', crumbs(*way)) + f'<section class="block"><div class="wrap narrow">{player(i, x["title_ar"])}{actions(x["title_ar"])}{practice(c, n)}<div class="pn">{pn}</div><div class="panel unit"><h2>{T(u["ar"], u["en"])}</h2><ul class="lectures">{rest}</ul></div></div></section>'
     desc = (f"{x['title_ar']} ({x['title_en']}). الدرس {n} من {total} في مقرّر {ct['ar']}، شرح مجّانيّ كامل بالعربية. {u['ar']}.", f"{x['title_en']}. Lesson {n} of {total} of {ct['en']}, taught in Arabic, free. {u['en']}.")
     vid = video_ld(i, f"{x['title_ar']} | {ct['ar']}", desc[0], f"https://i.ytimg.com/vi/{i}/hqdefault.jpg", x.get("date"), x["seconds"])
     add(path, (f"{x['title_ar']} ({x['title_en']}) | {c['short_ar']}" + (f"، الدرس {n}" if len(x["title_ar"] + x["title_en"]) < 75 else ""), f"{x['title_en']} | {c['short_en']} in Arabic, Lesson {n}"), desc, body, "course", (f"/assets/share-{c['slug']}-ar.jpg", f"/assets/share-{c['slug']}-en.jpg", 1200, 630), lambda lang: ([vid] if x.get("date") else []) + [crumb_ld(lang, way)], vid)
@@ -214,7 +223,7 @@ def course(c):
     body = head(ct["ar"], ct["en"], f'<p class="lede">{T(d["every_lecture"]["ar"], d["every_lecture"]["en"])}</p><p class="kv">{T(c["rhythm_ar"], c["rhythm_en"])}</p>{act}', crumbs(*way))
     if L: body += block(*NEWEST(c["latest"]), '<div class="cards">' + "".join(lcard(c, p, len(c["latest"]) == 1, k == 0) for k, p in enumerate(c["latest"])) + "</div>")
     if d.get("needs"): body += block("ما تحتاج إليه", "What you need", f'<div class="panel"><p>{T(d["needs"]["ar"], d["needs"]["en"])}</p></div>')
-    body += block("خطّة المقرّر", "The full plan", units)
+    body += guided(c) + block("خطّة المقرّر", "The full plan", units)
     def ld(lang):
         return [{"@type": "Course", "name": ct[lang], "description": d["every_lecture"][lang], "url": f"{URL}{'/en' if lang == 'en' else ''}/{slug}/", "inLanguage": "ar", "isAccessibleForFree": True, "image": f"{URL}/assets/share-{slug}-{lang}.jpg", "provider": {"@type": "Organization", "name": SITE["name_" + lang], "url": URL + "/"},
                  "offers": {"@type": "Offer", "price": 0, "priceCurrency": "USD", "category": "Free"}, "hasCourseInstance": {"@type": "CourseInstance", "courseMode": "Online", "inLanguage": "ar", "courseWorkload": c["workload"]}, "syllabusSections": [{"@type": "Syllabus", "name": u[lang]} for u in d["units"]]}, crumb_ld(lang, way)]
@@ -223,7 +232,7 @@ def course(c):
 def ccard(c, wide, first=False):
     d = c["data"]
     return f"""<a class="card course{' wide' if wide else ''}" href="/{c['slug']}/"><div class="thumb"><img {lazy(first)} src="/assets/art-{c['slug']}.webp" width="960" height="540" alt=""></div>
-<div class="body"><div class="no">{T(c['count_ar'], c['count_en'])}</div><div class="ct">{T(d['title']['ar'], d['title']['en'])}</div><div class="cq">{T(d['every_lecture']['ar'], d['every_lecture']['en'])}</div><div class="go2">{T('إلى المقرّر', 'Go to the course')}</div></div></a>"""
+<div class="body"><div class="no">{T(c['count_ar'] + ("، وشهادة اختياريّة" if c.get("guided") else ""), c['count_en'] + (", optional certificate" if c.get("guided") else ""))}</div><div class="ct">{T(d['title']['ar'], d['title']['en'])}</div><div class="cq">{T(d['every_lecture']['ar'], d['every_lecture']['en'])}</div><div class="go2">{T('إلى المقرّر', 'Go to the course')}</div></div></a>"""
 
 # ---------- the site ----------
 def main():

@@ -120,6 +120,7 @@
    "slug": "quantum",
    "kind": "lessons",
    "data": "quantum.json",
+   "guided": {"url": "https://learn.fisabilalilm.com/quantum/", "price": 9},
    "playlist": "PLAgzdZjelZa52NdnW8hYCPP6m6U62cPi-",
    "short_ar": "ميكانيكا الكمّ",
    "short_en": "Quantum mechanics",
