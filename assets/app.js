@@ -3,8 +3,10 @@ var D=document,ar=D.documentElement.lang==="ar",box=D.getElementById("search-inp
 /* premiere times in the visitor's own time zone; premiere notes disappear once the time has passed */
 D.querySelectorAll("time[datetime]").forEach(function(n){n.textContent=(ar?"الساعة ":"at ")+new Intl.DateTimeFormat(ar?"ar-u-nu-latn":"en-GB",{hour:"numeric",minute:"2-digit",hour12:true}).format(new Date(n.dateTime))+(ar?" بتوقيتك":" your time")});
 D.querySelectorAll("[data-until]").forEach(function(n){if(new Date(n.getAttribute("data-until"))<=new Date())n.remove()});
+/* a video that was private when the page was made: its cover gives way to the player once the time has come */
+D.querySelectorAll("[data-from]").forEach(function(n){if(new Date(n.getAttribute("data-from"))>new Date())return;var f=D.createElement("iframe");f.id=n.id;f.className=n.className;f.title=n.getAttribute("data-title");f.setAttribute("data-video",n.getAttribute("data-video"));f.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";f.allowFullscreen=true;f.src="https://www.youtube-nocookie.com/embed/"+n.getAttribute("data-video")+"?rel=0";n.replaceWith(f)});
 /* chapters, and links to a moment such as /topology/1/?t=267 */
-function seek(t,go){var p=D.getElementById("ytplayer");if(!p)return;p.src="https://www.youtube-nocookie.com/embed/"+p.getAttribute("data-video")+"?rel=0&start="+t+(go?"&autoplay=1":"");if(go)p.scrollIntoView({behavior:"smooth",block:"center"})}
+function seek(t,go){var p=D.getElementById("ytplayer");if(!p||p.tagName!=="IFRAME")return;p.src="https://www.youtube-nocookie.com/embed/"+p.getAttribute("data-video")+"?rel=0&start="+t+(go?"&autoplay=1":"");if(go)p.scrollIntoView({behavior:"smooth",block:"center"})}
 var t0=parseInt(new URLSearchParams(location.search).get("t"),10);if(t0>0)seek(t0,false);
 D.querySelectorAll("[data-seek]").forEach(function(b){b.addEventListener("click",function(){seek(b.getAttribute("data-seek"),true)})});
 /* share: the phone's own share sheet (WhatsApp, Telegram...), or copy the address */
