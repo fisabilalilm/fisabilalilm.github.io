@@ -1,6 +1,7 @@
 {
  "about": "English names for the website, so that people who search in English find the Arabic pages. videos: one line per video, 'en' = the title in English, 'terms' = the standard English names (2 to 4, most important first). topology: the standard names of each lecture.",
  "videos": {
+  "OXPjqGrzaFQ": {"en": "A city on the seafloor... built by a thief!", "terms": ["hydrothermal vents", "black smoker", "scaly-foot snail"]},
   "0DnUv3u8Zj0": {
    "en": "Why do you sneeze when you look at the Sun?",
    "terms": ["photic sneeze reflex", "ACHOO syndrome"]
@@ -294,6 +295,7 @@
   "29": ["fractional quantum Hall effect", "Laughlin state"],
   "30": ["anyons", "topological order"],
   "31": ["fractional Chern insulator"],
-  "32": ["topological waves", "equatorial waves"]
+  "32": ["topological waves", "equatorial waves"],
+  "P1": ["solved problems", "winding number", "flux quantum", "vortex lattice"]
  }
 }

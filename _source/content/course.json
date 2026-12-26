@@ -52,14 +52,14 @@
      "lecture": 4,
      "title_ar": "مستويان يكفيان",
      "title_en": "Two levels are enough",
-     "question_ar": "لماذا يصف سهم واحد كلّ نظام له مستويان؟",
+     "question_ar": "لماذا يصف سهم واحد كلّ منظومة لها مستويان؟",
      "question_en": "Why does an arrow describe every two-level system?"
     },
     {
      "lecture": 5,
      "title_ar": "من الذرّة إلى البلّورة",
      "title_en": "From the atom to the crystal",
-     "question_ar": "من أين تأتي أشرطة الطاقة؟ ومتى يكون عازلان من نوع واحد؟",
+     "question_ar": "من أين تأتي نطاقات الطاقة؟ ومتى يكون عازلان من نوع واحد؟",
      "question_en": "Where do bands come from, and when are two insulators the same?"
     },
     {
@@ -87,7 +87,7 @@
      "lecture": 8,
      "title_ar": "سلسلة SSH: عازلان لا يتشابهان",
      "title_en": "The SSH chain: two insulators that are not alike",
-     "question_ar": "كيف يختلف عازلان لهما الأشرطة نفسها؟",
+     "question_ar": "كيف يختلف عازلان لهما النطاقات نفسها؟",
      "question_en": "How can two insulators with the same bands differ?"
     },
     {
@@ -99,7 +99,7 @@
     },
     {
      "lecture": 10,
-     "title_ar": "مضخّة ثاوليس",
+     "title_ar": "مضخّة ثاولس",
      "title_en": "The Thouless pump",
      "question_ar": "كيف ينتقل إلكترون واحد بالضبط في كلّ دورة؟",
      "question_en": "How is exactly one electron moved per cycle?"
@@ -134,7 +134,7 @@
     },
     {
      "lecture": 14,
-     "title_ar": "فراشة هوفشتاتر",
+     "title_ar": "فراشة هوفستادتر",
      "title_en": "The Hofstadter butterfly",
      "question_ar": "ماذا يحدث حين يتنافس المجال والبلّورة؟",
      "question_en": "What happens when the field and the crystal disagree?"
@@ -288,7 +288,7 @@
     },
     {
      "lecture": 30,
-     "title_ar": "الأنيونات والترتيب الطوبولوجي",
+     "title_ar": "الأنيونات والنظام الطوبولوجي",
      "title_en": "Anyons and topological order",
      "question_ar": "ما الجسيم الذي ليس بوزونًا ولا فرميونًا؟",
      "question_en": "What is neither a boson nor a fermion?"
