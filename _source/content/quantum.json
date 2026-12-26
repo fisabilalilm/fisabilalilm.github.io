@@ -18,63 +18,72 @@
      "id": "DJlYOvRy-RY",
      "seconds": 965,
      "title_ar": "مقدّمة المقرّر",
-     "title_en": "Preface"
+     "title_en": "Preface",
+     "date": "2019-03-28T19:44:11+00:00"
     },
     {
      "lecture": 2,
      "id": "fkkvfiOVWJQ",
      "seconds": 560,
      "title_ar": "المعادلة الموجيّة",
-     "title_en": "The wave equation"
+     "title_en": "The wave equation",
+     "date": "2019-03-28T20:56:11+00:00"
     },
     {
      "lecture": 3,
      "id": "Uzi9DGkZlDk",
      "seconds": 1558,
      "title_ar": "التفسير الإحصائي",
-     "title_en": "The statistical interpretation"
+     "title_en": "The statistical interpretation",
+     "date": "2019-03-29T14:50:09+00:00"
     },
     {
      "lecture": 4,
      "id": "7P7h0ATrPkM",
      "seconds": 1902,
      "title_ar": "الاحتمالات: المتغيّرات المنفصلة",
-     "title_en": "Probability: discrete variables"
+     "title_en": "Probability: discrete variables",
+     "date": "2019-03-30T23:53:53+00:00"
     },
     {
      "lecture": 5,
      "id": "-n5-1hTNo-o",
      "seconds": 995,
      "title_ar": "الاحتمالات: المتغيّرات المتّصلة",
-     "title_en": "Probability: continuous variables"
+     "title_en": "Probability: continuous variables",
+     "date": "2019-03-30T23:11:28+00:00"
     },
     {
      "lecture": 6,
      "id": "xNpE8tLcEfY",
      "seconds": 2092,
      "title_ar": "تطبيع الدالّة الموجيّة",
-     "title_en": "Normalization"
+     "title_en": "Normalization",
+     "date": "2019-04-02T22:16:07+00:00"
     },
     {
      "lecture": 7,
      "id": "k8mmgmrPZMo",
      "seconds": 2133,
      "title_ar": "الزخم (كمّيّة الحركة)",
-     "title_en": "Momentum"
+     "title_en": "Momentum",
+     "date": "2019-04-09T08:06:16+00:00"
     },
     {
      "lecture": 8,
      "id": "B9ivLRYhH3E",
      "seconds": 779,
      "title_ar": "مبدأ الارتياب (عدم اليقين)",
-     "title_en": "The uncertainty principle"
+     "title_en": "The uncertainty principle",
+     "date": "2019-05-16T06:29:33+00:00"
     },
     {
      "lecture": 9,
      "id": "6-v98Ovh90Y",
      "seconds": 2773,
      "title_ar": "حلّ مسائل الفصل الأوّل",
-     "title_en": "Problem set, chapter 1"
+     "title_en": "Problem set, chapter 1",
+     "date": "2019-05-16T14:48:50+00:00"
     }
    ]
   },
@@ -87,49 +96,56 @@
      "id": "GE0z0Tf0eOM",
      "seconds": 4345,
      "title_ar": "الحالات المستقرّة",
-     "title_en": "Stationary states"
+     "title_en": "Stationary states",
+     "date": "2019-05-27T08:00:37+00:00"
     },
     {
      "lecture": 11,
      "id": "ztwy6q-Geoc",
      "seconds": 3955,
      "title_ar": "بئر الجهد اللانهائية",
-     "title_en": "The infinite square well"
+     "title_en": "The infinite square well",
+     "date": "2019-05-27T08:22:03+00:00"
     },
     {
      "lecture": 12,
      "id": "RnjK82kKOdQ",
      "seconds": 6174,
      "title_ar": "المتذبذب التوافقي: الطريقة الجبرية",
-     "title_en": "The harmonic oscillator: algebraic method"
+     "title_en": "The harmonic oscillator: algebraic method",
+     "date": "2019-06-17T11:43:14+00:00"
     },
     {
      "lecture": 13,
      "id": "NTAbQhO4UI8",
      "seconds": 3748,
      "title_ar": "المتذبذب التوافقي: الطريقة التحليلية",
-     "title_en": "The harmonic oscillator: analytic method"
+     "title_en": "The harmonic oscillator: analytic method",
+     "date": "2019-09-10T16:23:20+00:00"
     },
     {
      "lecture": 14,
      "id": "UvLTHSLb6CU",
      "seconds": 3691,
      "title_ar": "الجسيم الحرّ",
-     "title_en": "The free particle"
+     "title_en": "The free particle",
+     "date": "2019-09-10T16:45:40+00:00"
     },
     {
      "lecture": 15,
      "id": "-WYGHDAEBx8",
      "seconds": 4639,
      "title_ar": "جهد دالّة دلتا",
-     "title_en": "The delta-function potential"
+     "title_en": "The delta-function potential",
+     "date": "2019-09-11T09:28:29+00:00"
     },
     {
      "lecture": 16,
      "id": "LUW2vViMVrY",
      "seconds": 2362,
      "title_ar": "بئر الجهد المحدودة",
-     "title_en": "The finite square well"
+     "title_en": "The finite square well",
+     "date": "2019-09-11T10:43:24+00:00"
     }
    ]
   },
@@ -142,42 +158,48 @@
      "id": "Btzn-alukWI",
      "seconds": 1753,
      "title_ar": "فضاء هلبرت",
-     "title_en": "Hilbert space"
+     "title_en": "Hilbert space",
+     "date": "2019-09-11T11:03:44+00:00"
     },
     {
      "lecture": 18,
      "id": "L9JvDKXsn88",
      "seconds": 1756,
      "title_ar": "الكمّيّات القابلة للرصد",
-     "title_en": "Observables"
+     "title_en": "Observables",
+     "date": "2019-09-11T13:36:08+00:00"
     },
     {
      "lecture": 19,
      "id": "5SLFrQTFryE",
      "seconds": 2540,
      "title_ar": "الدوالّ الذاتية لمؤثّر هرميتي",
-     "title_en": "Eigenfunctions of a Hermitian operator"
+     "title_en": "Eigenfunctions of a Hermitian operator",
+     "date": "2019-09-12T10:05:04+00:00"
     },
     {
      "lecture": 20,
      "id": "xIm-tUbulD0",
      "seconds": 1668,
      "title_ar": "التفسير الإحصائي المعمّم",
-     "title_en": "The generalized statistical interpretation"
+     "title_en": "The generalized statistical interpretation",
+     "date": "2019-09-15T08:06:49+00:00"
     },
     {
      "lecture": 21,
      "id": "WX_biR0PRaw",
      "seconds": 3183,
      "title_ar": "مبدأ الارتياب المعمّم",
-     "title_en": "The generalized uncertainty principle"
+     "title_en": "The generalized uncertainty principle",
+     "date": "2019-09-15T08:27:41+00:00"
     },
     {
      "lecture": 22,
      "id": "GAgX1U5gAIM",
      "seconds": 1825,
      "title_ar": "الارتياب بين الطاقة والزمن",
-     "title_en": "The energy-time uncertainty principle"
+     "title_en": "The energy-time uncertainty principle",
+     "date": "2019-09-16T07:09:15+00:00"
     },
     {
      "lecture": 23,
