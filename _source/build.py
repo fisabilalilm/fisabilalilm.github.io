@@ -160,7 +160,7 @@ def lecture(c, d, live, sessions):
     def ld(lang):
         res = {"@type": "LearningResource", "name": d["title"][lang], "description": d["summary"][lang][0], "inLanguage": "ar", "learningResourceType": "Solved problems" if ses else "Lecture", "keywords": ", ".join(lterms(c, key)), "isAccessibleForFree": True, "url": f"{URL}{'/en' if lang == 'en' else ''}{path}", "image": thumb, "isPartOf": {"@type": "Course", "name": ct[lang], "url": f"{URL}/{c['slug']}/"}}
         return [res, crumb_ld(lang, way)] + ([vid] if vid else [])
-    add(path, (f"{d['title']['ar']} ({(lterms(c, key) or [d['title']['en']])[0]}) | {c['short_ar']}" + ("" if ses else f"، {no[0]}"), f"{d['title']['en']} | {c['short_en']}" + ("" if ses else f", {no[1]}")),
+    add(path, (f"{d['title']['ar']} ({(lterms(c, key) or [no[1] if ses else d['title']['en']])[0]}) | {c['short_ar']}" + ("" if ses else f"، {no[0]}"), f"{d['title']['en']} | {c['short_en']}" + ("" if ses else f", {no[1]}")),
         (", ".join(lterms(c, key)[:2]) + ". " + d["summary"]["ar"][0] + " " + d["summary"]["ar"][-1], d["summary"]["en"][0] + " " + d["summary"]["en"][-1]), body, "course", (path + "cover.jpg", path + "cover.jpg", 1280, 720), ld, vid)
     INDEX.append({"u": path, "x": 1, "ka": f"{c['short_ar']}، {no[0]}", "ke": f"{c['short_en']}, {no[1]}", "ar": d["title"]["ar"], "en": d["title"]["en"], "sa": d["question"]["ar"], "se": d["question"]["en"],
         "b": " ".join(lterms(c, key) + d["summary"]["ar"] + d["summary"]["en"] + [x[k] for x in d["results"] + d["chapters"] for k in ("ar", "en")] + [x["text"] for k in ("ar", "en") for x in (tr or {}).get(k, [])])})
