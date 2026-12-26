@@ -110,7 +110,8 @@ def player(i, title, tall=False):
 def curtain(i, title, cover, iso):
     """In place of the player while the video is still private: the cover. app.js puts the player there once the time has come."""
     return f'<img id="ytplayer" class="player" data-video="{i}" data-from="{E(iso)}" data-title="{E(title)}" src="{cover}" width="1280" height="720" alt="">'
-def actions(title): return f'<p class="actions"><a class="btn" href="{SUB}" rel="noopener">{T("اشترك في القناة", "Subscribe")}</a><button class="btn ghost" type="button" data-share="{E(title)}">{T("شارك الصفحة", "Share this page")}</button></p>'
+def subscribe(): return f'<a class="btn" href="{SUB}" rel="noopener">{T("اشترك في القناة", "Subscribe")}</a>'
+def actions(title): return f'<p class="actions">{subscribe()}<button class="btn ghost" type="button" data-share="{E(title)}">{T("شارك الصفحة", "Share this page")}</button></p>'
 def video_ld(i, name, text, thumb, day, seconds=None, clips=None, url=""):
     d = {"@type": "VideoObject", "name": name, "description": text, "thumbnailUrl": [thumb], **({"uploadDate": day} if day else {}), "embedUrl": f"https://www.youtube.com/embed/{i}", "inLanguage": "ar", "publisher": {"@type": "Organization", "name": SITE["name_ar"], "url": URL + "/"}}
     if seconds: d["duration"] = f"PT{int(round(seconds))}S"
@@ -131,6 +132,10 @@ def lcard(c, d, wide=False, first=False):
 <div class="body"><div class="no">{T(*no)}</div><div class="ct">{T(d['title']['ar'], d['title']['en'])}</div><div class="cq">{T(d['question']['ar'], d['question']['en'])}</div>{soon(v['premiere']) if upcoming(v) else ''}</div></a>"""
 
 def lterms(c, n): return TERMS.get(c["slug"], {}).get(str(n), [])      # n: 3 = Lecture 3, "P1" = problem session 1
+def reftext(r):
+    """The text of a reference without the address at its end, when that same address follows as a link."""
+    u = re.sub("^https?://(doi.org/)?", "", r.get("url") or ""); t = r["text"].rstrip(" .")
+    return re.sub(r"[\s,]*(doi:)?$", "", t[:-len(u)]) if u and t.endswith(u) else r["text"]
 def lecture(c, d, live, sessions):
     n, folder, path, no = place(c, d); ses = solved(d); key = f"P{n}" if ses else n
     v = d["video"]; i = v["youtube_id"]; wait = upcoming(v); src = f"{C}/{c['slug']}/{folder}"; ct = c["data"]["title"]
@@ -144,7 +149,7 @@ def lecture(c, d, live, sessions):
         note = [f for f in d["files"] if f["kind"] in ("notes", "code")]
         files = '<ul class="plain">' + "".join(f"<li><b>{T(*names[f['kind']])}</b><br>{T(f['ar'], f['en'])}</li>" for f in note) + f"</ul><p class=note>{T('تُنشر هذه الملفّات هنا، على هذه الصفحة نفسها، مع العرض الأوّل' + (' للجلسة.' if ses else ' للمحاضرة.'), f"These files appear here, on this same page, when the {'session' if ses else 'lecture'} premieres.")}</p>"
     para = "".join(f"<p>{T(a, e)}</p>" for a, e in zip(d["summary"]["ar"], d["summary"]["en"]))
-    refs = "".join(f"<li>{E(r['text'])}{f' <a href="{E(r["url"])}" rel="noopener">{E(re.sub("^https?://", "", r["url"]))}</a>' if r.get("url") else ''}</li>" for r in d["references"])
+    refs = "".join(f"<li>{E(reftext(r))}{f' <a href="{E(r["url"])}" rel="noopener">{E(re.sub("^https?://", "", r["url"]))}</a>' if r.get("url") else ''}</li>" for r in d["references"])
     tr = d.get("transcript"); trs = ""
     if tr:      # the full text in the page's own language
         row = lambda x: f'<span class="tm" dir="ltr">{clock(x["t"])}</span>'
@@ -185,7 +190,7 @@ NEWEST = lambda ps: ("أحدث المحاضرات والمسائل", "Latest lec
 def course(c):
     d, slug = c["data"], c["slug"]; ct = d["title"]; total = d["lectures"]; units = ""; L, S = {}, {}      # L: lectures, S: problem sessions
     if c["kind"] == "lectures":
-        for f in sorted(os.listdir(f"{C}/{slug}")):
+        for f in sorted(os.listdir(f"{C}/{slug}")) if os.path.isdir(f"{C}/{slug}") else []:      # no folder: no lecture has its page yet
             if os.path.exists(f"{C}/{slug}/{f}/page.json"): p = load(f"{C}/{slug}/{f}/page.json"); (S if solved(p) else L)[place(c, p)[0]] = p
         for p in [*L.values(), *S.values()]:
             _, folder, path, _ = place(c, p); BOTH.add(path); os.makedirs(OUT + path, exist_ok=True); cover = next(f["name"] for f in p["files"] if f["kind"] == "cover")
@@ -204,7 +209,7 @@ def course(c):
         units += f'<div class="panel unit"><h3>{T(u["ar"], u["en"])}</h3><ul class="lectures">{rows}</ul></div>'
     c["latest"] = nearest([*L.values(), *S.values()])
     pl = c.get("playlist"); start = f"/{slug}/1/"
-    act = f'<p class="actions"><a class="btn" href="{start}">{T("ابدأ من المحاضرة الأولى" if c["kind"] == "lectures" else "ابدأ من الدرس الأوّل", "Start with Lecture 1" if c["kind"] == "lectures" else "Start with Lesson 1")}</a>' + (f'<a class="btn ghost" href="https://www.youtube.com/playlist?list={E(pl)}" rel="noopener">{T("قائمة التشغيل على يوتيوب", "YouTube playlist")}</a>' if pl else "") + f'<button class="btn ghost" type="button" data-share="{E(ct["ar"])}">{T("شارك المقرّر", "Share this course")}</button></p>'
+    act = f'<p class="actions">' + (f'<a class="btn" href="{start}">{T("ابدأ من المحاضرة الأولى" if c["kind"] == "lectures" else "ابدأ من الدرس الأوّل", "Start with Lecture 1" if c["kind"] == "lectures" else "Start with Lesson 1")}</a>' if c["kind"] == "lessons" or 1 in L else subscribe()) + (f'<a class="btn ghost" href="https://www.youtube.com/playlist?list={E(pl)}" rel="noopener">{T("قائمة التشغيل على يوتيوب", "YouTube playlist")}</a>' if pl else "") + f'<button class="btn ghost" type="button" data-share="{E(ct["ar"])}">{T("شارك المقرّر", "Share this course")}</button></p>'
     way = [HOME] + ([("/courses/", "المقرّرات", "Courses")] if len(COURSES) > 1 else []) + [(None, c["short_ar"], c["short_en"])]
     body = head(ct["ar"], ct["en"], f'<p class="lede">{T(d["every_lecture"]["ar"], d["every_lecture"]["en"])}</p><p class="kv">{T(c["rhythm_ar"], c["rhythm_en"])}</p>{act}', crumbs(*way))
     if L: body += block(*NEWEST(c["latest"]), '<div class="cards">' + "".join(lcard(c, p, len(c["latest"]) == 1, k == 0) for k, p in enumerate(c["latest"])) + "</div>")
