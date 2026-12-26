@@ -34,6 +34,7 @@ def when(iso): return dt.datetime.fromisoformat(iso.replace("Z", "+00:00"))
 def date(iso): d = when(iso); return T(f"{d.day} {MONTHS[d.month-1]} {d.year}", f"{d.day} {d:%B %Y}")
 def clock(s): s = int(round(float(s))); return f"{s//3600}:{s%3600//60:02d}:{s%60:02d}" if s >= 3600 else f"{s//60}:{s%60:02d}"
 def size(n): return f"{n/1e6:.1f} MB" if n >= 1e6 else f"{n/1e3:.0f} KB"
+def nearest(ps, page=lambda p: p): return sorted(ps, key=lambda p: abs(when(page(p)["video"]["premiere"]) - NOW))[:3]      # around today: just premiered, or next
 def upcoming(v): return bool(v.get("premiere")) and when(v["premiere"]) > NOW
 def write(rel, text):
     p = f"{OUT}/{rel}"; os.makedirs(os.path.dirname(p), exist_ok=True); open(p, "w", encoding="utf-8").write(text)
@@ -106,6 +107,9 @@ HOME = ("/", "الرئيسية", "Home")
 panel = lambda ar, en, inner: f'<div class="panel"><h2>{T(ar, en)}</h2>{inner}</div>'
 def player(i, title, tall=False):
     return f'<iframe id="ytplayer" class="player{" tall" if tall else ""}" data-video="{i}" src="https://www.youtube-nocookie.com/embed/{i}?rel=0" title="{E(title)}" allowfullscreen allow="autoplay; encrypted-media; picture-in-picture; fullscreen"></iframe>'
+def curtain(i, title, cover, iso):
+    """In place of the player while the video is still private: the cover. app.js puts the player there once the time has come."""
+    return f'<img id="ytplayer" class="player" data-video="{i}" data-from="{E(iso)}" data-title="{E(title)}" src="{cover}" width="1280" height="720" alt="">'
 def actions(title): return f'<p class="actions"><a class="btn" href="{SUB}" rel="noopener">{T("اشترك في القناة", "Subscribe")}</a><button class="btn ghost" type="button" data-share="{E(title)}">{T("شارك الصفحة", "Share this page")}</button></p>'
 def video_ld(i, name, text, thumb, day, seconds=None, clips=None, url=""):
     d = {"@type": "VideoObject", "name": name, "description": text, "thumbnailUrl": [thumb], **({"uploadDate": day} if day else {}), "embedUrl": f"https://www.youtube.com/embed/{i}", "inLanguage": "ar", "publisher": {"@type": "Organization", "name": SITE["name_ar"], "url": URL + "/"}}
@@ -150,7 +154,7 @@ def lecture(c, d, live, sessions):
     pn = "".join(f'<a href="{place(c, x)[2]}">{T(*place(c, x)[3])}</a>' for x in near if x)
     way = [HOME, (f"/{c['slug']}/", c["short_ar"], c["short_en"]), (None, *no) if ses else (None, f"المحاضرة {n} من {c['data']['lectures']}", f"Lecture {n} of {c['data']['lectures']}")]
     body = head(d["title"]["ar"], d["title"]["en"], f'<p class="lec-q">{T(d["question"]["ar"], d["question"]["en"])}</p>' + enline(*lterms(c, key)), crumbs(*way)) + f"""
-<section class="block"><div class="wrap narrow">{player(i, v['title_ar'])}
+<section class="block"><div class="wrap narrow">{curtain(i, v['title_ar'], path + 'cover.jpg', v['premiere']) if wait and v.get('private') else player(i, v['title_ar'])}
 {pre}{actions(d['title']['ar'])}{panel("ملفّات الجلسة" if ses else "ملفّات المحاضرة", "Files of this session" if ses else "Lecture files", files)}
 {panel("عن الجلسة" if ses else "عن المحاضرة", "About this session" if ses else "About this lecture", para + f'<p class="kv"><b>{T("ما تحتاج إليه:", "What you need:")}</b> {T(d["needs"]["ar"], d["needs"]["en"])}</p>')}
 {panel("النتائج الأساسية", "Main results", '<ol class="results">' + "".join(f"<li>{T(r['ar'], r['en'])}</li>" for r in d["results"]) + "</ol>")}
@@ -198,7 +202,7 @@ def course(c):
                 if max(p["lectures"]) == n: rows += f'<li class="ses"><a href="{place(c, p)[2]}"><span class="n">{T("م", "P")}{k}</span><span><b>{T(p["title"]["ar"], p["title"]["en"])}</b><small>{T(p["question"]["ar"], p["question"]["en"])}</small></span></a></li>'
             if n not in L: INDEX.append({"u": f"/{slug}/", "x": 1, "ka": f"{c['short_ar']}، المحاضرة {n} (قريبًا)", "ke": f"{c['short_en']}, Lecture {n} (coming)", "ar": x["title_ar"], "en": x["title_en"], "sa": x["question_ar"], "se": x["question_en"], "b": " ".join([u["ar"], u["en"]] + lterms(c, n))})
         units += f'<div class="panel unit"><h3>{T(u["ar"], u["en"])}</h3><ul class="lectures">{rows}</ul></div>'
-    c["latest"] = sorted([*L.values(), *S.values()], key=lambda p: p["video"]["premiere"], reverse=True)[:3]
+    c["latest"] = nearest([*L.values(), *S.values()])
     pl = c.get("playlist"); start = f"/{slug}/1/"
     act = f'<p class="actions"><a class="btn" href="{start}">{T("ابدأ من المحاضرة الأولى" if c["kind"] == "lectures" else "ابدأ من الدرس الأوّل", "Start with Lecture 1" if c["kind"] == "lectures" else "Start with Lesson 1")}</a>' + (f'<a class="btn ghost" href="https://www.youtube.com/playlist?list={E(pl)}" rel="noopener">{T("قائمة التشغيل على يوتيوب", "YouTube playlist")}</a>' if pl else "") + f'<button class="btn ghost" type="button" data-share="{E(ct["ar"])}">{T("شارك المقرّر", "Share this course")}</button></p>'
     way = [HOME] + ([("/courses/", "المقرّرات", "Courses")] if len(COURSES) > 1 else []) + [(None, c["short_ar"], c["short_en"])]
@@ -251,7 +255,7 @@ def main():
     seen, shorts = set(), []
     for x in of("shorts"):
         if x[1]["show"] not in seen: seen.add(x[1]["show"]); shorts.append(x)
-    late = [(c, p) for c in COURSES for p in c["latest"]][:3]; lead = COURSES[0]
+    late = nearest([(c, p) for c in COURSES for p in c["latest"]], lambda x: x[1]); lead = COURSES[0]
     body = f"""<section class="hero"><div class="wrap"><h1>{T(SITE['tagline_ar'], SITE['tagline_en'])}</h1><p class="lede">{T(SITE['lede_ar'], SITE['lede_en'])}</p>
 <form class="search" role="search"><div class="field"><input id="search-input" type="search" autocomplete="off" placeholder="{T("ابحث عن موضوع أو محاضرة", "Search topics")}" aria-label="{T("بحث", "Search")}"><button class="go" type="submit">{T("بحث", "Search")}</button></div><div id="results" aria-live="polite"></div></form></div></section>"""
     body += block("المقرّرات" if many else "المقرّر", "Courses" if many else "The course", cards, "/courses/" if many else "")

@@ -1,0 +1,285 @@
+{
+ "title": {
+  "ar": "الذكاء الاصطناعي من الصفر",
+  "en": "Artificial intelligence from zero"
+ },
+ "lectures": 28,
+ "per_week": 1,
+ "language": "ar",
+ "needs": {
+  "ar": "الجمع والضرب ومبرهنة فيثاغورس. أمّا المتّجهات والمصفوفات والمشتقّات والاحتمال والبرمجة ببايثون فنبنيها داخل المقرّر، حين نحتاج إليها.",
+  "en": "Addition, multiplication and the theorem of Pythagoras. Vectors, matrices, derivatives, probability and programming in Python are built inside the course, when we need them."
+ },
+ "every_lecture": {
+  "ar": "من عَصَبون واحد إلى نموذج لغويّ صغير تبنيه بنفسك. لكلّ محاضرة فيلمها، وملاحظات مكتوبة مع البراهين، وبرامج تجرّبها، ومسائل مع حلولها.",
+  "en": "From a single neuron to a small language model that you build yourself. Every lecture has its film, written notes with the proofs, programs to try, and problems with solutions."
+ },
+ "units": [
+  {
+   "unit": 1,
+   "ar": "الصورة الكبرى",
+   "en": "The big picture",
+   "lectures": [
+    {
+     "lecture": 1,
+     "title_ar": "خليّة واحدة تتعلّم",
+     "title_en": "One cell learns",
+     "question_ar": "كيف تتعلّم آلة ما لم يكتبه لها أحد؟",
+     "question_en": "How does a machine learn what nobody wrote into it?"
+    }
+   ]
+  },
+  {
+   "unit": 2,
+   "ar": "العدّة الرياضيّة، نبنيها عند الحاجة",
+   "en": "The mathematics, built as needed",
+   "lectures": [
+    {
+     "lecture": 2,
+     "title_ar": "المتّجهات",
+     "title_en": "Vectors",
+     "question_ar": "من يصنع الأصفر على شاشة ليس فيها مصباح أصفر؟",
+     "question_en": "Who makes the yellow on a screen without a yellow lamp?"
+    },
+    {
+     "lecture": 3,
+     "title_ar": "المصفوفات",
+     "title_en": "Matrices",
+     "question_ar": "رأى دالتون الزهرة الورديّة زرقاء في النهار وحمراء على ضوء الشمعة. فماذا كان ينقص عينه؟",
+     "question_en": "Dalton saw a pink flower blue by day and red by candle light. What was missing in his eye?"
+    },
+    {
+     "lecture": 4,
+     "title_ar": "المشتقّة والتدرّج: أين الأسفل؟",
+     "title_en": "Derivatives and gradients: where is down?",
+     "question_ar": "كيف تجد بكتيريا بلا عين ولا أنف طريقها إلى الطعام؟ وكيف تجد آلة فيها مئات المقابض طريقها إلى خطأ أقلّ؟",
+     "question_en": "How does a bacterium with no eye and no nose find its way to food? And how does a machine with hundreds of knobs find its way to fewer mistakes?"
+    }
+   ]
+  },
+  {
+   "unit": 3,
+   "ar": "بايثون مختبرنا",
+   "en": "Python, our laboratory",
+   "lectures": [
+    {
+     "lecture": 5,
+     "title_ar": "بايثون: مختبرنا",
+     "title_en": "Python: our laboratory",
+     "question_ar": "كيف نخاطب الحاسوب، وكيف يحفظ الأعداد، ومتى يفسد خطأ صغير كلّ شيء؟",
+     "question_en": "How do we talk to a computer, how does it keep numbers, and when does a small error spoil everything?"
+    },
+    {
+     "lecture": 6,
+     "title_ar": "الموتِّرات والاشتقاق التلقائيّ: من المسؤول؟",
+     "title_en": "Tensors and automatic differentiation: who is responsible?",
+     "question_ar": "في الحساب آلاف العمليّات، وفي النموذج مليار مقبض. كم يؤثّر كلّ واحد منها في الجواب الأخير، وكيف نعرف ذلك بمشية واحدة؟",
+     "question_en": "A calculation has thousands of operations, a model has a billion knobs. How much does each one affect the final answer, and how do we find out in one pass?"
+    }
+   ]
+  },
+  {
+   "unit": 4,
+   "ar": "التعلّم من البيانات",
+   "en": "Learning from data",
+   "lectures": [
+    {
+     "lecture": 7,
+     "title_ar": "الانحدار الخطّيّ: الخطّ الذي قاس الكون",
+     "title_en": "Linear regression: the line that measured the universe",
+     "question_ar": "رسم هابل أفضل خطّ بين 24 مجرّة، فقال الخطّ إنّ الكون أصغر من الأرض. كيف يكون الخطّ هو الأفضل والجواب خاطئًا سبع مرّات؟",
+     "question_en": "Hubble drew the best line among 24 galaxies, and it said that the universe is younger than the Earth. How can the line be the best and the answer wrong by a factor of seven?"
+    },
+    {
+     "lecture": 8,
+     "title_ar": "النزول التدرّجيّ: جبل في الضباب",
+     "title_en": "Gradient descent: a mountain in the fog",
+     "question_ar": "ماشيان على الجبل نفسه: بخطوة 0.49 يصل الأوّل، وبخطوة 0.50 ينفجر الثاني. من وضع الجدار بينهما، ولماذا لا تنفجر عنده شبكة حقيقيّة؟",
+     "question_en": "Two walkers on the same mountain: with a step of 0.49 the first arrives, with 0.50 the second explodes. Who put the wall there, and why does a real network not explode at it?"
+    },
+    {
+     "lecture": 9,
+     "title_ar": "التصنيف والاحتمال: كيف يقول العَصَبون «ربّما»؟",
+     "title_en": "Classification and probability: how does a neuron say \"maybe\"?",
+     "question_ar": "نظروا إلى الرحلات التي تضرّرت فلم يروا أثرًا للبرد. ماذا كان سيقول عَصَبون واحد لو رأى الرحلات كلّها، ومتى نصدّقه؟",
+     "question_en": "They looked at the damaged flights and saw no effect of the cold. What would a single neuron have said about all the flights, and when should we believe it?"
+    },
+    {
+     "lecture": 10,
+     "title_ar": "فرط التخصيص والتعميم: هل تفهم الآلة أم تحفظ؟",
+     "title_en": "Overfitting and generalization: does the machine understand, or only remember?",
+     "question_ar": "أعطينا الآلة 500 رقم وأجوبة بالقرعة فحفظتها كلّها. فإذا نجحت في ما رأته، فماذا نعرف؟ وكم يكلّف كلّ مقبض زائد؟",
+     "question_en": "We gave the machine 500 digits with answers drawn by lot, and it learned them all by heart. If it succeeds in what it has seen, what do we know? And what does every extra knob cost?"
+    }
+   ]
+  },
+  {
+   "unit": 5,
+   "ar": "الشبكات العصبيّة",
+   "en": "Neural networks",
+   "lectures": [
+    {
+     "lecture": 11,
+     "title_ar": "من عَصَبون إلى شبكة",
+     "title_en": "From a neuron to a network",
+     "question_ar": "يعجز عَصَبون واحد عن مصباح الدرج. فماذا تضيف طبقة ثانية، ولماذا لا تكفي الخطوط المستقيمة؟",
+     "question_en": "One neuron cannot solve the lamp on the stairs. What does a second layer add, and why are straight lines not enough?"
+    },
+    {
+     "lecture": 12,
+     "title_ar": "الانتشار العكسيّ وقاعدة السلسلة",
+     "title_en": "Backpropagation and the chain rule",
+     "question_ar": "أخطأت الشبكة في جواب واحد. فما نصيب كلّ وزن من هذا الخطأ؟",
+     "question_en": "The network got one answer wrong. What is the share of each weight in that error?"
+    },
+    {
+     "lecture": 13,
+     "title_ar": "شبكة تقرأ خطّ اليد",
+     "title_en": "A network that reads handwriting",
+     "question_ar": "هل تقرأ شبكة كتبناها بأنفسنا أرقامًا لم ترها من قبل؟",
+     "question_en": "Can a network that we wrote ourselves read digits it has never seen?"
+    },
+    {
+     "lecture": 14,
+     "title_ar": "كيف ينجح التدريب فعلًا؟",
+     "title_en": "How does training really succeed?",
+     "question_ar": "الشبكة نفسها تتعلّم مرّة وتتوقّف مرّة. فما الذي يصنع الفرق؟",
+     "question_en": "The same network learns once and gets stuck another time. What makes the difference?"
+    }
+   ]
+  },
+  {
+   "unit": 6,
+   "ar": "كيف ترى الآلة؟",
+   "en": "How does a machine see?",
+   "lectures": [
+    {
+     "lecture": 15,
+     "title_ar": "الالتفاف: عَصَبون ينظر إلى رقعة",
+     "title_en": "Convolution: a neuron that looks at a patch",
+     "question_ar": "كيف تجد الآلة الحافّة في الصورة أينما كانت؟",
+     "question_en": "How does a machine find an edge in a picture, wherever it is?"
+    },
+    {
+     "lecture": 16,
+     "title_ar": "شبكة تتعرّف على الصور",
+     "title_en": "A network that recognizes pictures",
+     "question_ar": "ماذا تتعلّم الشبكة أن ترى من غير أن يخبرها أحد؟",
+     "question_en": "What does the network learn to see without being told?"
+    }
+   ]
+  },
+  {
+   "unit": 7,
+   "ar": "اللغة والتسلسل",
+   "en": "Language and sequences",
+   "lectures": [
+    {
+     "lecture": 17,
+     "title_ar": "من الكلمات إلى الأعداد: التضمين",
+     "title_en": "From words to numbers: embeddings",
+     "question_ar": "كيف تصير الكلمة سهمًا، ولماذا تتقارب الأسهم حين تتقارب المعاني؟",
+     "question_en": "How does a word become an arrow, and why are arrows close when meanings are close?"
+    },
+    {
+     "lecture": 18,
+     "title_ar": "ذاكرة التسلسل وحدودها",
+     "title_en": "The memory of a sequence, and its limits",
+     "question_ar": "كيف تتذكّر الشبكة أوّل الجملة حين تبلغ آخرها، ولماذا تنسى؟",
+     "question_en": "How does a network remember the start of a sentence when it reaches the end, and why does it forget?"
+    },
+    {
+     "lecture": 19,
+     "title_ar": "النموذج اللغويّ: ما الكلمة التالية؟",
+     "title_en": "The language model: what is the next word?",
+     "question_ar": "ماذا يتعلّم نموذج لا نطلب منه إلّا الكلمة التالية؟",
+     "question_en": "What does a model learn when all we ask of it is the next word?"
+    }
+   ]
+  },
+  {
+   "unit": 8,
+   "ar": "الانتباه والمُحوِّلات",
+   "en": "Attention and Transformers",
+   "lectures": [
+    {
+     "lecture": 20,
+     "title_ar": "الانتباه: بحث موزون",
+     "title_en": "Attention: a weighted search",
+     "question_ar": "كيف تعرف الآلة أيّ كلمة سابقة تهمّ الآن؟",
+     "question_en": "How does a machine know which earlier word matters now?"
+    },
+    {
+     "lecture": 21,
+     "title_ar": "الانتباه الذاتيّ ومتعدّد الرؤوس",
+     "title_en": "Self-attention and multi-head attention",
+     "question_ar": "ماذا يحدث حين تنظر كلّ كلمة إلى كلّ الكلمات، من عدّة زوايا معًا؟",
+     "question_en": "What happens when every word looks at all the words, from several points of view at once?"
+    },
+    {
+     "lecture": 22,
+     "title_ar": "كتلة المُحوِّل",
+     "title_en": "The Transformer block",
+     "question_ar": "ما القطع التي يُبنى منها المُحوِّل، وماذا يحدث إذا نزعنا واحدة منها؟",
+     "question_en": "What pieces is a Transformer built from, and what happens if we take one away?"
+    },
+    {
+     "lecture": 23,
+     "title_ar": "العمارة الكاملة بأسلوب GPT",
+     "title_en": "The complete GPT-style architecture",
+     "question_ar": "كيف نرصّ الكتل حتّى نصل إلى العمارة التي بُني عليها ChatGPT؟",
+     "question_en": "How do we stack the blocks into the architecture that ChatGPT is built on?"
+    }
+   ]
+  },
+  {
+   "unit": 9,
+   "ar": "ابنِ نموذجك الصغير",
+   "en": "Build your own small model",
+   "lectures": [
+    {
+     "lecture": 24,
+     "title_ar": "ندرّب نموذجًا لغويًّا صغيرًا من الصفر",
+     "title_en": "We train a small language model from scratch",
+     "question_ar": "ماذا يكتب نموذج درّبناه بأنفسنا من أوّل سطر؟",
+     "question_en": "What does a model write when we trained it ourselves from the first line?"
+    },
+    {
+     "lecture": 25,
+     "title_ar": "التوليد: درجة الحرارة وأخذ العيّنات",
+     "title_en": "Generating text: temperature and sampling",
+     "question_ar": "لماذا يجيب النموذج نفسه جوابًا مختلفًا كلّ مرّة؟",
+     "question_en": "Why does the same model give a different answer each time?"
+    },
+    {
+     "lecture": 26,
+     "title_ar": "من متنبّئ إلى مساعد: الضبط الدقيق",
+     "title_en": "From a predictor to an assistant: fine-tuning",
+     "question_ar": "كيف يصير نموذج يكمل الجمل مساعدًا يجيب عن سؤالك؟",
+     "question_en": "How does a model that completes sentences become an assistant that answers your question?"
+    }
+   ]
+  },
+  {
+   "unit": 10,
+   "ar": "الحدود",
+   "en": "The frontier",
+   "lectures": [
+    {
+     "lecture": 27,
+     "title_ar": "كيف تكبر النماذج العملاقة؟",
+     "title_en": "How do the giant models grow?",
+     "question_ar": "لماذا يتحسّن النموذج نفسه كلّما كبر، وكم يكلّف ذلك؟",
+     "question_en": "Why does the same model get better as it grows, and what does that cost?"
+    },
+    {
+     "lecture": 28,
+     "title_ar": "الحدود والسلامة والمواءمة",
+     "title_en": "Limits, safety and alignment",
+     "question_ar": "متى يخطئ النموذج وهو واثق، وكيف نجعله آمنًا، وإلى أين بعد هذا المقرّر؟",
+     "question_en": "When is a model wrong but sure of itself, how do we make it safe, and where do you go after this course?"
+    }
+   ]
+  }
+ ]
+}

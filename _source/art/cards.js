@@ -7,6 +7,10 @@ const ART={
  // a closed curve that winds three times around a fixed point: the winding number, Lecture 1
  topology:()=>{const c=P(t=>{const r=150+58*Math.cos(4*t/3+0.4);return[480+1.45*r*Math.cos(t),270+r*Math.sin(t)]},0,6*Math.PI,900);
   return `<path d="${c}" fill="none" stroke="#2bb3c0" stroke-width="18" opacity=".18"/><path d="${c}" fill="none" stroke="#5fd6df" stroke-width="5"/><circle cx="480" cy="270" r="26" fill="#f2b84b" opacity=".25"/><circle cx="480" cy="270" r="12" fill="#f2b84b"/>`},
+ // one lit neuron with its weights, and behind it the network that it grows into
+ ai:()=>{const X=[215,395,575,755],N=[4,5,5,3],y=(k,i)=>270+(i-(N[k]-1)/2)*92,w=(a,b,c)=>0.5+0.5*Math.sin(3.1*a+5.3*b+1.7*c);let s='';
+  for(let k=0;k<3;k++)for(let i=0;i<N[k];i++)for(let j=0;j<N[k+1];j++){const on=k===0&&j===2||k===1&&i===2;s+=`<line x1="${X[k]}" y1="${y(k,i)}" x2="${X[k+1]}" y2="${y(k+1,j)}" stroke="${on?'#5fd6df':'#7486ad'}" stroke-width="${on?(2+6*w(k,i,j)).toFixed(1):1.4}" opacity="${on?.95:.45}"/>`}
+  for(let k=0;k<4;k++)for(let i=0;i<N[k];i++){const me=k===1&&i===2;s+=(me?`<circle cx="${X[k]}" cy="${y(k,i)}" r="46" fill="#f2b84b" opacity=".22"/>`:'')+`<circle cx="${X[k]}" cy="${y(k,i)}" r="${me?27:15}" fill="${me?'#f2b84b':'#17264f'}" stroke="${me?'#f2b84b':k===0?'#5fd6df':'#8ea0c6'}" stroke-width="3.5"/>`}return s},
  // the first levels of the harmonic oscillator, each wave drawn at its own energy
  quantum:()=>{const H=[x=>1,x=>2*x,x=>4*x*x-2,x=>8*x**3-12*x],N=n=>1/Math.sqrt(2**n*[1,1,2,6][n]);let s=`<path d="${P(x=>[480+92*x,480-46*x*x],-3.05,3.05,200)}" fill="none" stroke="#f2b84b" stroke-width="5"/>`;
   for(let n=0;n<4;n++){const y=480-46*(2*n+1),w=Math.sqrt(2*n+1);s+=`<line x1="${480-92*w}" x2="${480+92*w}" y1="${y}" y2="${y}" stroke="#7486ad" stroke-width="2"/><path d="${P(x=>[480+92*x,y-50*N(n)*H[n](x)*Math.exp(-x*x/2)],-4,4,300)}" fill="none" stroke="#5fd6df" stroke-width="4.5"/>`}return s}};

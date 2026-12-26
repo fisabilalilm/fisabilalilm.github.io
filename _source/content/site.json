@@ -81,8 +81,8 @@
  ],
  "home_ar": "مقرّرات جامعية وأفلام علمية بالعربية، مجّانًا",
  "home_en": "Free university courses and science films in Arabic",
- "desc_ar": "تعلّم الفيزياء والعلوم بالعربية مجّانًا (free physics courses in Arabic): كورسات جامعية كاملة في ميكانيكا الكمّ (Quantum mechanics) والمادة الطوبولوجية (Topological matter)، وأفلام علمية ومقاطع قصيرة.",
- "desc_en": "Learn physics and science in Arabic for free: full university courses with proofs, simulation code and problems, animated science films, and short videos.",
+ "desc_ar": "تعلّم الفيزياء والعلوم والذكاء الاصطناعي بالعربية مجّانًا (free courses in Arabic): كورسات كاملة في ميكانيكا الكمّ (Quantum mechanics) والمادة الطوبولوجية (Topological matter) والذكاء الاصطناعي (AI)، وأفلام علمية ومقاطع قصيرة.",
+ "desc_en": "Learn physics, science and artificial intelligence in Arabic for free: full courses with proofs, code and problems, animated science films, and short videos.",
  "courses": [
   {
    "slug": "topology",
@@ -99,6 +99,22 @@
    "desc_ar": "كورس جامعيّ مجّانيّ بالعربية في المادة الطوبولوجية (Topological matter): 32 محاضرة من الصفر، من عدد اللفّات (winding number) وطور بيري (Berry phase) إلى العوازل الطوبولوجية (topological insulators)، مع البراهين والمحاكاة.",
    "desc_en": "A free university course in Arabic on topological matter: 32 lectures from zero, from winding numbers and the Berry phase to topological insulators, with proofs, simulation code and solved problems.",
    "workload": "PT16H"
+  },
+  {
+   "slug": "ai",
+   "kind": "lectures",
+   "data": "ai.json",
+   "short_ar": "الذكاء الاصطناعي",
+   "short_en": "Artificial intelligence",
+   "count_ar": "مقرّر من 28 محاضرة",
+   "count_en": "Course in 28 lectures",
+   "rhythm_ar": "محاضرة جديدة كلّ خميس، بدءًا من 7 يناير 2027",
+   "rhythm_en": "A new lecture every Thursday, from 7 January 2027",
+   "seo_ar": "Machine learning، كورس مجّانيّ بالعربية",
+   "seo_en": "free machine learning course in Arabic",
+   "desc_ar": "كورس كامل مجّانيّ بالعربية في الذكاء الاصطناعي (AI) وتعلّم الآلة (Machine learning): 28 محاضرة من الصفر، من عَصَبون واحد (neuron) إلى الشبكات العصبيّة (neural networks) والمُحوِّلات (Transformers) ونموذج لغويّ تبنيه بنفسك.",
+   "desc_en": "A complete free course in Arabic on artificial intelligence and machine learning: 28 lectures from zero, from a single neuron to neural networks, Transformers and a small language model that you build yourself.",
+   "workload": "PT13H"
   },
   {
    "slug": "quantum",
