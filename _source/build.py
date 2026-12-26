@@ -116,23 +116,29 @@ def video_ld(i, name, text, thumb, day, seconds=None, clips=None, url=""):
     return d
 
 # ---------- courses ----------
-def lcard(c, n, d, wide=False, first=False):
-    v = d["video"]; u = f"/{c['slug']}/{n}/"; dur = f'<span class="badge len" dir="ltr">{clock(v["duration_s"])}</span>' if v.get("duration_s") else ""
+def solved(d): return d.get("kind") == "problems"      # a video of solved problems on a few lectures; everything else is a lecture
+def place(c, d):
+    """Number, folder in the content, address and name of a lecture or of a problem session."""
+    n = int(d["session" if solved(d) else "lecture"])
+    return (n, f"P{n:02d}", f"/{c['slug']}/problems/{n}/", (f"جلسة المسائل {n}", f"Problem session {n}")) if solved(d) else (n, f"{n:02d}", f"/{c['slug']}/{n}/", (f"المحاضرة {n}", f"Lecture {n}"))
+def lcard(c, d, wide=False, first=False):
+    v = d["video"]; u, no = place(c, d)[2:]; dur = f'<span class="badge len" dir="ltr">{clock(v["duration_s"])}</span>' if v.get("duration_s") else ""
     return f"""<a class="card{' wide' if wide else ''}" href="{u}"><div class="thumb"><img {lazy(first)} src="{u}cover-640.webp" srcset="{u}cover-640.webp 640w, {u}cover.jpg 1280w" sizes="{'(max-width:700px) 95vw, 600px' if wide else '(max-width:700px) 95vw, 350px'}" width="640" height="360" alt="">{dur}</div>
-<div class="body"><div class="no">{T(f"المحاضرة {n}", f"Lecture {n}")}</div><div class="ct">{T(d['title']['ar'], d['title']['en'])}</div><div class="cq">{T(d['question']['ar'], d['question']['en'])}</div>{soon(v['premiere']) if upcoming(v) else ''}</div></a>"""
+<div class="body"><div class="no">{T(*no)}</div><div class="ct">{T(d['title']['ar'], d['title']['en'])}</div><div class="cq">{T(d['question']['ar'], d['question']['en'])}</div>{soon(v['premiere']) if upcoming(v) else ''}</div></a>"""
 
-def lterms(c, n): return TERMS.get(c["slug"], {}).get(str(n), [])
-def lecture(c, n, d, live):
-    v = d["video"]; i = v["youtube_id"]; wait = upcoming(v); src = f"{C}/{c['slug']}/{n:02d}"; path = f"/{c['slug']}/{n}/"; ct = c["data"]["title"]
+def lterms(c, n): return TERMS.get(c["slug"], {}).get(str(n), [])      # n: 3 = Lecture 3, "P1" = problem session 1
+def lecture(c, d, live, sessions):
+    n, folder, path, no = place(c, d); ses = solved(d); key = f"P{n}" if ses else n
+    v = d["video"]; i = v["youtube_id"]; wait = upcoming(v); src = f"{C}/{c['slug']}/{folder}"; ct = c["data"]["title"]
     have = [f for f in d["files"] if f["kind"] != "cover" and os.path.exists(f"{src}/{f['name']}")]
-    names = {"notes": ("ملاحظات المحاضرة (PDF)", "Lecture notes (PDF)"), "code": ("برامج المحاكاة (ZIP)", "Simulation code (ZIP)"),
+    names = {"notes": ("ملاحظات المحاضرة (PDF)", "Lecture notes (PDF)"), "code": ("برامج الحساب (ZIP)", "Code that checks the answers (ZIP)") if ses else ("برامج المحاكاة (ZIP)", "Simulation code (ZIP)"),
              "captions_ar": ("الترجمة العربية (SRT)", "Arabic captions (SRT)"), "captions_en": ("الترجمة الإنجليزية (SRT)", "English captions (SRT)")}
     if have:
         for f in have: shutil.copy(f"{src}/{f['name']}", OUT + path + f["name"])
         files = '<div class="downloads">' + "".join(f'<a class="dl{" primary" if f["kind"]=="notes" else ""}" href="{path}{E(f["name"])}" download><span><b>{T(*names[f["kind"]])}</b>{f"<small>{T(f["ar"], f["en"])}</small>" if f.get("ar") else ""}</span><span class="s" dir="ltr">{size(f["bytes"])}</span></a>' for f in have) + "</div>"
     else:
         note = [f for f in d["files"] if f["kind"] in ("notes", "code")]
-        files = '<ul class="plain">' + "".join(f"<li><b>{T(*names[f['kind']])}</b><br>{T(f['ar'], f['en'])}</li>" for f in note) + f"</ul><p class=note>{T('تُنشر هذه الملفّات هنا، على هذه الصفحة نفسها، مع العرض الأوّل للمحاضرة.', 'These files appear here, on this same page, when the lecture premieres.')}</p>"
+        files = '<ul class="plain">' + "".join(f"<li><b>{T(*names[f['kind']])}</b><br>{T(f['ar'], f['en'])}</li>" for f in note) + f"</ul><p class=note>{T('تُنشر هذه الملفّات هنا، على هذه الصفحة نفسها، مع العرض الأوّل' + (' للجلسة.' if ses else ' للمحاضرة.'), f"These files appear here, on this same page, when the {'session' if ses else 'lecture'} premieres.")}</p>"
     para = "".join(f"<p>{T(a, e)}</p>" for a, e in zip(d["summary"]["ar"], d["summary"]["en"]))
     refs = "".join(f"<li>{E(r['text'])}{f' <a href="{E(r["url"])}" rel="noopener">{E(re.sub("^https?://", "", r["url"]))}</a>' if r.get("url") else ''}</li>" for r in d["references"])
     tr = d.get("transcript"); trs = ""
@@ -140,23 +146,24 @@ def lecture(c, n, d, live):
         row = lambda x: f'<span class="tm" dir="ltr">{clock(x["t"])}</span>'
         trs = panel("النصّ الكامل", "Full transcript", '<div class="transcript" tabindex="0">' + "\x05" + "".join(f'<p>{row(x)}{E(x["text"])}</p>' for x in tr["ar"]) + "\x06" + "".join(f'<p>{row(x)}{E(x["text"])}</p>' for x in tr["en"]) + "\x07</div>")
     pre = f'<p class="note" data-until="{v["premiere"]}">{T("العرض الأوّل يوم", "Premieres on")} {date(v["premiere"])} <time datetime="{v["premiere"]}">{when(v["premiere"]):%H:%M} UTC</time></p>' if wait else ""
-    pn = "".join(f'<a href="/{c["slug"]}/{k}/">{T(f"المحاضرة {k}", f"Lecture {k}")}</a>' for k in (n - 1, n + 1) if k in live)
-    way = [HOME, (f"/{c['slug']}/", c["short_ar"], c["short_en"]), (None, f"المحاضرة {n} من {c['data']['lectures']}", f"Lecture {n} of {c['data']['lectures']}")]
-    body = head(d["title"]["ar"], d["title"]["en"], f'<p class="lec-q">{T(d["question"]["ar"], d["question"]["en"])}</p>' + enline(*lterms(c, n)), crumbs(*way)) + f"""
+    near = [live.get(k) for k in d["lectures"]] + [sessions.get(n - 1), sessions.get(n + 1)] if ses else [live.get(n - 1), live.get(n + 1)] + [x for x in sessions.values() if n in x["lectures"]]
+    pn = "".join(f'<a href="{place(c, x)[2]}">{T(*place(c, x)[3])}</a>' for x in near if x)
+    way = [HOME, (f"/{c['slug']}/", c["short_ar"], c["short_en"]), (None, *no) if ses else (None, f"المحاضرة {n} من {c['data']['lectures']}", f"Lecture {n} of {c['data']['lectures']}")]
+    body = head(d["title"]["ar"], d["title"]["en"], f'<p class="lec-q">{T(d["question"]["ar"], d["question"]["en"])}</p>' + enline(*lterms(c, key)), crumbs(*way)) + f"""
 <section class="block"><div class="wrap narrow">{player(i, v['title_ar'])}
-{pre}{actions(d['title']['ar'])}{panel("ملفّات المحاضرة", "Lecture files", files)}
-{panel("عن المحاضرة", "About this lecture", para + f'<p class="kv"><b>{T("ما تحتاج إليه:", "What you need:")}</b> {T(d["needs"]["ar"], d["needs"]["en"])}</p>')}
+{pre}{actions(d['title']['ar'])}{panel("ملفّات الجلسة" if ses else "ملفّات المحاضرة", "Files of this session" if ses else "Lecture files", files)}
+{panel("عن الجلسة" if ses else "عن المحاضرة", "About this session" if ses else "About this lecture", para + f'<p class="kv"><b>{T("ما تحتاج إليه:", "What you need:")}</b> {T(d["needs"]["ar"], d["needs"]["en"])}</p>')}
 {panel("النتائج الأساسية", "Main results", '<ol class="results">' + "".join(f"<li>{T(r['ar'], r['en'])}</li>" for r in d["results"]) + "</ol>")}
 {panel("المحطّات", "Chapters", '<ul class="chapters">' + "".join(f'<li><button type="button" data-seek="{int(x["t"])}"><span class="tm" dir="ltr">{clock(x["t"])}</span><span>{T(x["ar"], x["en"])}</span></button></li>' for x in d["chapters"]) + "</ul>")}
 {panel("المراجع", "References", f'<ol class="refs" dir="ltr" lang="en">{refs}</ol>')}{trs}<div class="pn">{pn}</div></div></section>"""
     thumb = f"{URL}{path}cover.jpg"; vid = None if wait else video_ld(i, v["title_ar"], " ".join(d["summary"]["ar"]), thumb, v["premiere"], v.get("duration_s"), d["chapters"], URL + path)
     def ld(lang):
-        res = {"@type": "LearningResource", "name": d["title"][lang], "description": d["summary"][lang][0], "inLanguage": "ar", "learningResourceType": "Lecture", "keywords": ", ".join(lterms(c, n)), "isAccessibleForFree": True, "url": f"{URL}{'/en' if lang == 'en' else ''}{path}", "image": thumb, "isPartOf": {"@type": "Course", "name": ct[lang], "url": f"{URL}/{c['slug']}/"}}
+        res = {"@type": "LearningResource", "name": d["title"][lang], "description": d["summary"][lang][0], "inLanguage": "ar", "learningResourceType": "Solved problems" if ses else "Lecture", "keywords": ", ".join(lterms(c, key)), "isAccessibleForFree": True, "url": f"{URL}{'/en' if lang == 'en' else ''}{path}", "image": thumb, "isPartOf": {"@type": "Course", "name": ct[lang], "url": f"{URL}/{c['slug']}/"}}
         return [res, crumb_ld(lang, way)] + ([vid] if vid else [])
-    add(path, (f"{d['title']['ar']} ({(lterms(c, n) or [d['title']['en']])[0]}) | {c['short_ar']}، المحاضرة {n}", f"{d['title']['en']} | {c['short_en']}, Lecture {n}"),
-        (", ".join(lterms(c, n)[:2]) + ". " + d["summary"]["ar"][0] + " " + d["summary"]["ar"][-1], d["summary"]["en"][0] + " " + d["summary"]["en"][-1]), body, "course", (path + "cover.jpg", path + "cover.jpg", 1280, 720), ld, vid)
-    INDEX.append({"u": path, "x": 1, "ka": f"{c['short_ar']}، المحاضرة {n}", "ke": f"{c['short_en']}, Lecture {n}", "ar": d["title"]["ar"], "en": d["title"]["en"], "sa": d["question"]["ar"], "se": d["question"]["en"],
-        "b": " ".join(lterms(c, n) + d["summary"]["ar"] + d["summary"]["en"] + [x[k] for x in d["results"] + d["chapters"] for k in ("ar", "en")] + [x["text"] for k in ("ar", "en") for x in (tr or {}).get(k, [])])})
+    add(path, (f"{d['title']['ar']} ({(lterms(c, key) or [d['title']['en']])[0]}) | {c['short_ar']}" + ("" if ses else f"، {no[0]}"), f"{d['title']['en']} | {c['short_en']}" + ("" if ses else f", {no[1]}")),
+        (", ".join(lterms(c, key)[:2]) + ". " + d["summary"]["ar"][0] + " " + d["summary"]["ar"][-1], d["summary"]["en"][0] + " " + d["summary"]["en"][-1]), body, "course", (path + "cover.jpg", path + "cover.jpg", 1280, 720), ld, vid)
+    INDEX.append({"u": path, "x": 1, "ka": f"{c['short_ar']}، {no[0]}", "ke": f"{c['short_en']}, {no[1]}", "ar": d["title"]["ar"], "en": d["title"]["en"], "sa": d["question"]["ar"], "se": d["question"]["en"],
+        "b": " ".join(lterms(c, key) + d["summary"]["ar"] + d["summary"]["en"] + [x[k] for x in d["results"] + d["chapters"] for k in ("ar", "en")] + [x["text"] for k in ("ar", "en") for x in (tr or {}).get(k, [])])})
 
 term = lambda x: f'<small lang="en"><bdi>\x01{E(x["title_en"])}\x02\x03</bdi></small>'      # Arabic page only
 def lesson(c, u, x, total):
@@ -170,15 +177,16 @@ def lesson(c, u, x, total):
     add(path, (f"{x['title_ar']} ({x['title_en']}) | {c['short_ar']}" + (f"، الدرس {n}" if len(x["title_ar"] + x["title_en"]) < 75 else ""), f"{x['title_en']} | {c['short_en']} in Arabic, Lesson {n}"), desc, body, "course", (f"/assets/share-{c['slug']}-ar.jpg", f"/assets/share-{c['slug']}-en.jpg", 1200, 630), lambda lang: ([vid] if x.get("date") else []) + [crumb_ld(lang, way)], vid)
     INDEX.append({"u": path, "x": 1, "ka": f"{c['short_ar']}، الدرس {n}", "ke": f"{c['short_en']}, Lesson {n}", "ar": x["title_ar"], "en": x["title_en"], "sa": u["ar"], "se": u["en"], "b": ct["ar"] + " " + ct["en"]})
 
+NEWEST = lambda ps: ("أحدث المحاضرات والمسائل", "Latest lectures and problems") if any(map(solved, ps)) else ("أحدث المحاضرات", "Latest lectures")
 def course(c):
-    d, slug = c["data"], c["slug"]; ct = d["title"]; total = d["lectures"]; units = ""; L = {}
+    d, slug = c["data"], c["slug"]; ct = d["title"]; total = d["lectures"]; units = ""; L, S = {}, {}      # L: lectures, S: problem sessions
     if c["kind"] == "lectures":
         for f in sorted(os.listdir(f"{C}/{slug}")):
-            if os.path.exists(f"{C}/{slug}/{f}/page.json"): p = load(f"{C}/{slug}/{f}/page.json"); L[int(p["lecture"])] = p
-        for n, p in L.items():
-            os.makedirs(f"{OUT}/{slug}/{n}", exist_ok=True); cover = next(f["name"] for f in p["files"] if f["kind"] == "cover")
-            im = Image.open(f"{C}/{slug}/{n:02d}/{cover}").convert("RGB"); im.thumbnail((1280, 720)); im.save(f"{OUT}/{slug}/{n}/cover.jpg", quality=84, optimize=True, progressive=True)
-            im.resize((640, 360), Image.LANCZOS).save(f"{OUT}/{slug}/{n}/cover-640.webp", quality=80, method=6); lecture(c, n, p, L)
+            if os.path.exists(f"{C}/{slug}/{f}/page.json"): p = load(f"{C}/{slug}/{f}/page.json"); (S if solved(p) else L)[place(c, p)[0]] = p
+        for p in [*L.values(), *S.values()]:
+            _, folder, path, _ = place(c, p); BOTH.add(path); os.makedirs(OUT + path, exist_ok=True); cover = next(f["name"] for f in p["files"] if f["kind"] == "cover")
+            im = Image.open(f"{C}/{slug}/{folder}/{cover}").convert("RGB"); im.thumbnail((1280, 720)); im.save(f"{OUT}{path}cover.jpg", quality=84, optimize=True, progressive=True)
+            im.resize((640, 360), Image.LANCZOS).save(f"{OUT}{path}cover-640.webp", quality=80, method=6); lecture(c, p, L, S)
     for u in d["units"]:
         rows = ""
         for x in u["lectures"]:
@@ -186,14 +194,16 @@ def course(c):
             if c["kind"] == "lessons": lesson(c, u, x, total); rows += f'<li><a href="/{slug}/{n}/"><span class="n">{n}</span><span><b>{T(x["title_ar"], x["title_en"])}</b>{term(x)}</span><em dir="ltr">{clock(x["seconds"])}</em></a></li>'; continue
             inner = f'<span class="n">{n}</span><span><b>{T(x["title_ar"], x["title_en"])}</b><small>{T(x["question_ar"], x["question_en"])}</small>{enline(*lterms(c, n))}</span>'
             rows += f'<li><a href="/{slug}/{n}/">{inner}</a></li>' if n in L else f'<li><div>{inner}<em>{T("قريبًا", "Coming")}</em></div></li>'
+            for k, p in S.items():      # a session stands under the last lecture it belongs to
+                if max(p["lectures"]) == n: rows += f'<li class="ses"><a href="{place(c, p)[2]}"><span class="n">{T("م", "P")}{k}</span><span><b>{T(p["title"]["ar"], p["title"]["en"])}</b><small>{T(p["question"]["ar"], p["question"]["en"])}</small></span></a></li>'
             if n not in L: INDEX.append({"u": f"/{slug}/", "x": 1, "ka": f"{c['short_ar']}، المحاضرة {n} (قريبًا)", "ke": f"{c['short_en']}, Lecture {n} (coming)", "ar": x["title_ar"], "en": x["title_en"], "sa": x["question_ar"], "se": x["question_en"], "b": " ".join([u["ar"], u["en"]] + lterms(c, n))})
         units += f'<div class="panel unit"><h3>{T(u["ar"], u["en"])}</h3><ul class="lectures">{rows}</ul></div>'
-    c["latest"] = [(n, L[n]) for n in sorted(L, reverse=True)[:3]]
+    c["latest"] = sorted([*L.values(), *S.values()], key=lambda p: p["video"]["premiere"], reverse=True)[:3]
     pl = c.get("playlist"); start = f"/{slug}/1/"
     act = f'<p class="actions"><a class="btn" href="{start}">{T("ابدأ من المحاضرة الأولى" if c["kind"] == "lectures" else "ابدأ من الدرس الأوّل", "Start with Lecture 1" if c["kind"] == "lectures" else "Start with Lesson 1")}</a>' + (f'<a class="btn ghost" href="https://www.youtube.com/playlist?list={E(pl)}" rel="noopener">{T("قائمة التشغيل على يوتيوب", "YouTube playlist")}</a>' if pl else "") + f'<button class="btn ghost" type="button" data-share="{E(ct["ar"])}">{T("شارك المقرّر", "Share this course")}</button></p>'
     way = [HOME] + ([("/courses/", "المقرّرات", "Courses")] if len(COURSES) > 1 else []) + [(None, c["short_ar"], c["short_en"])]
     body = head(ct["ar"], ct["en"], f'<p class="lede">{T(d["every_lecture"]["ar"], d["every_lecture"]["en"])}</p><p class="kv">{T(c["rhythm_ar"], c["rhythm_en"])}</p>{act}', crumbs(*way))
-    if L: body += block("أحدث المحاضرات", "Latest lectures", '<div class="cards">' + "".join(lcard(c, n, p, len(L) == 1, k == 0) for k, (n, p) in enumerate(c["latest"])) + "</div>")
+    if L: body += block(*NEWEST(c["latest"]), '<div class="cards">' + "".join(lcard(c, p, len(c["latest"]) == 1, k == 0) for k, p in enumerate(c["latest"])) + "</div>")
     if d.get("needs"): body += block("ما تحتاج إليه", "What you need", f'<div class="panel"><p>{T(d["needs"]["ar"], d["needs"]["en"])}</p></div>')
     body += block("خطّة المقرّر", "The full plan", units)
     def ld(lang):
@@ -241,11 +251,11 @@ def main():
     seen, shorts = set(), []
     for x in of("shorts"):
         if x[1]["show"] not in seen: seen.add(x[1]["show"]); shorts.append(x)
-    late = [(c, n, p) for c in COURSES for n, p in c["latest"]][:3]; lead = COURSES[0]
+    late = [(c, p) for c in COURSES for p in c["latest"]][:3]; lead = COURSES[0]
     body = f"""<section class="hero"><div class="wrap"><h1>{T(SITE['tagline_ar'], SITE['tagline_en'])}</h1><p class="lede">{T(SITE['lede_ar'], SITE['lede_en'])}</p>
 <form class="search" role="search"><div class="field"><input id="search-input" type="search" autocomplete="off" placeholder="{T("ابحث عن موضوع أو محاضرة", "Search topics")}" aria-label="{T("بحث", "Search")}"><button class="go" type="submit">{T("بحث", "Search")}</button></div><div id="results" aria-live="polite"></div></form></div></section>"""
     body += block("المقرّرات" if many else "المقرّر", "Courses" if many else "The course", cards, "/courses/" if many else "")
-    if late: body += block("أحدث المحاضرات", "Latest lectures", '<div class="cards">' + "".join(lcard(*x, len(late) == 1) for x in late) + "</div>", f"/{lead['slug']}/")
+    if late: body += block(*NEWEST([p for _, p in late]), '<div class="cards">' + "".join(lcard(*x, len(late) == 1) for x in late) + "</div>", f"/{lead['slug']}/")
     body += block("الأفلام", "Films", '<div class="cards films">' + "".join(vcard(*x) for x in pick) + "</div>", "/films/") + block("مقاطع قصيرة", "Shorts", '<div class="cards shorts">' + "".join(vcard(*x) for x in shorts[:4]) + "</div>", "/shorts/")
     org = {"@type": "Organization", "name": SITE["name_ar"], "alternateName": SITE["name_en"], "url": URL + "/", "logo": f"{URL}/assets/logo-512.png", "sameAs": [SITE["youtube"]]}
     add("/", (f"{SITE['name_ar']} | {SITE['home_ar']}", f"{SITE['name_en']} | {SITE['home_en']}"), (SITE["desc_ar"], SITE["desc_en"]), body, "home",
