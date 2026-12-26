@@ -87,7 +87,7 @@
      "lecture": 7,
      "title_ar": "الانحدار الخطّيّ: الخطّ الذي قاس الكون",
      "title_en": "Linear regression: the line that measured the universe",
-     "question_ar": "رسم هابل أفضل خطّ بين 24 مجرّة، فقال الخطّ إنّ الكون أصغر من الأرض. كيف يكون الخطّ هو الأفضل والجواب خاطئًا سبع مرّات؟",
+     "question_ar": "رسم هابل أفضل خطّ بين 24 مجرّة، فقال الخطّ إنّ الكون أصغر عمرًا من الأرض. كيف يكون الخطّ هو الأفضل والجواب خاطئًا سبع مرّات؟",
      "question_en": "Hubble drew the best line among 24 galaxies, and it said that the universe is younger than the Earth. How can the line be the best and the answer wrong by a factor of seven?"
     },
     {
@@ -122,7 +122,7 @@
      "lecture": 11,
      "title_ar": "من عَصَبون إلى شبكة",
      "title_en": "From a neuron to a network",
-     "question_ar": "يعجز عَصَبون واحد عن مصباح الدرج. فماذا تضيف طبقة ثانية، ولماذا لا تكفي الخطوط المستقيمة؟",
+     "question_ar": "يعجز عَصَبون واحد عن مصباح السلّم. فماذا تضيف طبقة ثانية، ولماذا لا تكفي الخطوط المستقيمة؟",
      "question_en": "One neuron cannot solve the lamp on the stairs. What does a second layer add, and why are straight lines not enough?"
     },
     {
