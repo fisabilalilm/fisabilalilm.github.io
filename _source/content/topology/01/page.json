@@ -3,6 +3,7 @@
   "ar": "المادة الطوبولوجية: من الصفر إلى حدود البحث",
   "en": "Topological matter: from zero to the edge of research"
  },
+ "kind": "lecture",
  "lecture": 1,
  "title": {
   "ar": "العدد الذي لا يخطئ",
@@ -19,7 +20,7 @@
  "summary": {
   "ar": [
    "في ليلة من فبراير 1980، ثبت قلم في مختبر في غرونوبل عند عدد واحد، ولم تستطع الشوائب أن تحرّكه. من أين يأتي عدد لا يخطئ في مادة مليئة بالعيوب؟",
-   "هذه المحاضرة الأولى من مقرّر كامل في المادة الطوبولوجية (topological matter)، من الصفر إلى أبحاث اليوم، بالعربية الفصحى، مع البراهين والمحاكاة. نبني فيها عدد اللفّ (winding number) من أوّله، ونبرهن أنّه عدد صحيح دائمًا، وأنّ الشوائب لا تغيّره ما بقيت الفجوة (gap) مفتوحة، ثمّ نراه حيًّا في حلقة من موصل فائق (superconductor)."
+   "هذه المحاضرة الأولى من مقرّر كامل في المادة الطوبولوجية (topological matter)، من الصفر إلى أبحاث اليوم، بالعربية الفصحى، مع البراهين والمحاكاة. نبني فيها عدد اللفّات (winding number) من أوّله، ونبرهن أنّه عدد صحيح دائمًا، وأنّ الشوائب لا تغيّره ما بقيت الفجوة (gap) مفتوحة، ثمّ نراه حيًّا في حلقة من موصل فائق (superconductor)."
   ],
   "en": [
    "One night in February 1980 a pen in a laboratory in Grenoble stopped at one number, and no impurity could move it. Where does a number that cannot err come from, in a material full of defects?",
@@ -45,12 +46,12 @@
   }
  ],
  "video": {
-  "youtube_id": "ghoQ218LOqw",
+  "youtube_id": "QTGlo6cye1w",
   "premiere": "2027-01-04T18:00:00Z",
   "title_ar": "لماذا تعطي الشريحة الملوّثة عددًا لا يخطئ أبدًا؟ | المادة الطوبولوجية، المحاضرة 1",
   "title_en": "Why does a dirty chip never get this number wrong? | Topological Matter, Lecture 1 (in Arabic)",
   "language": "ar",
-  "duration_s": 1747.6
+  "duration_s": 1912.4
  },
  "chapters": [
   {
@@ -59,32 +60,32 @@
    "en": "The puzzle"
   },
   {
-   "t": 267,
+   "t": 324,
    "ar": "من أين يأتي العدد الصحيح؟",
    "en": "Where does the integer come from?"
   },
   {
-   "t": 654,
+   "t": 739,
    "ar": "لماذا لا تغيّره الشوائب؟",
    "en": "Why can impurities not change it?"
   },
   {
-   "t": 883,
+   "t": 985,
    "ar": "كيف يتغيّر العدد؟",
    "en": "How does the number change?"
   },
   {
-   "t": 1103,
+   "t": 1239,
    "ar": "العدد يفرض وجود الصفر",
    "en": "The number forces a zero to exist"
   },
   {
-   "t": 1294,
+   "t": 1442,
    "ar": "عدد صحيح في قطعة معدن",
    "en": "An integer in a piece of metal"
   },
   {
-   "t": 1535,
+   "t": 1699,
    "ar": "السبّورة كلّها",
    "en": "The whole board"
   }
@@ -93,14 +94,14 @@
   {
    "kind": "notes",
    "name": "L01_notes.pdf",
-   "bytes": 445574,
+   "bytes": 451124,
    "ar": "النصّ الكامل مع البراهين، والأشكال، وستّ مسائل مع حلولها، والمراجع",
    "en": "Full text with proofs, figures, six problems with solutions, references"
   },
   {
    "kind": "code",
    "name": "L01_code.zip",
-   "bytes": 2066427,
+   "bytes": 2047806,
    "ar": "محاكاة شبكة إلكترونات في مجال مغناطيسيّ (معادلة شرودنغر)، وحلقة موصل فائق (معادلة غينزبورغ ولانداو)، ورسم كلّ الأشكال",
    "en": "Simulation of a lattice of electrons in a magnetic field (Schrödinger equation), of a superconducting ring (Ginzburg-Landau equation), and all figures"
   },
@@ -112,12 +113,12 @@
   {
    "kind": "captions_ar",
    "name": "L01_ar.srt",
-   "bytes": 41772
+   "bytes": 46285
   },
   {
    "kind": "captions_en",
    "name": "L01_en.srt",
-   "bytes": 37677
+   "bytes": 41817
   }
  ],
  "references": [

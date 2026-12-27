@@ -1,0 +1,165 @@
+{
+ "course": {
+  "ar": "المادة الطوبولوجية: من الصفر إلى حدود البحث",
+  "en": "Topological matter: from zero to the edge of research"
+ },
+ "kind": "problems",
+ "session": 1,
+ "lectures": [
+  1,
+  2
+ ],
+ "title": {
+  "ar": "جلسة المسائل الأولى: سبع مسائل من المحاضرتين 1 و2",
+  "en": "Problem session 1: seven problems from Lectures 1 and 2"
+ },
+ "question": {
+  "ar": "كم دوّامة في سلك جهاز الرنين؟",
+  "en": "How many vortices fill the wire of an MRI magnet?"
+ },
+ "needs": {
+  "ar": "المحاضرتان الأولى والثانية",
+  "en": "Lectures 1 and 2"
+ },
+ "summary": {
+  "ar": [
+   "سبع مسائل من المحاضرتين الأولى والثانية، نحلّها سطرًا سطرًا: من عدد لفّات نقرؤه بالعين، إلى خمسمئة مليون دوّامة في كلّ مليمتر مربّع من سلك مغناطيس المستشفى.",
+   "الطريقة واحدة في كلّ مسألة: ما نعرف، وما نريد، ثمّ الحلّ، ثمّ الشكّ في الجواب بالوحدات وبحالة نعرف جوابها وبالحاسوب. بعد كلّ سؤال سكتة قصيرة: أوقفوا الفيديو، وحاولوا وحدكم."
+  ],
+  "en": [
+   "Seven problems from Lectures 1 and 2, solved line by line: from a winding number read by eye to five hundred million vortices in every square millimetre of the wire of a hospital magnet.",
+   "Every problem follows the same method: what we know, what we want, the solution, then doubt, with units, with a case whose answer we know, and with a computer. After each question there is a short silence: pause the video and try it on your own."
+  ]
+ },
+ "results": [
+  {
+   "ar": "عدد اللفّات يُقرأ بالعين: الحدّ الأطول هو الذي يقرّر، والحاسوب يحتاج إلى نقاط أكثر من ضعف العدد (aliasing)",
+   "en": "A winding number can be read by eye: the longest term decides it, and a computer needs more points than twice the number (aliasing)"
+  },
+  {
+   "ar": "حين يتساوى سهمان يقفز العدد من 2 إلى -1 في ثلاث لمسات معًا، وهذا ما يحدث في طبقتين من الغرافين",
+   "en": "When two arrows become equal the number jumps from 2 to -1 in three simultaneous touches, as in bilayer graphene"
+  },
+  {
+   "ar": "في أسطوانة رقيقة الجدار تقتسم الحركة والمجال عدد اللفّات، فتصير الدرجة أقصر من كمّ الفيض",
+   "en": "In a cylinder with a thin wall the motion and the field share the winding number, so the step is shorter than the flux quantum"
+  },
+  {
+   "ar": "أكبر تيّار تحمله حلقة فائقة هو أيضًا آخر تيّار يثبت (depairing current)",
+   "en": "The largest current of a superconducting ring is also the last one that is stable (depairing current)"
+  },
+  {
+   "ar": "في صفّ واحد من الأسهم ينقص الاتفاق نقصانًا أسّيًّا عند كلّ حرارة (correlation length)",
+   "en": "In a single row of arrows the agreement decays exponentially at every temperature (correlation length)"
+  },
+  {
+   "ar": "عند القفزة الكونيّة يكون في غشاء الهيليوم أقلّ من طبقة واحدة من الذرّات الفائقة، وأسّ الارتباط ربع",
+   "en": "At the universal jump a helium film holds less than one layer of superfluid atoms, and the exponent of the correlations is one quarter"
+  },
+  {
+   "ar": "الدوّامات تصطفّ في مثلّثات، ونحو خمسمئة مليون منها تعبر كلّ مليمتر مربّع عند تسلا واحدة",
+   "en": "The vortices stand in triangles, and about five hundred million of them cross every square millimetre at one tesla"
+  }
+ ],
+ "video": {
+  "youtube_id": "DV0p1Qqua-Q",
+  "premiere": "2027-01-10T18:00:00Z",
+  "title_ar": "كم دوّامة في سلك جهاز الرنين؟ سبع مسائل محلولة | المادة الطوبولوجية، جلسة المسائل 1",
+  "title_en": "How many vortices are in this wire? 7 problems solved | Topological Matter, problems 1 (in Arabic)",
+  "language": "ar",
+  "duration_s": 1181.5
+ },
+ "chapters": [
+  {
+   "t": 0,
+   "ar": "كيف نحلّ مسألة",
+   "en": "How to solve a problem"
+  },
+  {
+   "t": 36,
+   "ar": "المسألة 1: عدّوا بالعين",
+   "en": "Problem 1: count by eye"
+  },
+  {
+   "t": 206,
+   "ar": "المسألة 2: قفزة بثلاثة",
+   "en": "Problem 2: a jump of three"
+  },
+  {
+   "t": 392,
+   "ar": "المسألة 3: درجة أقصر من الكمّ",
+   "en": "Problem 3: a step shorter than the quantum"
+  },
+  {
+   "t": 570,
+   "ar": "المسألة 4: أكبر تيّار",
+   "en": "Problem 4: the largest current"
+  },
+  {
+   "t": 743,
+   "ar": "المسألة 5: الهاتف المكسور",
+   "en": "Problem 5: the broken telephone"
+  },
+  {
+   "t": 889,
+   "ar": "المسألة 6: غشاء أرقّ من ذرّة",
+   "en": "Problem 6: a film thinner than an atom"
+  },
+  {
+   "t": 1010,
+   "ar": "المسألة 7: دوّامات داخل السلك",
+   "en": "Problem 7: vortices inside the wire"
+  },
+  {
+   "t": 1129,
+   "ar": "ثلاث عادات",
+   "en": "Three habits"
+  }
+ ],
+ "files": [
+  {
+   "kind": "code",
+   "name": "P01_code.zip",
+   "bytes": 4682,
+   "ar": "حساب مستقلّ لكلّ جواب",
+   "en": "An independent calculation of every answer"
+  },
+  {
+   "kind": "cover",
+   "name": "P01_cover.jpg",
+   "bytes": 312564
+  },
+  {
+   "kind": "captions_ar",
+   "name": "P01_ar.srt",
+   "bytes": 28211
+  },
+  {
+   "kind": "captions_en",
+   "name": "P01_en.srt",
+   "bytes": 25901
+  }
+ ],
+ "references": [
+  {
+   "text": "J. Bardeen, Phys. Rev. Lett. 7, 162 (1961)",
+   "url": "https://doi.org/10.1103/PhysRevLett.7.162"
+  },
+  {
+   "text": "D. R. Nelson, J. M. Kosterlitz, Phys. Rev. Lett. 39, 1201 (1977)",
+   "url": "https://doi.org/10.1103/PhysRevLett.39.1201"
+  },
+  {
+   "text": "D. J. Bishop, J. D. Reppy, Phys. Rev. Lett. 40, 1727 (1978)",
+   "url": "https://doi.org/10.1103/PhysRevLett.40.1727"
+  },
+  {
+   "text": "E. McCann, V. I. Fal'ko, Phys. Rev. Lett. 96, 086805 (2006)",
+   "url": "https://doi.org/10.1103/PhysRevLett.96.086805"
+  },
+  {
+   "text": "Y. Lee et al., Phys. Scr. 99, 065963 (2024)",
+   "url": "https://doi.org/10.1088/1402-4896/ad4690"
+  }
+ ]
+}

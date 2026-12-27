@@ -1,0 +1,234 @@
+{
+ "course": {
+  "ar": "المادة الطوبولوجية: من الصفر إلى حدود البحث",
+  "en": "Topological matter: from zero to the edge of research"
+ },
+ "kind": "lecture",
+ "lecture": 3,
+ "title": {
+  "ar": "السكيرميون: عقدة في مغناطيس",
+  "en": "The skyrmion: a knot in a magnet"
+ },
+ "question": {
+  "ar": "كيف يخفي المغناطيس مجالًا لا يشعر به إلّا الإلكترون؟",
+  "en": "How can a magnet hide a field that only the electron feels?"
+ },
+ "needs": {
+  "ar": "المحاضرتان الأولى والثانية، والتفاضل والتكامل",
+  "en": "Lectures 1 and 2 and calculus"
+ },
+ "summary": {
+  "ar": [
+   "في ميونيخ، عام 2009، شعرت الإلكترونات داخل بلّورة مغناطيسيّة بمجال لا تراه أجهزة القياس. مصدره عقدة من الأسهم لا يفكّها تغيير ناعم: السكيرميون (skyrmion).",
+   "هذه المحاضرة الثالثة من مقرّر كامل في المادة الطوبولوجية (topological matter)، من الصفر إلى أبحاث اليوم، بالعربية الفصحى، مع البراهين والمحاكاة. نحرّر السهم من المستوى (Heisenberg magnet)، ونعدّ كم مرّة تغطّي الأسهم كرة الجهات (skyrmion number)، ونبرهن أنّ للتغطية ثمنًا لا تنزل عنه (Belavin-Polyakov bound). ثمّ نسأل الإلكترون، فنجد أنّ كلّ تغطية تعطيه وحدة من الفيض مقدارها h/e (topological Hall effect). وفي النهاية نرى العقدة تنحرف وهي تتحرّك (skyrmion Hall effect)، ونرى كيف تموت."
+  ],
+  "en": [
+   "In Munich, in 2009, the electrons inside a magnetic crystal felt a field that no field meter could see. It comes from a knot of arrows that no smooth change can untie: the skyrmion.",
+   "This is the third lecture of a full course on topological matter, from zero to current research, in standard Arabic with English captions, with proofs and simulations. We free the arrow from the plane (Heisenberg magnet), count how often the arrows cover the ball of directions (skyrmion number), and prove that a covering has a lowest price (Belavin-Polyakov bound). Then we ask the electron and find that every covering gives it one unit of flux, h/e (topological Hall effect). At the end we see the knot turn aside as it moves (skyrmion Hall effect), and we see how it dies."
+  ]
+ },
+ "results": [
+  {
+   "ar": "السهم الحرّ في الفضاء يحلّ الدوّامة بلا صفر، فلا تحمي الحافة وحدها عددًا",
+   "en": "An arrow that is free in space undoes the vortex without a zero, so the rim alone protects no integer"
+  },
+  {
+   "ar": "الصفحة كلّها تحمل عددًا صحيحًا: كم مرّة تغطّي أسهمها كرة الجهات (skyrmion number)",
+   "en": "The whole sheet carries an integer: how often its arrows cover the ball of directions (skyrmion number)"
+  },
+  {
+   "ar": "للتغطية ثمن لا تنزل عنه، ولا يعرف الحجم (Belavin-Polyakov bound)؛ والليّ والمجال يختاران الحجم",
+   "en": "A covering has a lowest price that does not know the size (Belavin-Polyakov bound); the twist and the field choose the size"
+  },
+  {
+   "ar": "كلّ تغطية تعطي الإلكترون فيضًا مقداره h/e، فتظهر مقاومة هول زائدة (topological Hall effect)",
+   "en": "Every covering gives the electron the flux h/e, and an extra Hall resistance appears (topological Hall effect)"
+  },
+  {
+   "ar": "العقدة تنحرف إلى الجانب وهي تتحرّك (skyrmion Hall effect)، ولا تموت إلّا حيث يعود الصفر",
+   "en": "The knot turns aside as it moves (skyrmion Hall effect), and it dies only where the zero comes back"
+  }
+ ],
+ "video": {
+  "youtube_id": "T93cbk51YPU",
+  "premiere": "2027-01-11T18:00:00Z",
+  "title_ar": "لماذا تشعر الإلكترونات بمجال لا تراه أجهزتنا؟ | المادة الطوبولوجية، المحاضرة 3",
+  "title_en": "Why do electrons feel a field no instrument sees? | Topological Matter, Lecture 3 (in Arabic)",
+  "language": "ar",
+  "duration_s": 1407.7
+ },
+ "chapters": [
+  {
+   "t": 0,
+   "ar": "مجال لا نراه",
+   "en": "A field we do not see"
+  },
+  {
+   "t": 117,
+   "ar": "السهم يتحرّر",
+   "en": "The arrow is set free"
+  },
+  {
+   "t": 246,
+   "ar": "كم مرّة نغطّي الكرة؟",
+   "en": "How often do we cover the ball?"
+  },
+  {
+   "t": 533,
+   "ar": "ثمن التغطية",
+   "en": "The price of the covering"
+  },
+  {
+   "t": 793,
+   "ar": "الإلكترون يشعر بها",
+   "en": "The electron feels it"
+  },
+  {
+   "t": 1037,
+   "ar": "كيف تتحرّك، وكيف تموت",
+   "en": "How it moves, and how it dies"
+  },
+  {
+   "t": 1204,
+   "ar": "السبّورة كلّها",
+   "en": "The whole board"
+  }
+ ],
+ "files": [
+  {
+   "kind": "notes",
+   "name": "L03_notes.pdf",
+   "bytes": 583535,
+   "ar": "النصّ الكامل مع تسع مبرهنات وبراهينها، والأشكال، وسبع مسائل مع حلولها، والمراجع",
+   "en": "Full text with nine theorems and their proofs, figures, seven problems with solutions, references"
+  },
+  {
+   "kind": "code",
+   "name": "L03_code.zip",
+   "bytes": 40084570,
+   "ar": "محاكاة أسهم في الفضاء تبرد وتصطفّ عقدًا، وموجة إلكترون تعبر عقدة، وعقدة يدفعها التيّار، ورسم كلّ الأشكال",
+   "en": "Simulation of arrows in space that cool and form knots, of an electron wave crossing a knot, of a knot driven by a current, and all figures"
+  },
+  {
+   "kind": "cover",
+   "name": "L03_cover.jpg",
+   "bytes": 583303
+  },
+  {
+   "kind": "captions_ar",
+   "name": "L03_ar.srt",
+   "bytes": 34142
+  },
+  {
+   "kind": "captions_en",
+   "name": "L03_en.srt",
+   "bytes": 32340
+  }
+ ],
+ "references": [
+  {
+   "text": "S. Mühlbauer et al., Science 323, 915 (2009). doi:10.1126/science.1166767, arXiv:0902.1968",
+   "url": "https://doi.org/10.1126/science.1166767"
+  },
+  {
+   "text": "A. Neubauer et al., Phys. Rev. Lett. 102, 186602 (2009). doi:10.1103/PhysRevLett.102.186602, arXiv:0902.1933",
+   "url": "https://doi.org/10.1103/PhysRevLett.102.186602"
+  },
+  {
+   "text": "A. Neubauer et al., Phys. Rev. Lett. 110, 209902 (2013), erratum.",
+   "url": null
+  },
+  {
+   "text": "R. Ritz et al., Phys. Rev. B 87, 134424 (2013). doi:10.1103/PhysRevB.87.134424, arXiv:1404.3734",
+   "url": "https://doi.org/10.1103/PhysRevB.87.134424"
+  },
+  {
+   "text": "A. M. Polyakov, Phys. Lett. B 59, 79 (1975). doi:10.1016/0370-2693(75)90161-6",
+   "url": "https://doi.org/10.1016/0370-2693(75)90161-6"
+  },
+  {
+   "text": "Cicero, Tusculanae Disputationes, book V, sections 64–66.",
+   "url": null
+  },
+  {
+   "text": "T. H. R. Skyrme, Nucl. Phys. 31, 556 (1962). doi:10.1016/0029-5582(62)90775-7",
+   "url": "https://doi.org/10.1016/0029-5582(62)90775-7"
+  },
+  {
+   "text": "J. W. Milnor, Topology from the Differentiable Viewpoint, University Press of Virginia (1965), section 7.",
+   "url": null
+  },
+  {
+   "text": "B. Berg, M. Lüscher, Nucl. Phys. B 190, 412 (1981). doi:10.1016/0550-3213(81)90568-X",
+   "url": "https://doi.org/10.1016/0550-3213(81)90568-X"
+  },
+  {
+   "text": "A. A. Belavin, A. M. Polyakov, JETP Lett. 22, 245 (1975).",
+   "url": null
+  },
+  {
+   "text": "G. H. Derrick, J. Math. Phys. 5, 1252 (1964). doi:10.1063/1.1704233",
+   "url": "https://doi.org/10.1063/1.1704233"
+  },
+  {
+   "text": "I. Dzyaloshinsky, J. Phys. Chem. Solids 4, 241 (1958), doi:10.1016/0022-3697(58)90076-3; T. Moriya, Phys. Rev. 120, 91 (1960). doi:10.1103/PhysRev.120.91",
+   "url": "https://doi.org/10.1016/0022-3697(58)90076-3"
+  },
+  {
+   "text": "A. N. Bogdanov, D. A. Yablonskii, Sov. Phys. JETP 68, 101 (1989); A. Bogdanov, A. Hubert, J. Magn. Magn. Mater. 138, 255 (1994). doi:10.1016/0304-8853(94)90046-9",
+   "url": "https://doi.org/10.1016/0304-8853(94)90046-9"
+  },
+  {
+   "text": "U. K. Rößler, A. A. Leonov, A. N. Bogdanov, J. Phys.: Conf. Ser. 303, 012105 (2011). doi:10.1088/1742-6596/303/1/012105, arXiv:1009.4849",
+   "url": "https://doi.org/10.1088/1742-6596/303/1/012105"
+  },
+  {
+   "text": "X. Z. Yu et al., Nature 465, 901 (2010). doi:10.1038/nature09124",
+   "url": "https://doi.org/10.1038/nature09124"
+  },
+  {
+   "text": "A. A. Thiele, Phys. Rev. Lett. 30, 230 (1973). doi:10.1103/PhysRevLett.30.230",
+   "url": "https://doi.org/10.1103/PhysRevLett.30.230"
+  },
+  {
+   "text": "J. Zang, M. Mostovoy, J. H. Han, N. Nagaosa, Phys. Rev. Lett. 107, 136804 (2011). doi:10.1103/PhysRevLett.107.136804",
+   "url": "https://doi.org/10.1103/PhysRevLett.107.136804"
+  },
+  {
+   "text": "W. Jiang et al., Nature Phys. 13, 162 (2017). doi:10.1038/nphys3883",
+   "url": "https://doi.org/10.1038/nphys3883"
+  },
+  {
+   "text": "K. Litzius et al., Nature Phys. 13, 170 (2017). doi:10.1038/nphys4000",
+   "url": "https://doi.org/10.1038/nphys4000"
+  },
+  {
+   "text": "V. T. Pham et al., Science 384, 307 (2024). doi:10.1126/science.add5751, arXiv:2404.13017",
+   "url": "https://doi.org/10.1126/science.add5751"
+  },
+  {
+   "text": "Z. Jin, Z. Zeng, Y. Cao, P. Yan, Phys. Rev. Lett. 133, 196701 (2024). doi:10.1103/PhysRevLett.133.196701, arXiv:2407.03959",
+   "url": "https://doi.org/10.1103/PhysRevLett.133.196701"
+  },
+  {
+   "text": "N. T. Bechler, J. Masell, Comment on ``Skyrmion Hall Effect in Altermagnets'', arXiv:2610.22486 (2026).",
+   "url": "https://arxiv.org/abs/2610.22486"
+  },
+  {
+   "text": "E. Feldtkeller, Z. Angew. Phys. 19, 530 (1965); W. Döring, J. Appl. Phys. 39, 1006 (1968). doi:10.1063/1.1656144",
+   "url": "https://doi.org/10.1063/1.1656144"
+  },
+  {
+   "text": "P. Milde et al., Science 340, 1076 (2013). doi:10.1126/science.1234657",
+   "url": "https://doi.org/10.1126/science.1234657"
+  },
+  {
+   "text": "N. Nagaosa, Y. Tokura, Nature Nanotech. 8, 899 (2013). doi:10.1038/nnano.2013.243",
+   "url": "https://doi.org/10.1038/nnano.2013.243"
+  },
+  {
+   "text": "2026 Skyrmionics Roadmap, arXiv:2601.16575 (2026).",
+   "url": "https://arxiv.org/abs/2601.16575"
+  }
+ ]
+}
