@@ -3,7 +3,7 @@
   "ar": "الذكاء الاصطناعي من الصفر",
   "en": "Artificial intelligence from zero"
  },
- "lectures": 28,
+ "lectures": 32,
  "per_week": 1,
  "language": "ar",
  "needs": {
@@ -50,10 +50,10 @@
     },
     {
      "lecture": 4,
-     "title_ar": "المشتقّة والتدرّج: أين الأسفل؟",
-     "title_en": "Derivatives and gradients: where is down?",
-     "question_ar": "كيف تجد بكتيريا بلا عين ولا أنف طريقها إلى الطعام؟ وكيف تجد آلة فيها مئات المقابض طريقها إلى خطأ أقلّ؟",
-     "question_en": "How does a bacterium with no eye and no nose find its way to food? And how does a machine with hundreds of knobs find its way to fewer mistakes?"
+     "title_ar": "المشتقّة والتدرّج: كيف نجد القيمة الصغرى؟",
+     "title_en": "Derivatives and gradients: how do we find a minimum?",
+     "question_ar": "كيف تجد بكتيريا بلا عين ولا أنف طريقها إلى الطعام؟ وكيف نعرف أيّ البارامترات (parameters) نغيّر، ليصغر خطأ العَصَبون؟",
+     "question_en": "How does a bacterium with no eye and no nose find its way to food? And how do we know which parameters to change, so that the error of a neuron becomes smaller?"
     }
    ]
   },
@@ -64,17 +64,17 @@
    "lectures": [
     {
      "lecture": 5,
-     "title_ar": "بايثون: مختبرنا",
-     "title_en": "Python: our laboratory",
-     "question_ar": "كيف نخاطب الحاسوب، وكيف يحفظ الأعداد، ومتى يفسد خطأ صغير كلّ شيء؟",
-     "question_en": "How do we talk to a computer, how does it keep numbers, and when does a small error spoil everything?"
+     "title_ar": "بايثون: كيف يحسب الحاسوب، ومتى نثق بحسابه؟",
+     "title_en": "Python: how a computer calculates, and when we can trust it",
+     "question_ar": "كيف نكتب برنامجًا، وكيف يحفظ الحاسوب الأعداد، ومتى يكبر الخطأ الصغير ومتى يتلاشى؟",
+     "question_en": "How do we write a program, how does a computer keep numbers, and when does a small error grow and when does it fade away?"
     },
     {
      "lecture": 6,
-     "title_ar": "الموتِّرات والاشتقاق التلقائيّ: من المسؤول؟",
-     "title_en": "Tensors and automatic differentiation: who is responsible?",
-     "question_ar": "في الحساب آلاف العمليّات، وفي النموذج مليار مقبض. كم يؤثّر كلّ واحد منها في الجواب الأخير، وكيف نعرف ذلك بمشية واحدة؟",
-     "question_en": "A calculation has thousands of operations, a model has a billion knobs. How much does each one affect the final answer, and how do we find out in one pass?"
+     "title_ar": "الموتِّرات والاشتقاق التلقائيّ: كلّ المشتقّات في مرور واحد",
+     "title_en": "Tensors and automatic differentiation: all derivatives in one pass",
+     "question_ar": "في الحساب آلاف العمليّات، وفي النموذج مليار بارامتر (parameter). كم يؤثّر كلّ واحد منها في الجواب الأخير، وكيف نعرف ذلك في مرور واحد؟",
+     "question_en": "A calculation has thousands of operations, a model has a billion parameters. How much does each one affect the final answer, and how do we find out in one pass?"
     }
    ]
   },
@@ -85,31 +85,31 @@
    "lectures": [
     {
      "lecture": 7,
-     "title_ar": "الانحدار الخطّيّ: الخطّ الذي قاس الكون",
-     "title_en": "Linear regression: the line that measured the universe",
-     "question_ar": "رسم هابل أفضل خطّ بين 24 مجرّة، فقال الخطّ إنّ الكون أصغر عمرًا من الأرض. كيف يكون الخطّ هو الأفضل والجواب خاطئًا سبع مرّات؟",
-     "question_en": "Hubble drew the best line among 24 galaxies, and it said that the universe is younger than the Earth. How can the line be the best and the answer wrong by a factor of seven?"
+     "title_ar": "الانحدار الخطّيّ: كيف نجد أفضل خطّ، ومتى نثق به؟",
+     "title_en": "Linear regression: how to find the best line, and when to trust it",
+     "question_ar": "رسم هابل أفضل خطّ لبيانات 24 مجرّة، ومنه نحسب عمرًا للكون أقلّ من عمر الأرض. كيف يكون الخطّ أفضل خطّ، ويكون العمر أقلّ من الحقيقيّ نحو سبع مرّات؟",
+     "question_en": "Hubble drew the best line for the data of 24 galaxies, and it gives an age of the universe smaller than the age of the Earth. How can the line be the best one, and the age about seven times too small?"
     },
     {
      "lecture": 8,
-     "title_ar": "النزول التدرّجيّ: جبل في الضباب",
-     "title_en": "Gradient descent: a mountain in the fog",
-     "question_ar": "ماشيان على الجبل نفسه: بخطوة 0.49 يصل الأوّل، وبخطوة 0.50 ينفجر الثاني. من وضع الجدار بينهما، ولماذا لا تنفجر عنده شبكة حقيقيّة؟",
-     "question_en": "Two walkers on the same mountain: with a step of 0.49 the first arrives, with 0.50 the second explodes. Who put the wall there, and why does a real network not explode at it?"
+     "title_ar": "النزول التدرّجيّ: كيف نختار معدّل التعلّم؟",
+     "title_en": "Gradient descent: how do we choose the learning rate?",
+     "question_ar": "نزول تدرّجيّ على سطح خسارة واحد: بمعدّل تعلّم 0.49 يصل إلى القيمة الصغرى، وبمعدّل 0.50 يتباعد. ما الذي يحدّد حدّ الاستقرار بينهما، ولماذا لا تتباعد عنده شبكة حقيقيّة؟",
+     "question_en": "Gradient descent on one loss surface: with a learning rate of 0.49 it reaches the minimum, with 0.50 it diverges. What sets the stability limit between them, and why does a real network not diverge at it?"
     },
     {
      "lecture": 9,
-     "title_ar": "التصنيف والاحتمال: كيف يقول العَصَبون «ربّما»؟",
-     "title_en": "Classification and probability: how does a neuron say \"maybe\"?",
-     "question_ar": "نظروا إلى الرحلات التي تضرّرت فلم يروا أثرًا للبرد. ماذا كان سيقول عَصَبون واحد لو رأى الرحلات كلّها، ومتى نصدّقه؟",
-     "question_en": "They looked at the damaged flights and saw no effect of the cold. What would a single neuron have said about all the flights, and when should we believe it?"
+     "title_ar": "التصنيف والاحتمال: كيف يعطي العَصَبون احتمالًا؟",
+     "title_en": "Classification and probability: how does a neuron give a probability?",
+     "question_ar": "نظر المسؤولون إلى الرحلات التي تضرّرت حلقاتها، فلم يروا نمطًا واضحًا مع درجة الحرارة. ما الاحتمال الذي يعطيه عَصَبون تدرّب على الرحلات كلّها، ومتى نثق به؟",
+     "question_en": "The managers looked at the flights with damaged rings and saw no clear pattern with the temperature. What probability does a neuron give that was trained on all the flights, and when can we trust it?"
     },
     {
      "lecture": 10,
-     "title_ar": "فرط التخصيص والتعميم: هل تفهم الآلة أم تحفظ؟",
-     "title_en": "Overfitting and generalization: does the machine understand, or only remember?",
-     "question_ar": "أعطينا الآلة 500 رقم وأجوبة بالقرعة فحفظتها كلّها. فإذا نجحت في ما رأته، فماذا نعرف؟ وكم يكلّف كلّ مقبض زائد؟",
-     "question_en": "We gave the machine 500 digits with answers drawn by lot, and it learned them all by heart. If it succeeds in what it has seen, what do we know? And what does every extra knob cost?"
+     "title_ar": "فرط التخصيص والتعميم: متى يصيب النموذج في أمثلة جديدة؟",
+     "title_en": "Overfitting and generalization: when is a model right on new examples?",
+     "question_ar": "درّبنا نموذجًا على 500 صورة رقم، والأجوبة عشوائيّة، فأعطى الجواب المطلوب في كلّ الصور. فإذا كانت الخسارة على أمثلة التدريب صفرًا، فماذا نعرف عن النموذج؟ وكم يضيف كلّ بارامتر (parameter) إلى الخطأ على أمثلة جديدة؟",
+     "question_en": "We trained a model on 500 pictures of digits with random answers, and it gave the required answer for every picture. If the loss on the training examples is zero, what do we know about the model? And how much does every parameter add to the error on new examples?"
     }
    ]
   },
@@ -120,31 +120,31 @@
    "lectures": [
     {
      "lecture": 11,
-     "title_ar": "من عَصَبون إلى شبكة",
-     "title_en": "From a neuron to a network",
-     "question_ar": "يعجز عَصَبون واحد عن مصباح السلّم. فماذا تضيف طبقة ثانية، ولماذا لا تكفي الخطوط المستقيمة؟",
-     "question_en": "One neuron cannot solve the lamp on the stairs. What does a second layer add, and why are straight lines not enough?"
+     "title_ar": "من عصبون إلى شبكة: الطبقة المخفيّة ودالّة التنشيط",
+     "title_en": "From one neuron to a network: the hidden layer and the activation function",
+     "question_ar": "مصباح الدرج له مفتاحان، وعصبون واحد لا يحلّ مسألته. ودرّبنا أربعة عصبونات ألف مرّة، فلم تنجح مرّة واحدة. ثمّ جعلنا كلّ مجموع سالب صفرًا، فنجحت 684 مرّة. لماذا؟ وماذا تستطيع الشبكة أن تحسب؟",
+     "question_en": "The lamp of a staircase has two switches, and one neuron cannot solve its problem. We trained four neurons a thousand times, and they never succeeded. Then we set every negative sum to zero, and they succeeded 684 times. Why? And what can a network compute?"
     },
     {
      "lecture": 12,
-     "title_ar": "الانتشار العكسيّ وقاعدة السلسلة",
-     "title_en": "Backpropagation and the chain rule",
-     "question_ar": "أخطأت الشبكة في جواب واحد. فما نصيب كلّ وزن من هذا الخطأ؟",
-     "question_en": "The network got one answer wrong. What is the share of each weight in that error?"
+     "title_ar": "الانتشار العكسيّ وقاعدة السلسلة: أسبوعان في 42 ثانية",
+     "title_en": "Backpropagation and the chain rule: two weeks in 42 seconds",
+     "question_ar": "شبكة صغيرة فيها 25450 بارامترًا (parameter). إذا حسبنا المشتقّات واحدة بعد واحدة، احتاج التدريب إلى أسبوعين. فكيف نحسبها كلّها معًا في أقلّ من دقيقة؟",
+     "question_en": "A small network has 25450 parameters. If we compute the derivatives one after another, the training takes two weeks. How do we compute them all together in less than a minute?"
     },
     {
      "lecture": 13,
-     "title_ar": "شبكة تقرأ خطّ اليد",
-     "title_en": "A network that reads handwriting",
-     "question_ar": "هل تقرأ شبكة كتبناها بأنفسنا أرقامًا لم ترها من قبل؟",
-     "question_en": "Can a network that we wrote ourselves read digits it has never seen?"
+     "title_ar": "شبكة تقرأ خطّ اليد: كيف ندرّبها، ومتى لا نثق بجوابها؟",
+     "title_en": "A network that reads handwriting: how to train it, and when not to trust its answer",
+     "question_ar": "شبكة جوابها صحيح في 98 من كلّ 100 صورة. وأكثر أخطائها تكرارًا: المكتوب خمسة، وجوابها صفر. فماذا تعلّمت من بياناتها؟",
+     "question_en": "A network answers 98 of every 100 pictures correctly. Its most frequent error: a five is written, and it answers zero. So what did it learn from its data?"
     },
     {
      "lecture": 14,
-     "title_ar": "كيف ينجح التدريب فعلًا؟",
-     "title_en": "How does training really succeed?",
-     "question_ar": "الشبكة نفسها تتعلّم مرّة وتتوقّف مرّة. فما الذي يصنع الفرق؟",
-     "question_en": "The same network learns once and gets stuck another time. What makes the difference?"
+     "title_ar": "أن يعمل التدريب فعلًا: تهيئة الأوزان، وتسوية الحزمة، وطريقة آدم",
+     "title_en": "Making training work: weight initialization, batch normalization, and Adam",
+     "question_ar": "ثلاث شبكات لا تختلف إلّا في عدد واحد. الأولى لا تتعلّم، والثانية تكبر خسارتها بلا حدّ، والثالثة تنجح. فما هذا العدد؟",
+     "question_en": "Three networks differ in a single number. The first does not learn, the loss of the second grows without limit, and the third succeeds. What is this number?"
     }
    ]
   },
@@ -155,17 +155,17 @@
    "lectures": [
     {
      "lecture": 15,
-     "title_ar": "الالتفاف: عَصَبون ينظر إلى رقعة",
-     "title_en": "Convolution: a neuron that looks at a patch",
-     "question_ar": "كيف تجد الآلة الحافّة في الصورة أينما كانت؟",
-     "question_en": "How does a machine find an edge in a picture, wherever it is?"
+     "title_ar": "الالتفاف: الأوزان نفسها في كلّ مكان من الصورة",
+     "title_en": "Convolution: the same weights at every place of a picture",
+     "question_ar": "رقم مختبئ في ضجيج أقوى منه، لا تراه العين. كيف يكشفه عَصَبون واحد، أوزانه هي نفسها في كلّ مكان؟",
+     "question_en": "A digit is hidden in noise stronger than itself, and no eye sees it. How does one neuron find it, with the same weights at every place?"
     },
     {
      "lecture": 16,
      "title_ar": "شبكة تتعرّف على الصور",
      "title_en": "A network that recognizes pictures",
-     "question_ar": "ماذا تتعلّم الشبكة أن ترى من غير أن يخبرها أحد؟",
-     "question_en": "What does the network learn to see without being told?"
+     "question_ar": "الباء والنون: القطع نفسها والترتيب مختلف. كيف تكشف الشبكة الترتيب، وأيّ الأشكال تتعلّم أن تكشف؟",
+     "question_en": "The letters ba and nun: the same pieces in another arrangement. How does a network detect arrangement, and which shapes does it learn to detect?"
     }
    ]
   },
@@ -176,24 +176,24 @@
    "lectures": [
     {
      "lecture": 17,
-     "title_ar": "من الكلمات إلى الأعداد: التضمين",
-     "title_en": "From words to numbers: embeddings",
-     "question_ar": "كيف تصير الكلمة سهمًا، ولماذا تتقارب الأسهم حين تتقارب المعاني؟",
-     "question_en": "How does a word become an arrow, and why are arrows close when meanings are close?"
+     "title_ar": "الكلمة متّجه",
+     "title_en": "A word is a vector",
+     "question_ar": "كيف تعرف كلمة لم ترها من قبل؟ وكيف تصير الكلمة متّجهًا، فنجمع الكلمات ونطرحها، ونصل من باريس إلى القاهرة؟",
+     "question_en": "How do you know a word you have never seen? And how does a word become a vector, so that we can add and subtract words and get from Paris to Cairo?"
     },
     {
      "lecture": 18,
-     "title_ar": "ذاكرة التسلسل وحدودها",
-     "title_en": "The memory of a sequence, and its limits",
-     "question_ar": "كيف تتذكّر الشبكة أوّل الجملة حين تبلغ آخرها، ولماذا تنسى؟",
-     "question_en": "How does a network remember the start of a sentence when it reaches the end, and why does it forget?"
+     "title_ar": "لماذا تنسى الشبكة؟",
+     "title_en": "Why does a network forget?",
+     "question_ar": "شبكة تستطيع أن تحفظ حرفًا، لكنّ التدريب لا يصل بها إلى ذلك. لماذا؟ وما علاقة هذا بالمغناطيس؟",
+     "question_en": "A network that is able to keep a letter, but training does not get it there. Why? And what has it to do with a magnet?"
     },
     {
      "lecture": 19,
-     "title_ar": "النموذج اللغويّ: ما الكلمة التالية؟",
-     "title_en": "The language model: what is the next word?",
-     "question_ar": "ماذا يتعلّم نموذج لا نطلب منه إلّا الكلمة التالية؟",
-     "question_en": "What does a model learn when all we ask of it is the next word?"
+     "title_ar": "ما الكلمة التالية؟",
+     "title_en": "What is the next word?",
+     "question_ar": "كيف تتعلّم شبكة المؤنّث والمذكّر وحدود الكلمات، ولم نطلب منها إلّا احتمال الحرف التالي؟ وما حدود هذا النموذج؟",
+     "question_en": "How does a network learn feminine and masculine forms and the borders of words, when we ask it only for the probability of the next letter? And what are the limits of this model?"
     }
    ]
   },
@@ -204,31 +204,31 @@
    "lectures": [
     {
      "lecture": 20,
-     "title_ar": "الانتباه: بحث موزون",
-     "title_en": "Attention: a weighted search",
-     "question_ar": "كيف تعرف الآلة أيّ كلمة سابقة تهمّ الآن؟",
-     "question_en": "How does a machine know which earlier word matters now?"
+     "title_ar": "كيف يعمل الانتباه؟",
+     "title_en": "How does attention work?",
+     "question_ar": "كيف ترجع الشبكة إلى الكلمة التي تحتاج إليها في ما قرأته؟ ولماذا تتعلّم بالانتباه ما لم تتعلّمه بالحالة الخفيّة وحدها؟",
+     "question_en": "How does a network go back to the word it needs in what it has read? And why does it learn with attention what it did not learn with the hidden state alone?"
     },
     {
      "lecture": 21,
-     "title_ar": "الانتباه الذاتيّ ومتعدّد الرؤوس",
-     "title_en": "Self-attention and multi-head attention",
-     "question_ar": "ماذا يحدث حين تنظر كلّ كلمة إلى كلّ الكلمات، من عدّة زوايا معًا؟",
-     "question_en": "What happens when every word looks at all the words, from several points of view at once?"
+     "title_ar": "كيف تفهم الشبكة الجملة؟ الانتباه الذاتيّ",
+     "title_en": "How does a network read a sentence? Self-attention",
+     "question_ar": "كيف يعتمد متّجه الكلمة على كلّ كلمات الجملة؟ وكيف يعرف الانتباه ترتيبها؟ وهل تكفي طبقة واحدة؟",
+     "question_en": "How can the vector of a word depend on all the words of its sentence? How does attention know their order? And is one layer enough?"
     },
     {
      "lecture": 22,
-     "title_ar": "كتلة المُحوِّل",
-     "title_en": "The Transformer block",
-     "question_ar": "ما القطع التي يُبنى منها المُحوِّل، وماذا يحدث إذا نزعنا واحدة منها؟",
-     "question_en": "What pieces is a Transformer built from, and what happens if we take one away?"
+     "title_ar": "كيف يعمل المحوّل؟",
+     "title_en": "How does the transformer work?",
+     "question_ar": "أين الدالّة غير الخطّيّة بعد الانتباه؟ وكيف نضع مئة طبقة ويبقى التدريب ممكنًا؟ وكيف يجيب النموذج عن اسم جديد، ولم يتغيّر فيه وزن؟",
+     "question_en": "Where is the nonlinear function after attention? How do we put a hundred layers, and training stays possible? And how does the model answer about a new name, when no weight in it changed?"
     },
     {
      "lecture": 23,
-     "title_ar": "العمارة الكاملة بأسلوب GPT",
-     "title_en": "The complete GPT-style architecture",
-     "question_ar": "كيف نرصّ الكتل حتّى نصل إلى العمارة التي بُني عليها ChatGPT؟",
-     "question_en": "How do we stack the blocks into the architecture that ChatGPT is built on?"
+     "title_ar": "كيف يولّد نموذج GPT النصّ؟",
+     "title_en": "How does a GPT model generate text?",
+     "question_ar": "كيف نجعل أوزان الكلمات اللاحقة صفرًا؟ وكيف يصير النصّ متّجهات، ثمّ احتمالات؟ وكيف يولّد النموذج النصّ، وكم وزنًا فيه؟",
+     "question_en": "How do we make the weights of the later words zero? How does text become vectors, and then probabilities? And how does the model generate text, and how many weights are in it?"
     }
    ]
   },
@@ -241,22 +241,22 @@
      "lecture": 24,
      "title_ar": "ندرّب نموذجًا لغويًّا صغيرًا من الصفر",
      "title_en": "We train a small language model from scratch",
-     "question_ar": "ماذا يكتب نموذج درّبناه بأنفسنا من أوّل سطر؟",
-     "question_en": "What does a model write when we trained it ourselves from the first line?"
+     "question_ar": "كيف يتعلّم نموذج اللغة من النصّ وحده، وماذا يتعلّم أوّلًا؟",
+     "question_en": "How does a model learn language from text alone, and what does it learn first?"
     },
     {
      "lecture": 25,
-     "title_ar": "التوليد: درجة الحرارة وأخذ العيّنات",
-     "title_en": "Generating text: temperature and sampling",
-     "question_ar": "لماذا يجيب النموذج نفسه جوابًا مختلفًا كلّ مرّة؟",
-     "question_en": "Why does the same model give a different answer each time?"
+     "title_ar": "كيف يختار النموذج الحرف التالي؟ درجة الحرارة",
+     "title_en": "How does the model choose the next letter? Temperature",
+     "question_ar": "أعطينا نموذجنا البداية نفسها خمس مرّات، فولّد خمسة نصوص مختلفة. ثمّ أخذنا في كلّ خطوة الحرف الذي احتماله أكبر، فتكرّرت كلمة واحدة إلى آخر النصّ. لماذا تختلف النصوص؟ ولماذا التكرار؟ وكيف نتحكّم في الاختيار؟",
+     "question_en": "We gave our model the same beginning five times, and it generated five different texts. Then we took the letter with the largest probability at every step, and one word was repeated to the end of the text. Why do the texts differ? Why the repetition? And how do we control the choice?"
     },
     {
      "lecture": 26,
-     "title_ar": "من متنبّئ إلى مساعد: الضبط الدقيق",
-     "title_en": "From a predictor to an assistant: fine-tuning",
-     "question_ar": "كيف يصير نموذج يكمل الجمل مساعدًا يجيب عن سؤالك؟",
-     "question_en": "How does a model that completes sentences become an assistant that answers your question?"
+     "title_ar": "كيف يجيب النموذج عن سؤال؟ الضبط الدقيق",
+     "title_en": "How does the model answer a question? Fine-tuning",
+     "question_ar": "نموذج تدرّب على أكثر من مئتي مليون حرف لا يعطي مثنّى كلمة جديدة. لماذا لا يجيب عن السؤال؟ وكيف ندرّبه على الإجابة بأقلّ عدد من الأوزان الجديدة؟ وماذا ينسى في هذا التدريب؟",
+     "question_en": "A model trained on more than two hundred million letters does not give the dual of a new word. Why does it not answer the question? How do we train it to answer with the smallest number of new weights? And what does it forget in this training?"
     }
    ]
   },
@@ -267,17 +267,45 @@
    "lectures": [
     {
      "lecture": 27,
-     "title_ar": "كيف تكبر النماذج العملاقة؟",
-     "title_en": "How do the giant models grow?",
-     "question_ar": "لماذا يتحسّن النموذج نفسه كلّما كبر، وكم يكلّف ذلك؟",
-     "question_en": "Why does the same model get better as it grows, and what does that cost?"
+     "title_ar": "كيف تكبر النماذج؟ قوانين التدريج",
+     "title_en": "How language models grow: scaling laws",
+     "question_ar": "درّبنا تسعة عشر نموذجًا لغويًّا من الصفر، ولكلّ تدريب ميزانيّة حساب ثابتة. بالميزانيّة الصغيرة كانت خسارة النموذج الأكبر أعلى، وبميزانيّة أكبر ثلاثين مرّة صارت أقلّ خسارة في تدريباتنا كلّها. فكيف نحسب تكلفة التدريب؟ وكيف نقسّم الميزانيّة بين عدد الأوزان وعدد حروف التدريب؟ وكم تكلّف الخطوة التالية؟",
+     "question_en": "We trained nineteen language models from scratch, each training with a fixed compute budget. With a small budget the largest model had a higher loss; with a budget thirty times larger it reached the smallest loss of all our trainings. How do we compute the cost of training? How do we split the budget between the number of weights and the number of training letters? And what does the next step cost?"
     },
     {
      "lecture": 28,
-     "title_ar": "الحدود والسلامة والمواءمة",
-     "title_en": "Limits, safety and alignment",
-     "question_ar": "متى يخطئ النموذج وهو واثق، وكيف نجعله آمنًا، وإلى أين بعد هذا المقرّر؟",
-     "question_en": "When is a model wrong but sure of itself, how do we make it safe, and where do you go after this course?"
+     "title_ar": "لماذا يخترع النموذج؟ الهلوسة والمعايرة وما يفضّله الناس",
+     "title_en": "Why does a model invent facts? Hallucination, calibration and human preferences",
+     "question_ar": "لماذا يخترع نموذج مدرَّب جيّدًا حقائق خاطئة؟ وهل يعرف متى لا يعرف؟ وكيف نعلّمه ما يفضّله الناس، ولماذا تنقص المكافأة الحقيقيّة إذا بالغنا في زيادة مكافأة مقدّرة؟",
+     "question_en": "Why does a well-trained model state false facts? Does it know when it does not know? How do we teach it what people prefer, and why does the true reward decrease when we push an estimated reward too far?"
+    },
+    {
+     "lecture": 29,
+     "title_ar": "خطوةً خطوة: لماذا يصيب النموذج أكثر إذا كتب خطواته؟",
+     "title_en": "Step by step: why is a model right more often if it writes its steps?",
+     "question_ar": "النموذج نفسه بالأوزان نفسها يصيب أكثر بكثير إذا كتب خطواته قبل الجواب، مع أنّ الخطوات لا تأتيه بمعلومة. فماذا تعطيه الكتابة؟ وماذا نفعل بأخطاء الطريق؟ وهل يتعلّم خطوات صحيحة من جوابه الأخير وحده؟",
+     "question_en": "The same model with the same weights is right far more often if it writes its steps before the answer, although the steps bring no information. What does writing give it? What do we do about errors on the way? And can it learn right steps from its last answer alone?"
+    },
+    {
+     "lecture": 30,
+     "title_ar": "ابحث ثمّ أجب: كيف يعرف النموذج ما لم يتعلّمه؟",
+     "title_en": "Search, then answer: how a model knows what it never learned",
+     "question_ar": "تغيّرت مكتبة النموذج فتغيّر ما يعرفه، ولم يتغيّر فيه وزن واحد. فكيف يجد صفحة واحدة بين ملايين الصفحات؟ ومتى يبحث ومتى يكفيه ما عنده؟ وهل يصدّق كلّ ما في الصفحة؟",
+     "question_en": "The library of the model was exchanged and what it knows changed with it, while not one weight did. How does it find one page among millions? When does it search, and when is its own memory enough? Should it believe everything on the page?"
+    },
+    {
+     "lecture": 31,
+     "title_ar": "كيف يرسم النموذج؟ من الضجيج إلى الصورة",
+     "title_en": "How does a model draw? From noise to a picture",
+     "question_ar": "يبدأ النموذج الانتشاريّ من ضجيج عشوائيّ، وينتهي إلى صورة رقم لم يكتبه أحد. فكيف يجد صورة رقم بين عدد من الصور الممكنة يزيد على عدد ذرّات الكون المرئيّ؟ وكيف نطلب منه صورة بعينها؟ وهل يرسم صورًا جديدة، أم ينسخ صور تدريبه؟",
+     "question_en": "A diffusion model starts from random noise and ends at a picture of a digit that nobody wrote. How does it find a digit among more possible pictures than there are atoms in the visible universe? How do we ask it for one particular picture? Does it draw new pictures, or copy the pictures it was trained on?"
+    },
+    {
+     "lecture": 32,
+     "title_ar": "كيف يعمل النموذج على هاتف؟",
+     "title_en": "How does a model run on a phone?",
+     "question_ar": "لنموذج GPT-3 مئة وخمسة وسبعون مليار بارامتر، تحتاج إلى 350 مليار بايت. فكيف يعمل نموذج كبير على هاتف؟ وأين تذهب تكلفة كتابة الحرف الواحد؟ وكم بتًّا يحتاج الوزن؟",
+     "question_en": "GPT-3 has one hundred and seventy-five billion parameters, which need 350 billion bytes. So how does a big model run on a phone? Where does the cost of writing one letter go? And how many bits does a weight need?"
     }
    ]
   }

@@ -98,7 +98,8 @@
    "seo_en": "free university course in Arabic",
    "desc_ar": "كورس جامعيّ مجّانيّ بالعربية في المادة الطوبولوجية (Topological matter): 32 محاضرة من الصفر، من عدد اللفّات (winding number) وطور بيري (Berry phase) إلى العوازل الطوبولوجية (topological insulators)، مع البراهين والمحاكاة.",
    "desc_en": "A free university course in Arabic on topological matter: 32 lectures from zero, from winding numbers and the Berry phase to topological insulators, with proofs, simulation code and solved problems.",
-   "workload": "PT16H"
+   "workload": "PT16H",
+   "playlist": "PLCru-5oPXrgY"
   },
   {
    "slug": "ai",
