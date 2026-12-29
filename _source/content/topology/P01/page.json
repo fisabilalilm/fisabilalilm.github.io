@@ -37,8 +37,8 @@
    "en": "A winding number can be read by eye: the longest term decides it, and a computer needs more points than twice the number (aliasing)"
   },
   {
-   "ar": "حين يتساوى سهمان يقفز العدد من 2 إلى -1 في ثلاث لمسات معًا، وهذا ما يحدث في طبقتين من الغرافين",
-   "en": "When two arrows become equal the number jumps from 2 to -1 in three simultaneous touches, as in bilayer graphene"
+   "ar": "حين يتساوى طولا سهمين يقفز العدد من 2 إلى -1 في ثلاث لمسات معًا، وهذا ما يحدث في طبقتين من الغرافين",
+   "en": "When two arrows become equal in length the number jumps from 2 to -1 in three simultaneous touches, as in bilayer graphene"
   },
   {
    "ar": "في أسطوانة رقيقة الجدار تقتسم الحركة والمجال عدد اللفّات، فتصير الدرجة أقصر من كمّ الفيض",
@@ -49,11 +49,11 @@
    "en": "The largest current of a superconducting ring is also the last one that is stable (depairing current)"
   },
   {
-   "ar": "في صفّ واحد من الأسهم ينقص الاتفاق نقصانًا أسّيًّا عند كلّ حرارة (correlation length)",
-   "en": "In a single row of arrows the agreement decays exponentially at every temperature (correlation length)"
+   "ar": "في صفّ واحد من العزوم المغناطيسيّة ينقص الارتباط نقصانًا أسّيًّا عند كلّ درجة حرارة (correlation length)",
+   "en": "In a single row of magnetic moments the correlation decays exponentially at every temperature (correlation length)"
   },
   {
-   "ar": "عند القفزة الكونيّة يكون في غشاء الهيليوم أقلّ من طبقة واحدة من الذرّات الفائقة، وأسّ الارتباط ربع",
+   "ar": "عند القفزة الكونيّة يكون في غشاء رقيق من الهيليوم أقلّ من طبقة واحدة من ذرّات الجزء الفائق، وأسّ الارتباط ربع",
    "en": "At the universal jump a helium film holds less than one layer of superfluid atoms, and the exponent of the correlations is one quarter"
   },
   {
@@ -62,12 +62,13 @@
   }
  ],
  "video": {
-  "youtube_id": "DV0p1Qqua-Q",
+  "youtube_id": "vUPBdaHz-nU",
   "premiere": "2027-01-10T18:00:00Z",
   "title_ar": "كم دوّامة في سلك جهاز الرنين؟ سبع مسائل محلولة | المادة الطوبولوجية، جلسة المسائل 1",
   "title_en": "How many vortices are in this wire? 7 problems solved | Topological Matter, problems 1 (in Arabic)",
   "language": "ar",
-  "duration_s": 1181.5
+  "duration_s": 1216.3,
+  "private": true
  },
  "chapters": [
   {
@@ -81,37 +82,37 @@
    "en": "Problem 1: count by eye"
   },
   {
-   "t": 206,
+   "t": 215,
    "ar": "المسألة 2: قفزة بثلاثة",
    "en": "Problem 2: a jump of three"
   },
   {
-   "t": 392,
+   "t": 403,
    "ar": "المسألة 3: درجة أقصر من الكمّ",
    "en": "Problem 3: a step shorter than the quantum"
   },
   {
-   "t": 570,
+   "t": 583,
    "ar": "المسألة 4: أكبر تيّار",
    "en": "Problem 4: the largest current"
   },
   {
-   "t": 743,
+   "t": 760,
    "ar": "المسألة 5: الهاتف المكسور",
    "en": "Problem 5: the broken telephone"
   },
   {
-   "t": 889,
+   "t": 915,
    "ar": "المسألة 6: غشاء أرقّ من ذرّة",
    "en": "Problem 6: a film thinner than an atom"
   },
   {
-   "t": 1010,
+   "t": 1039,
    "ar": "المسألة 7: دوّامات داخل السلك",
    "en": "Problem 7: vortices inside the wire"
   },
   {
-   "t": 1129,
+   "t": 1165,
    "ar": "ثلاث عادات",
    "en": "Three habits"
   }
@@ -120,7 +121,7 @@
   {
    "kind": "code",
    "name": "P01_code.zip",
-   "bytes": 4682,
+   "bytes": 4432,
    "ar": "حساب مستقلّ لكلّ جواب",
    "en": "An independent calculation of every answer"
   },
@@ -132,12 +133,12 @@
   {
    "kind": "captions_ar",
    "name": "P01_ar.srt",
-   "bytes": 28211
+   "bytes": 28752
   },
   {
    "kind": "captions_en",
    "name": "P01_en.srt",
-   "bytes": 25901
+   "bytes": 26305
   }
  ],
  "references": [

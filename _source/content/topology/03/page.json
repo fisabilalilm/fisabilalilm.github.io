@@ -19,12 +19,12 @@
  },
  "summary": {
   "ar": [
-   "في ميونيخ، عام 2009، شعرت الإلكترونات داخل بلّورة مغناطيسيّة بمجال لا تراه أجهزة القياس. مصدره عقدة من الأسهم لا يفكّها تغيير ناعم: السكيرميون (skyrmion).",
-   "هذه المحاضرة الثالثة من مقرّر كامل في المادة الطوبولوجية (topological matter)، من الصفر إلى أبحاث اليوم، بالعربية الفصحى، مع البراهين والمحاكاة. نحرّر السهم من المستوى (Heisenberg magnet)، ونعدّ كم مرّة تغطّي الأسهم كرة الجهات (skyrmion number)، ونبرهن أنّ للتغطية ثمنًا لا تنزل عنه (Belavin-Polyakov bound). ثمّ نسأل الإلكترون، فنجد أنّ كلّ تغطية تعطيه وحدة من الفيض مقدارها h/e (topological Hall effect). وفي النهاية نرى العقدة تنحرف وهي تتحرّك (skyrmion Hall effect)، ونرى كيف تموت."
+   "في ميونيخ، عام 2009، شعرت الإلكترونات داخل بلّورة مغناطيسيّة بمجال لا تراه أجهزة القياس. مصدره عقدة من الأسهم لا يفكّها أيّ تغيير متّصل: السكيرميون (skyrmion).",
+   "هذه المحاضرة الثالثة من مقرّر كامل في المادة الطوبولوجية (topological matter)، من الصفر إلى أبحاث اليوم، بالعربية الفصحى، مع البراهين والمحاكاة. نحرّر السهم من المستوى (Heisenberg magnet)، ونعدّ كم مرّة تغطّي الأسهم كرة الجهات (skyrmion number)، ونبرهن أنّ للتغطية طاقة لا تنزل عنها (Belavin-Polyakov bound). ثمّ نرى ماذا يحدث للإلكترون: كلّ تغطية تعمل عليه عمل وحدة من الفيض مقدارها h/e (topological Hall effect). وفي النهاية نرى السكيرميون ينحرف وهو يتحرّك (skyrmion Hall effect)، ونرى كيف يختفي (Bloch point)."
   ],
   "en": [
    "In Munich, in 2009, the electrons inside a magnetic crystal felt a field that no field meter could see. It comes from a knot of arrows that no smooth change can untie: the skyrmion.",
-   "This is the third lecture of a full course on topological matter, from zero to current research, in standard Arabic with English captions, with proofs and simulations. We free the arrow from the plane (Heisenberg magnet), count how often the arrows cover the ball of directions (skyrmion number), and prove that a covering has a lowest price (Belavin-Polyakov bound). Then we ask the electron and find that every covering gives it one unit of flux, h/e (topological Hall effect). At the end we see the knot turn aside as it moves (skyrmion Hall effect), and we see how it dies."
+   "This is the third lecture of a full course on topological matter, from zero to current research, in standard Arabic with English captions, with proofs and simulations. We free the arrow from the plane (Heisenberg magnet), count how often the arrows cover the ball of directions (skyrmion number), and prove that a covering has a lowest energy (Belavin-Polyakov bound). Then we see what happens to the electron: every covering acts on it like one unit of flux, h/e (topological Hall effect). At the end we see the skyrmion turn aside as it moves (skyrmion Hall effect), and we see how it disappears (Bloch point)."
   ]
  },
  "results": [
@@ -37,25 +37,26 @@
    "en": "The whole sheet carries an integer: how often its arrows cover the ball of directions (skyrmion number)"
   },
   {
-   "ar": "للتغطية ثمن لا تنزل عنه، ولا يعرف الحجم (Belavin-Polyakov bound)؛ والليّ والمجال يختاران الحجم",
-   "en": "A covering has a lowest price that does not know the size (Belavin-Polyakov bound); the twist and the field choose the size"
+   "ar": "للتغطية طاقة لا تنزل عنها، ولا تتعلّق بالحجم (Belavin-Polyakov bound)؛ وتفاعل دزيالوشينسكي وموريا والمجال يحدّدان الحجم",
+   "en": "A covering has a lowest energy that does not depend on the size (Belavin-Polyakov bound); the Dzyaloshinskii-Moriya interaction and the field set the size"
   },
   {
-   "ar": "كلّ تغطية تعطي الإلكترون فيضًا مقداره h/e، فتظهر مقاومة هول زائدة (topological Hall effect)",
-   "en": "Every covering gives the electron the flux h/e, and an extra Hall resistance appears (topological Hall effect)"
+   "ar": "كلّ تغطية تعمل على الإلكترون عمل فيض مقداره h/e، فتظهر مقاومة هول زائدة (topological Hall effect)",
+   "en": "Every covering acts on the electron like the flux h/e, and an extra Hall resistance appears (topological Hall effect)"
   },
   {
-   "ar": "العقدة تنحرف إلى الجانب وهي تتحرّك (skyrmion Hall effect)، ولا تموت إلّا حيث يعود الصفر",
-   "en": "The knot turns aside as it moves (skyrmion Hall effect), and it dies only where the zero comes back"
+   "ar": "السكيرميون ينحرف إلى الجانب وهو يتحرّك (skyrmion Hall effect)، ولا يختفي إلّا حيث ينعدم السهم (Bloch point)",
+   "en": "The skyrmion turns aside as it moves (skyrmion Hall effect), and it disappears only where the arrow vanishes (Bloch point)"
   }
  ],
  "video": {
-  "youtube_id": "T93cbk51YPU",
+  "youtube_id": "uv-igR0HZlU",
   "premiere": "2027-01-11T18:00:00Z",
   "title_ar": "لماذا تشعر الإلكترونات بمجال لا تراه أجهزتنا؟ | المادة الطوبولوجية، المحاضرة 3",
   "title_en": "Why do electrons feel a field no instrument sees? | Topological Matter, Lecture 3 (in Arabic)",
   "language": "ar",
-  "duration_s": 1407.7
+  "duration_s": 1501.7,
+  "private": true
  },
  "chapters": [
   {
@@ -64,32 +65,32 @@
    "en": "A field we do not see"
   },
   {
-   "t": 117,
+   "t": 129,
    "ar": "السهم يتحرّر",
    "en": "The arrow is set free"
   },
   {
-   "t": 246,
+   "t": 262,
    "ar": "كم مرّة نغطّي الكرة؟",
    "en": "How often do we cover the ball?"
   },
   {
-   "t": 533,
-   "ar": "ثمن التغطية",
-   "en": "The price of the covering"
+   "t": 562,
+   "ar": "طاقة التغطية",
+   "en": "The energy of the covering"
   },
   {
-   "t": 793,
-   "ar": "الإلكترون يشعر بها",
-   "en": "The electron feels it"
+   "t": 850,
+   "ar": "ماذا يحدث للإلكترون؟",
+   "en": "What happens to the electron?"
   },
   {
-   "t": 1037,
-   "ar": "كيف تتحرّك، وكيف تموت",
-   "en": "How it moves, and how it dies"
+   "t": 1106,
+   "ar": "كيف يتحرّك، وكيف يختفي",
+   "en": "How it moves, and how it disappears"
   },
   {
-   "t": 1204,
+   "t": 1287,
    "ar": "السبّورة كلّها",
    "en": "The whole board"
   }
@@ -98,15 +99,15 @@
   {
    "kind": "notes",
    "name": "L03_notes.pdf",
-   "bytes": 583535,
+   "bytes": 585153,
    "ar": "النصّ الكامل مع تسع مبرهنات وبراهينها، والأشكال، وسبع مسائل مع حلولها، والمراجع",
    "en": "Full text with nine theorems and their proofs, figures, seven problems with solutions, references"
   },
   {
    "kind": "code",
    "name": "L03_code.zip",
-   "bytes": 40084570,
-   "ar": "محاكاة أسهم في الفضاء تبرد وتصطفّ عقدًا، وموجة إلكترون تعبر عقدة، وعقدة يدفعها التيّار، ورسم كلّ الأشكال",
+   "bytes": 40089263,
+   "ar": "محاكاة أسهم في الفضاء تبرد وتصطفّ سكيرميونات، وموجة إلكترون تعبر سكيرميونًا، وسكيرميون يدفعه التيّار، ورسم كلّ الأشكال",
    "en": "Simulation of arrows in space that cool and form knots, of an electron wave crossing a knot, of a knot driven by a current, and all figures"
   },
   {
@@ -117,12 +118,12 @@
   {
    "kind": "captions_ar",
    "name": "L03_ar.srt",
-   "bytes": 34142
+   "bytes": 36143
   },
   {
    "kind": "captions_en",
    "name": "L03_en.srt",
-   "bytes": 32340
+   "bytes": 34147
   }
  ],
  "references": [
