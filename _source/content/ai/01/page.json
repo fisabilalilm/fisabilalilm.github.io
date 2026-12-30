@@ -1,0 +1,182 @@
+{
+ "course": {
+  "ar": "الذكاء الاصطناعي من الصفر",
+  "en": "Artificial intelligence from zero"
+ },
+ "lecture": 1,
+ "title": {
+  "ar": "خليّة واحدة تتعلّم",
+  "en": "One cell learns"
+ },
+ "question": {
+  "ar": "كيف تتعلّم آلة ما لم يكتبه لها أحد؟",
+  "en": "How does a machine learn what nobody wrote into it?"
+ },
+ "needs": {
+  "ar": "الجمع والضرب ومبرهنة فيثاغورس، ولا شيء غير ذلك",
+  "en": "Addition, multiplication and the theorem of Pythagoras, nothing else"
+ },
+ "summary": {
+  "ar": [
+   "في صيف 1958 ميّز حاسوب المربّع الأيسر من المربّع الأيمن، ولم يكتب له أحد ما معنى كلمة يسار. بطل القصّة خليّة واحدة. في هذه المحاضرة نبنيها من الصفر، ونبرهن أنّ أخطاءها تنتهي، ثمّ نجد السؤال الذي تعجز عنه.",
+   "هذه المحاضرة الأولى من مقرّر كامل في الذكاء الاصطناعي (artificial intelligence)، بالعربية الفصحى، من عصبون واحد إلى نموذج لغويّ صغير تبنيه بنفسك. نشرح كلّ معادلة نكتبها، ومعناها. نبدأ من العصبون (artificial neuron) والبيرسبترون (perceptron)، ونرى أنّ كلّ ما يعرفه خطّ (decision boundary)، ثمّ نكتب قاعدة التعلّم (perceptron learning rule)، ونبرهن مبرهنة التقارب (perceptron convergence theorem). وفي النهاية نجعله يكتب العربية، ونرى لماذا يحتاج إلى شبكة عصبيّة (neural network)."
+  ],
+  "en": [
+   "In the summer of 1958 a computer told the left square from the right one, and nobody had written into it what the word left means. The hero of the story is a single cell. In this lecture we build it from zero, prove that its mistakes come to an end, and then find the question it cannot answer.",
+   "This is the first lecture of a full course on artificial intelligence in standard Arabic with English captions, from one neuron to a small language model that you build yourself. Every equation we write is explained, with its meaning. We start from the artificial neuron and the perceptron, see that all it knows is a line (decision boundary), write the perceptron learning rule and prove the perceptron convergence theorem. At the end we let it write Arabic, and see why it needs a neural network."
+  ]
+ },
+ "results": [
+  {
+   "ar": "العَصَبون (artificial neuron) يزن الأدلّة ويجمعها ثمّ يقرّر",
+   "en": "The artificial neuron weighs the evidence, adds it up and decides"
+  },
+  {
+   "ar": "كلّ معرفته خطّ (decision boundary)، ومتّجه أوزانه (weight vector) عموديّ عليه",
+   "en": "All it knows is a line (decision boundary), and its weight vector is perpendicular to that line"
+  },
+  {
+   "ar": "يتعلّم من أخطائه وحدها: يضيف المثال الذي أخطأ فيه، بإشارته (perceptron learning rule)",
+   "en": "It learns from its mistakes alone: it adds the example it got wrong, with its sign (perceptron learning rule)"
+  },
+  {
+   "ar": "إذا وُجد خطّ يفصل الأمثلة فعدد الأخطاء لا يزيد على مربّع النسبة R/g، مهما كثرت الأمثلة: R طول أطول مثال، و g الهامش (perceptron convergence theorem)",
+   "en": "If a line separates the examples, the number of mistakes is at most the square of R/g, however many examples there are: R is the length of the longest example and g the margin (perceptron convergence theorem)"
+  },
+  {
+   "ar": "مصباح الدرج (exclusive or) لا يقدر عليه عصبون واحد، وتقدر عليه ثلاثة",
+   "en": "One neuron cannot solve the lamp on the stairs (exclusive or), and three can"
+  }
+ ],
+ "video": {
+  "youtube_id": "pl8efgAVHn4",
+  "premiere": "2027-01-07T18:00:00Z",
+  "title_ar": "كيف تتعلّم الآلة من أخطائها؟ | الذكاء الاصطناعي من الصفر، المحاضرة 1",
+  "title_en": "How does a machine learn from its mistakes? | AI from Zero, Lecture 1 (in Arabic)",
+  "language": "ar",
+  "duration_s": 2152.4,
+  "private": true
+ },
+ "chapters": [
+  {
+   "t": 0,
+   "ar": "اللغز: يسار أم يمين؟",
+   "en": "The puzzle: left or right?"
+  },
+  {
+   "t": 225,
+   "ar": "خليّة تزن الأدلّة",
+   "en": "A cell that weighs the evidence"
+  },
+  {
+   "t": 521,
+   "ar": "كلّ ما يعرفه خطّ",
+   "en": "All it knows is a line"
+  },
+  {
+   "t": 840,
+   "ar": "قاعدة من سطر واحد",
+   "en": "A rule of one line"
+  },
+  {
+   "t": 1118,
+   "ar": "لماذا لا بدّ أن ينجح؟",
+   "en": "Why must it succeed?"
+  },
+  {
+   "t": 1562,
+   "ar": "حيث يفشل",
+   "en": "Where it fails"
+  },
+  {
+   "t": 1934,
+   "ar": "السبّورة كلّها",
+   "en": "The whole board"
+  }
+ ],
+ "files": [
+  {
+   "kind": "notes",
+   "name": "L01_notes.pdf",
+   "bytes": 360344,
+   "ar": "النصّ الكامل مع أربع عشرة نتيجة وتعريفًا وبراهينها، والأشكال، وثماني مسائل مع حلولها المفصّلة، ومعجم الأسماء ومصادرها، والمراجع",
+   "en": "Full text with fourteen results and definitions and their proofs, figures, eight problems with detailed solutions, a glossary with sources, references"
+  },
+  {
+   "kind": "code",
+   "name": "L01_code.zip",
+   "bytes": 1932311,
+   "ar": "إعادة تجربة واشنطن لعام 1958، واختبار المبرهنة على مئات المجموعات، وعصبونات تتعلّم الحرف التالي من كليلة ودمنة، وأمثلة بعض أجوبتها خاطئة، ورسم كلّ الأشكال",
+   "en": "The Washington experiment of 1958 repeated, the theorem tested on hundreds of sets, neurons that learn the next letter from Kalila wa-Dimna, examples with some wrong labels, and all figures"
+  },
+  {
+   "kind": "cover",
+   "name": "L01_cover.jpg",
+   "bytes": 258999
+  },
+  {
+   "kind": "captions_ar",
+   "name": "L01_ar.srt",
+   "bytes": 51691
+  },
+  {
+   "kind": "captions_en",
+   "name": "L01_en.srt",
+   "bytes": 47884
+  }
+ ],
+ "references": [
+  {
+   "text": "M. Olazaran, A Sociological History of the Neural Network Controversy, Adv. Comput. 37, 335 (1993); the reports of the press on p. 341, the end of the funding on pp. 377 and 385. doi:10.1016/S0065-2458(08)60408-8",
+   "url": "https://doi.org/10.1016/S0065-2458(08)60408-8"
+  },
+  {
+   "text": "F. Rosenblatt, Psychol. Rev. 65, 386 (1958). doi:10.1037/h0042519",
+   "url": "https://doi.org/10.1037/h0042519"
+  },
+  {
+   "text": "F. A. C. Azevedo et al., J. Comp. Neurol. 513, 532 (2009). doi:10.1002/cne.21974",
+   "url": "https://doi.org/10.1002/cne.21974"
+  },
+  {
+   "text": "W. S. McCulloch, W. Pitts, Bull. Math. Biophys. 5, 115 (1943). doi:10.1007/BF02478259",
+   "url": "https://doi.org/10.1007/BF02478259"
+  },
+  {
+   "text": "A. B. J. Novikoff, On convergence proofs on perceptrons, Proc. Symp. Math. Theory of Automata 12, 615 (1962).",
+   "url": null
+  },
+  {
+   "text": "H. D. Block, Rev. Mod. Phys. 34, 123 (1962). doi:10.1103/RevModPhys.34.123",
+   "url": "https://doi.org/10.1103/RevModPhys.34.123"
+  },
+  {
+   "text": "M. Mohri, A. Rostamizadeh, Perceptron Mistake Bounds, arXiv:1305.0208 (2013).",
+   "url": "https://arxiv.org/abs/1305.0208"
+  },
+  {
+   "text": "Y. Freund, R. E. Schapire, Mach. Learn. 37, 277 (1999). doi:10.1023/A:1007662407062",
+   "url": "https://doi.org/10.1023/A:1007662407062"
+  },
+  {
+   "text": "H. D. Block, S. A. Levin, Proc. Am. Math. Soc. 26, 229 (1970). doi:10.1090/S0002-9939-1970-0265383-5",
+   "url": "https://doi.org/10.1090/S0002-9939-1970-0265383-5"
+  },
+  {
+   "text": "M. Minsky, S. Papert, Perceptrons (MIT Press, Cambridge, 1969).",
+   "url": null
+  },
+  {
+   "text": "D. E. Rumelhart, G. E. Hinton, R. J. Williams, Nature 323, 533 (1986). doi:10.1038/323533a0",
+   "url": "https://doi.org/10.1038/323533a0"
+  },
+  {
+   "text": "T. Griffiths, Perceptrons, Learning from Mistakes, and a Step Towards AI, Not. Am. Math. Soc. 73 (5), 395 (2026). doi:10.1090/noti3333",
+   "url": "https://doi.org/10.1090/noti3333"
+  },
+  {
+   "text": "arabterm, multilingual technical dictionaries (ALECSO and the academies), data set, CC BY 4.0. huggingface.co/datasets/forzagreen/arabterm",
+   "url": "https://huggingface.co/datasets/forzagreen/arabterm"
+  }
+ ]
+}

@@ -919,7 +919,8 @@
   ],
   "18": [
    "recurrent neural network",
-   "RNN"
+   "RNN",
+   "vanishing gradient"
   ],
   "19": [
    "language model",
@@ -966,8 +967,106 @@
   ],
   "P1": [
    "solved problems",
-   "perceptron learning rule",
-   "vectors"
+   "perceptron",
+   "vectors",
+   "decision boundary"
+  ],
+  "29": [
+   "chain of thought",
+   "reasoning",
+   "self-consistency"
+  ],
+  "30": [
+   "retrieval-augmented generation (RAG)",
+   "semantic search",
+   "embeddings"
+  ],
+  "31": [
+   "diffusion model",
+   "score function",
+   "image generation"
+  ],
+  "32": [
+   "quantization",
+   "knowledge distillation",
+   "mixture of experts",
+   "speculative decoding"
+  ],
+  "P2": [
+   "solved problems",
+   "matrices",
+   "gradient descent",
+   "learning rate"
+  ],
+  "P3": [
+   "solved problems",
+   "floating point",
+   "automatic differentiation"
+  ],
+  "P4": [
+   "solved problems",
+   "linear regression",
+   "gradient descent"
+  ],
+  "P5": [
+   "solved problems",
+   "Bayes' theorem",
+   "cross-validation",
+   "overfitting"
+  ],
+  "P6": [
+   "solved problems",
+   "neural network",
+   "backpropagation"
+  ],
+  "P7": [
+   "solved problems",
+   "training neural networks",
+   "debugging",
+   "overfitting"
+  ],
+  "P8": [
+   "solved problems",
+   "convolution",
+   "CNN"
+  ],
+  "P9": [
+   "solved problems",
+   "RNN",
+   "language model",
+   "perplexity"
+  ],
+  "P10": [
+   "solved problems",
+   "attention mechanism",
+   "Transformer"
+  ],
+  "P11": [
+   "solved problems",
+   "GPT",
+   "causal mask",
+   "byte pair encoding"
+  ],
+  "P12": [
+   "solved problems",
+   "temperature",
+   "nucleus sampling",
+   "LoRA"
+  ],
+  "P13": [
+   "solved problems",
+   "scaling laws",
+   "calibration"
+  ],
+  "P14": [
+   "solved problems",
+   "chain of thought",
+   "RAG"
+  ],
+  "P15": [
+   "solved problems",
+   "diffusion model",
+   "quantization"
   ]
  }
 }
