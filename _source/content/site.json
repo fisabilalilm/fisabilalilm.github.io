@@ -107,15 +107,15 @@
    "data": "ai.json",
    "short_ar": "الذكاء الاصطناعي",
    "short_en": "Artificial intelligence",
-   "count_ar": "مقرّر من 28 محاضرة",
-   "count_en": "Course in 28 lectures",
+   "count_ar": "مقرّر من 32 محاضرة",
+   "count_en": "Course in 32 lectures",
    "rhythm_ar": "محاضرة جديدة كلّ خميس، بدءًا من 7 يناير 2027",
    "rhythm_en": "A new lecture every Thursday, from 7 January 2027",
    "seo_ar": "Machine learning، كورس مجّانيّ بالعربية",
    "seo_en": "free machine learning course in Arabic",
-   "desc_ar": "كورس كامل مجّانيّ بالعربية في الذكاء الاصطناعي (AI) وتعلّم الآلة (Machine learning): 28 محاضرة من الصفر، من عَصَبون واحد (neuron) إلى الشبكات العصبيّة (neural networks) والمُحوِّلات (Transformers) ونموذج لغويّ تبنيه بنفسك.",
-   "desc_en": "A complete free course in Arabic on artificial intelligence and machine learning: 28 lectures from zero, from a single neuron to neural networks, Transformers and a small language model that you build yourself.",
-   "workload": "PT13H"
+   "desc_ar": "كورس كامل مجّانيّ بالعربية في الذكاء الاصطناعي (AI) وتعلّم الآلة (Machine learning): 32 محاضرة من الصفر، من عَصَبون واحد (neuron) إلى الشبكات العصبيّة (neural networks) والمُحوِّلات (Transformers) ونموذج لغويّ تبنيه بنفسك.",
+   "desc_en": "A complete free course in Arabic on artificial intelligence and machine learning: 32 lectures from zero, from a single neuron to neural networks, Transformers and a small language model that you build yourself.",
+   "workload": "PT15H"
   },
   {
    "slug": "quantum",
