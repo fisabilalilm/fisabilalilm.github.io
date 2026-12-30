@@ -513,6 +513,139 @@
     "water plumes",
     "subsurface ocean"
    ]
+  },
+  "0Yc8WYkWZhk": {
+   "en": "What if the desert crept over your city?",
+   "terms": [
+    "desertification",
+    "sand dunes"
+   ]
+  },
+  "0ttSk0--Fno": {
+   "en": "Would the Red Sea have flooded the Delta?",
+   "terms": [
+    "Suez Canal",
+    "sea level",
+    "surveying"
+   ]
+  },
+  "5dlgHlo8H1s": {
+   "en": "Nine gold pieces, one is fake, and only two weighings!",
+   "terms": [
+    "counterfeit coin problem",
+    "balance puzzle"
+   ]
+  },
+  "8dGD_3bArLY": {
+   "en": "Why do you wake up a minute before the alarm?",
+   "terms": [
+    "circadian rhythm",
+    "biological clock"
+   ]
+  },
+  "BxtASOWLMdI": {
+   "en": "What if every building grew one floor a day?",
+   "terms": [
+    "linear growth",
+    "skyscraper"
+   ]
+  },
+  "E1FEYVdEfFs": {
+   "en": "A man was struck by lightning seven times, and lived",
+   "terms": [
+    "lightning strike",
+    "Roy Sullivan"
+   ]
+  },
+  "J7prAwPXmO0": {
+   "en": "Why do bananas turn black in the fridge?",
+   "terms": [
+    "enzymatic browning",
+    "chilling injury"
+   ]
+  },
+  "LHEJ2wZX2RE": {
+   "en": "What if the people in your street doubled every day?",
+   "terms": [
+    "exponential growth",
+    "doubling time"
+   ]
+  },
+  "U5HWup_dLTQ": {
+   "en": "You play football in the heat, and your leg muscle locks",
+   "terms": [
+    "muscle cramp",
+    "heat cramps"
+   ]
+  },
+  "UNfDa7RbM14": {
+   "en": "A man was lost in the Pacific for 438 days, and nobody believed him",
+   "terms": [
+    "survival at sea",
+    "José Salvador Alvarenga"
+   ]
+  },
+  "W_fdqMyrwhY": {
+   "en": "No camera in the world can catch it!",
+   "terms": [
+    "attosecond",
+    "electron motion",
+    "ultrafast physics"
+   ]
+  },
+  "YHVnEEnpa84": {
+   "en": "Four friends, a bridge and a lamp, in seventeen minutes!",
+   "terms": [
+    "bridge and torch problem",
+    "logic puzzle"
+   ]
+  },
+  "aUyOZvgCNgM": {
+   "en": "Why did they accuse the pigeon?",
+   "terms": [
+    "cosmic microwave background",
+    "Penzias and Wilson",
+    "Big Bang"
+   ]
+  },
+  "c5LA9CcDp3o": {
+   "en": "Why did Newton push a needle beside his eye?",
+   "terms": [
+    "prism",
+    "dispersion of light",
+    "spectrum"
+   ]
+  },
+  "eD6--dwvuUM": {
+   "en": "We heard a sound that set out more than a billion years ago!",
+   "terms": [
+    "gravitational waves",
+    "black hole merger",
+    "LIGO"
+   ]
+  },
+  "o3U14huCy8c": {
+   "en": "Does cracking your knuckles cause arthritis?",
+   "terms": [
+    "knuckle cracking",
+    "arthritis",
+    "Donald Unger"
+   ]
+  },
+  "sUOm9tqrqv4": {
+   "en": "What if the city sank one metre a day?",
+   "terms": [
+    "land subsidence",
+    "sinking city"
+   ]
+  },
+  "zyizluxeEJ0": {
+   "en": "The secret of moving the pyramid stones was drawn on a wall!",
+   "terms": [
+    "wet sand",
+    "friction",
+    "ancient Egypt"
+   ]
   }
  },
  "topology": {
@@ -656,6 +789,50 @@
    "winding number",
    "flux quantum",
    "vortex lattice"
+  ],
+  "P2": [
+   "solved problems",
+   "skyrmion number",
+   "helical magnet",
+   "Pauli matrices"
+  ],
+  "P3": [
+   "solved problems",
+   "effective mass",
+   "falling cat problem",
+   "Foucault pendulum",
+   "Berry phase"
+  ],
+  "P4": [
+   "solved problems",
+   "Gauss-Bonnet theorem",
+   "Berry curvature",
+   "SSH model"
+  ],
+  "P5": [
+   "solved problems",
+   "edge state",
+   "soliton",
+   "Thouless pump"
+  ],
+  "P6": [
+   "solved problems",
+   "Landau levels",
+   "Hofstadter lattice",
+   "quantum Hall plateau"
+  ],
+  "P7": [
+   "solved problems",
+   "Chern number",
+   "time reversal",
+   "Hofstadter butterfly"
+  ],
+  "P8": [
+   "solved problems",
+   "graphene",
+   "Klein tunnelling",
+   "Haldane model",
+   "Floquet engineering"
   ]
  },
  "ai": {

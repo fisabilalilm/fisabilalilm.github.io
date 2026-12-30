@@ -1,0 +1,162 @@
+{
+ "course": {
+  "ar": "المادة الطوبولوجية: من الصفر إلى حدود البحث",
+  "en": "Topological matter: from zero to the edge of research"
+ },
+ "kind": "problems",
+ "session": 2,
+ "lectures": [
+  3,
+  4
+ ],
+ "title": {
+  "ar": "جلسة المسائل الثانية: سبع مسائل من المحاضرتين 3 و4",
+  "en": "Problem session 2: seven problems from Lectures 3 and 4"
+ },
+ "question": {
+  "ar": "ما علاقة البندول بمغناطيس تلتفّ عزومه؟",
+  "en": "What does a pendulum have to do with a twisted magnet?"
+ },
+ "needs": {
+  "ar": "المحاضرتان الثالثة والرابعة",
+  "en": "Lectures 3 and 4"
+ },
+ "summary": {
+  "ar": [
+   "في بعض البلّورات تلتفّ العزوم المغناطيسيّة كاللولب. نكتب معادلتها، فنجد معادلة نعرفها من المدرسة: معادلة البندول. هذه واحدة من سبع مسائل من المحاضرتين الثالثة والرابعة، نحلّها سطرًا سطرًا.",
+   "الطريقة واحدة في كلّ مسألة: ما نعرف، وما نريد، ثمّ الحلّ، ثمّ الشكّ في الجواب بالحاسوب وبحالة نعرف جوابها. بعد كلّ سؤال سكتة قصيرة: أوقفوا الفيديو، وحاولوا وحدكم."
+  ],
+  "en": [
+   "In some crystals the magnetic moments twist like a screw. We write their equation and find one that we know from school: the equation of the pendulum. This is one of seven problems from Lectures 3 and 4, solved line by line.",
+   "Every problem follows the same method: what we know, what we want, the solution, then doubt, with a computer and with a case whose answer we know. After each question there is a short silence: pause the video and try it on your own."
+  ]
+ },
+ "results": [
+  {
+   "ar": "عدد التغطيات (skyrmion number) نصف عدد اللفّات مضروبًا في فرق الارتفاعين، ويصير نصفًا حين لا تجتمع الحافّة في نقطة واحدة",
+   "en": "The skyrmion number is half the winding number times the difference of two heights, and becomes a half when the edge does not close to one point"
+  },
+  {
+   "ar": "عند أصغر طاقة للسكيرميون يعيد المجال نصف ما أنقصه التفاعل (Derrick's scaling argument)",
+   "en": "At the lowest energy of a skyrmion the field gives back half of what the interaction took away (Derrick's scaling argument)"
+  },
+  {
+   "ar": "المجال الناشئ (emergent field) يزيد كلّما صغر السكيرميون: من أقلّ من تسلا واحدة إلى مئات",
+   "en": "The emergent field grows as the skyrmion shrinks: from below one tesla to hundreds"
+  },
+  {
+   "ar": "اللولب في مجال عموديّ على محوره معادلته معادلة البندول، ويختفي عند مجال معروف (chiral soliton lattice)",
+   "en": "A helix in a field perpendicular to its axis obeys the equation of the pendulum and disappears at a known field (chiral soliton lattice)"
+  },
+  {
+   "ar": "مستويا الهاملتونيّ (Hamiltonian) وحالته الدنيا يُقرآن على كرة بلوخ بلا حلّ معادلة",
+   "en": "The levels of a Hamiltonian and its lowest state are read on the Bloch sphere without solving an equation"
+  },
+  {
+   "ar": "اختلاف سرعات النيوترونات يُضعف تباين الأهداب (fringe contrast) بأسٍّ سالب فيه مربّع عدد الدورات (dephasing)",
+   "en": "A spread of neutron speeds lowers the fringe contrast by an exponential of the square of the number of turns (dephasing)"
+  },
+  {
+   "ar": "نقطة تلامس عددها 2 تنقسم إلى نقطتين عدد كلّ منهما 1، ويبقى المجموع",
+   "en": "A touching point of number 2 splits into two points of number 1, and the sum stays"
+  }
+ ],
+ "video": {
+  "youtube_id": "3cEKL1VNkw0",
+  "premiere": "2027-01-17T18:00:00Z",
+  "title_ar": "ما علاقة البندول بمغناطيس ملتفّ؟ سبع مسائل محلولة | المادة الطوبولوجية، جلسة المسائل 2",
+  "title_en": "A magnet or a pendulum? 7 problems solved | Topological Matter, problems 2 (in Arabic)",
+  "language": "ar",
+  "duration_s": 1242.4,
+  "private": true
+ },
+ "chapters": [
+  {
+   "t": 0,
+   "ar": "كرتان ومتّجه واحد",
+   "en": "Two spheres and one vector"
+  },
+  {
+   "t": 47,
+   "ar": "المسألة 1: كم مرّة تغطّي الكرة؟",
+   "en": "Problem 1: how many times is the sphere covered?"
+  },
+  {
+   "t": 223,
+   "ar": "المسألة 2: حجم السكيرميون",
+   "en": "Problem 2: the size of a skyrmion"
+  },
+  {
+   "t": 385,
+   "ar": "المسألة 3: مجال ناشئ وزاوية",
+   "en": "Problem 3: an emergent field and an angle"
+  },
+  {
+   "t": 550,
+   "ar": "المسألة 4: اللولب بندول",
+   "en": "Problem 4: the helix is a pendulum"
+  },
+  {
+   "t": 737,
+   "ar": "المسألة 5: مصفوفة ومتّجه",
+   "en": "Problem 5: a matrix and a vector"
+  },
+  {
+   "t": 901,
+   "ar": "المسألة 6: دورتان لنيوترون",
+   "en": "Problem 6: two turns of a neutron"
+  },
+  {
+   "t": 1041,
+   "ar": "المسألة 7: نقطة تصير نقطتين",
+   "en": "Problem 7: one point becomes two"
+  },
+  {
+   "t": 1184,
+   "ar": "ثلاث عادات",
+   "en": "Three habits"
+  }
+ ],
+ "files": [
+  {
+   "kind": "code",
+   "name": "P02_code.zip",
+   "bytes": 7105,
+   "ar": "حساب مستقلّ لكلّ جواب",
+   "en": "An independent calculation of every answer"
+  },
+  {
+   "kind": "cover",
+   "name": "P02_cover.jpg",
+   "bytes": 219106
+  },
+  {
+   "kind": "captions_ar",
+   "name": "P02_ar.srt",
+   "bytes": 29545
+  },
+  {
+   "kind": "captions_en",
+   "name": "P02_en.srt",
+   "bytes": 25856
+  }
+ ],
+ "references": [
+  {
+   "text": "A. K. Nayak et al., Nature 548, 561 (2017)",
+   "url": "https://doi.org/10.1038/nature23466"
+  },
+  {
+   "text": "T. Kurumaji et al., Science 365, 914 (2019)",
+   "url": "https://doi.org/10.1126/science.aau0968"
+  },
+  {
+   "text": "Y. Togawa et al., Phys. Rev. Lett. 108, 107202 (2012)",
+   "url": "https://doi.org/10.1103/PhysRevLett.108.107202"
+  },
+  {
+   "text": "C. Fang et al., Phys. Rev. Lett. 108, 266802 (2012)",
+   "url": "https://doi.org/10.1103/PhysRevLett.108.266802"
+  }
+ ]
+}

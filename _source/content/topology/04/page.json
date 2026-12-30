@@ -1,0 +1,183 @@
+{
+ "course": {
+  "ar": "المادة الطوبولوجية: من الصفر إلى حدود البحث",
+  "en": "Topological matter: from zero to the edge of research"
+ },
+ "kind": "lecture",
+ "lecture": 4,
+ "title": {
+  "ar": "مستويان يكفيان",
+  "en": "Two levels are enough"
+ },
+ "question": {
+  "ar": "لماذا يحتاج النيوترون إلى دورتين ليعود كما كان، وما الذي يحمي نقطة يتلامس فيها مستويان للطاقة؟",
+  "en": "Why does a neutron need two full turns to come back, and what protects a point where two energy levels touch?"
+ },
+ "needs": {
+  "ar": "المحاضرات الثلاث الأولى، والأعداد المركّبة، ومصفوفات من صفّين وعمودين",
+  "en": "Lectures 1 to 3, complex numbers and two by two matrices"
+ },
+ "summary": {
+  "ar": [
+   "في غرونوبل، عام 1975، أدار الباحثون اللفّ المغزليّ للنيوترون (spin) دورة كاملة. عاد اللفّ إلى اتّجاهه، ولم تعد حالة النيوترون كما كانت. احتاج إلى دورتين.",
+   "هذه المحاضرة الرابعة من مقرّر كامل في المادة الطوبولوجية (topological matter)، من الصفر إلى أبحاث اليوم، بالعربية الفصحى، مع البراهين والمحاكاة. نأخذ أبسط ما في عالم الكمّ: نظامًا له حالتان (two-level system). نرسم حالاته على كرة (Bloch sphere)، ونكتب مصفوفة طاقته بعدد ومتّجه (Pauli matrices)، ونحسب كيف يدور متّجه بلوخ (Larmor precession)، فنعرف لماذا تكفي دورتان ولا تكفي واحدة (spinor). ثمّ نحسب متى يتلامس مستويان للطاقة، فنجد أنّ التلامس يحتاج إلى ثلاثة بارامترات (von Neumann and Wigner)، وأنّ عددًا صحيحًا يحميه (Chern number)."
+  ],
+  "en": [
+   "In Grenoble, in 1975, researchers turned the spin of a neutron by one full turn. The spin came back to its direction, and the neutron did not. It needed two turns.",
+   "This is the fourth lecture of a full course on topological matter, from zero to current research, in standard Arabic with English captions, with proofs and simulations. We take the simplest thing in the quantum world, a system with two states. We draw its states on a sphere (Bloch sphere), write its Hamiltonian as a number and a vector (Pauli matrices), compute how the Bloch vector turns (Larmor precession), and find out why two turns are enough and one is not (spinor). Then we ask when two energy levels touch, find that touching needs three parameters (von Neumann and Wigner), and that an integer protects it (Chern number)."
+  ]
+ },
+ "results": [
+  {
+   "ar": "كلّ حالة لنظام له مستويان متّجه على كرة بلوخ (Bloch vector)، ومصفوفة الطاقة عدد ومتّجه d، وطول d نصف الفجوة",
+   "en": "Every state of a two-level system is a vector on the Bloch sphere (Bloch vector); the Hamiltonian is a number and a vector d, and the length of d is half the gap"
+  },
+  {
+   "ar": "متّجه بلوخ يدور دورة والحالة نصفها (spinor)، فتنقلب إشارة الموجة بعد دورة كاملة",
+   "en": "The Bloch vector makes a turn and the state makes half of it (spinor), so the sign of the wave flips after one full turn"
+  },
+  {
+   "ar": "التواء دورة واحدة لا يُفكّ، والتواء دورتين يُفكّ",
+   "en": "A twist of one turn cannot be undone, a twist of two turns can"
+  },
+  {
+   "ar": "تلامس مستويين يحتاج إلى ثلاثة بارامترات (von Neumann and Wigner)، والمستويات المتجاورة تتنافر (level repulsion)",
+   "en": "Two energy levels touch only with three parameters (von Neumann and Wigner), and neighbouring levels repel each other (level repulsion)"
+  },
+  {
+   "ar": "عدد التغطيات على سطح يحيط بنقطة التلامس يحميها (Chern number)، ولا تزول إلّا بنقطة معاكسة",
+   "en": "The covering number on a surface round the touching point protects it (Chern number); it goes away only together with an opposite point"
+  }
+ ],
+ "video": {
+  "youtube_id": "EDzl9tyY3OU",
+  "premiere": "2027-01-13T18:00:00Z",
+  "title_ar": "لماذا يحتاج النيوترون إلى دورتين ليعود كما كان؟ | المادة الطوبولوجية، المحاضرة 4",
+  "title_en": "Why does a neutron need two turns to come back? | Topological Matter, Lecture 4 (in Arabic)",
+  "language": "ar",
+  "duration_s": 1592.8,
+  "private": true
+ },
+ "chapters": [
+  {
+   "t": 0,
+   "ar": "دورة لا تكفي",
+   "en": "One turn is not enough"
+  },
+  {
+   "t": 134,
+   "ar": "حالتان على كرة",
+   "en": "Two states on a sphere"
+  },
+  {
+   "t": 471,
+   "ar": "من مصفوفة الطاقة إلى متّجه",
+   "en": "From the Hamiltonian to a vector"
+  },
+  {
+   "t": 679,
+   "ar": "متّجه بلوخ يدور",
+   "en": "The Bloch vector turns"
+  },
+  {
+   "t": 966,
+   "ar": "المستويان لا يتلامسان",
+   "en": "The two levels do not touch"
+  },
+  {
+   "t": 1191,
+   "ar": "عدد يحمي التلامس",
+   "en": "An integer protects the touching point"
+  },
+  {
+   "t": 1393,
+   "ar": "السبورة كلها",
+   "en": "The whole board"
+  }
+ ],
+ "files": [
+  {
+   "kind": "notes",
+   "name": "L04_notes.pdf",
+   "bytes": 522738,
+   "ar": "النصّ الكامل مع ستّ عشرة نتيجة وبراهينها، والأشكال، وستّ مسائل مع حلولها، والمراجع",
+   "en": "Full text with sixteen results and their proofs, figures, six problems with solutions, references"
+  },
+  {
+   "kind": "code",
+   "name": "L04_code.zip",
+   "bytes": 2616425,
+   "ar": "محاكاة ذرّات يشقّها مغناطيس، ونيوترون على طريقين، وملايين المصفوفات العشوائيّة، وإلكترونين في سلك، وعدد يقفز، وسلسلة دورانات تعود إلى البداية، ورسم كلّ الأشكال",
+   "en": "Simulation of atoms split by a magnet, a neutron on two paths, millions of random matrices, two electrons in a wire, a number that jumps, a chain of rotations that returns to its start, and all figures"
+  },
+  {
+   "kind": "cover",
+   "name": "L04_cover.jpg",
+   "bytes": 224739
+  },
+  {
+   "kind": "captions_ar",
+   "name": "L04_ar.srt",
+   "bytes": 39110
+  },
+  {
+   "kind": "captions_en",
+   "name": "L04_en.srt",
+   "bytes": 36275
+  }
+ ],
+ "references": [
+  {
+   "text": "H. Rauch, A. Zeilinger, G. Badurek, A. Wilfing, W. Bauspiess, U. Bonse, Phys. Lett. A 54, 425 (1975). doi:10.1016/0375-9601(75)90798-7",
+   "url": "https://doi.org/10.1016/0375-9601(75)90798-7"
+  },
+  {
+   "text": "S. A. Werner, R. Colella, A. W. Overhauser, C. F. Eagen, Phys. Rev. Lett. 35, 1053 (1975). doi:10.1103/PhysRevLett.35.1053",
+   "url": "https://doi.org/10.1103/PhysRevLett.35.1053"
+  },
+  {
+   "text": "H. Rauch, A. Wilfing, W. Bauspiess, U. Bonse, Z. Phys. B 29, 281 (1978).",
+   "url": null
+  },
+  {
+   "text": "W. Gerlach, O. Stern, Z. Phys. 9, 349 (1922).",
+   "url": null
+  },
+  {
+   "text": "B. Friedrich, D. Herschbach, Physics Today 56 (12), 53 (2003). doi:10.1063/1.1650229",
+   "url": "https://doi.org/10.1063/1.1650229"
+  },
+  {
+   "text": "F. Bloch, Phys. Rev. 70, 460 (1946). doi:10.1103/PhysRev.70.460",
+   "url": "https://doi.org/10.1103/PhysRev.70.460"
+  },
+  {
+   "text": "R. P. Feynman, F. L. Vernon, R. W. Hellwarth, J. Appl. Phys. 28, 49 (1957). doi:10.1063/1.1722572",
+   "url": "https://doi.org/10.1063/1.1722572"
+  },
+  {
+   "text": "J. von Neumann, E. P. Wigner, Phys. Z. 30, 467 (1929); reprinted in The Collected Works of Eugene Paul Wigner (Springer, 1993), p. 294. doi:10.1007/978-3-662-02781-3_20",
+   "url": "https://doi.org/10.1007/978-3-662-02781-3_20"
+  },
+  {
+   "text": "Z. Scherübl et al., Commun. Phys. 2, 108 (2019). doi:10.1038/s42005-019-0200-2, arXiv:1804.06447",
+   "url": "https://doi.org/10.1038/s42005-019-0200-2"
+  },
+  {
+   "text": "P. Roushan et al., Nature 515, 241 (2014). doi:10.1038/nature13891, arXiv:1407.1585",
+   "url": "https://doi.org/10.1038/nature13891"
+  },
+  {
+   "text": "M. D. Schroer et al., Phys. Rev. Lett. 113, 050402 (2014). doi:10.1103/PhysRevLett.113.050402",
+   "url": "https://doi.org/10.1103/PhysRevLett.113.050402"
+  },
+  {
+   "text": "V. Gritsev, A. Polkovnikov, Proc. Natl. Acad. Sci. 109, 6457 (2012). doi:10.1073/pnas.1116693109",
+   "url": "https://doi.org/10.1073/pnas.1116693109"
+  },
+  {
+   "text": "J.-P. Eckmann, T. Tlusty, Phys. Rev. Lett. 135, 147201 (2025). arXiv:2502.14367",
+   "url": "https://arxiv.org/abs/2502.14367"
+  }
+ ]
+}

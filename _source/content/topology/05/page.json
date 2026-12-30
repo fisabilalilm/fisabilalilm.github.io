@@ -1,0 +1,187 @@
+{
+ "course": {
+  "ar": "المادة الطوبولوجية: من الصفر إلى حدود البحث",
+  "en": "Topological matter: from zero to the edge of research"
+ },
+ "kind": "lecture",
+ "lecture": 5,
+ "title": {
+  "ar": "من الذرّة إلى البلّورة",
+  "en": "From the atom to the crystal"
+ },
+ "question": {
+  "ar": "لماذا ندفع الذرّة إلى الأمام فترجع، ومتى يتكافأ عازلان؟",
+  "en": "Why does an atom come back when we push it forward, and when are two insulators equivalent?"
+ },
+ "needs": {
+  "ar": "المحاضرات الأربع الأولى، والأعداد المركّبة، والمشتقّة",
+  "en": "Lectures 1 to 4, complex numbers, derivatives"
+ },
+ "summary": {
+  "ar": [
+   "في باريس، عام 1996، وضع الباحثون ذرّات باردة تحت قوّة ثابتة لا تنقطع. أسرعت الذرّات، ثمّ وقفت، ثمّ رجعت من حيث جاءت. ولا جدار أمامها.",
+   "هذه المحاضرة الخامسة من مقرّر كامل في المادة الطوبولوجية (topological matter)، من الصفر إلى أبحاث اليوم، بالعربية الفصحى، مع البراهين والمحاكاة. نبدأ من ذرّة واحدة ونضيف الذرّات واحدة بعد أخرى حتّى تصير بلّورة. نرى الطاقات تملأ نطاقًا (energy band)، ونرى الزخم يصير حلقة (Brillouin zone)، فنعرف لماذا ترجع الذرّة (Bloch oscillations) ولماذا لا يمرّ التيّار في الماس (band insulator). ثمّ نصل إلى السؤال الذي يقوم عليه المقرّر كلّه: متى يتكافأ عازلان؟ وما العازل الطوبولوجيّ (topological insulator)؟"
+  ],
+  "en": [
+   "In Paris, in 1996, researchers put cold atoms under a constant force that never stopped. The atoms sped up, came to rest, and went back to where they came from. There was no wall in front of them.",
+   "This is the fifth lecture of a full course on topological matter, from zero to current research, in standard Arabic with English captions, with proofs and simulations. We start from one atom and add atoms one by one until they form a crystal. The energies fill a strip (energy band), the momentum turns into a ring (Brillouin zone), and we find out why the atom comes back (Bloch oscillations) and why diamond carries no current (band insulator). Then we reach the question on which the whole course stands: when are two insulators the same, and what is a topological insulator?"
+  ]
+ },
+ "results": [
+  {
+   "ar": "في صفّ يتكرّر تحدّد الحالةَ زاوية واحدة، زاوية الخطوة، والذرّات المتساوية لا تعترض الإلكترون (Bloch's theorem)",
+   "en": "In a row that repeats, a state is fixed by one angle, the angle per step, and equal atoms do not stand in the way of the electron (Bloch's theorem)"
+  },
+  {
+   "ar": "الزخم في البلّورة حلقة (Brillouin zone)، والقوّة الثابتة تعيد الإلكترون إلى زخمه الأوّل (Bloch oscillations)",
+   "en": "Momentum in a crystal is a ring (Brillouin zone), and a constant force brings the electron back to its first momentum (Bloch oscillations)"
+  },
+  {
+   "ar": "النطاق الممتلئ لا يحمل تيّارًا في جهة القوّة، ولذلك يوجد العازل (band gap)",
+   "en": "A full band carries no current along the force, and that is why insulators exist (band gap)"
+  },
+  {
+   "ar": "عازلان متكافئان إذا كان بينهما طريق لا يغلق الفجوة، وعدد التغطيات على كعكة الزخم يخبرنا متى لا يوجد طريق",
+   "en": "Two insulators are equivalent when a road between them never closes the gap; the covering number on the torus of momenta tells when there is no road"
+  },
+  {
+   "ar": "العازل الطوبولوجيّ لا يصير ذرّات منفصلة قبل أن يصير معدنًا (topological insulator)",
+   "en": "A topological insulator does not come apart into atoms before it has become a metal"
+  }
+ ],
+ "video": {
+  "youtube_id": "MX_GaFlE2b0",
+  "premiere": "2027-01-18T18:00:00Z",
+  "title_ar": "لماذا ندفع الذرّة إلى الأمام فترجع؟ | المادة الطوبولوجية، المحاضرة 5",
+  "title_en": "Why does an atom come back when we push it forward? | Topological Matter, Lecture 5 (in Arabic)",
+  "language": "ar",
+  "duration_s": 1620.1,
+  "private": true
+ },
+ "chapters": [
+  {
+   "t": 0,
+   "ar": "الذرّة التي عادت",
+   "en": "The atom that came back"
+  },
+  {
+   "t": 131,
+   "ar": "صفّ من البندولات",
+   "en": "A row of pendulums"
+  },
+  {
+   "t": 373,
+   "ar": "زاوية الخطوة",
+   "en": "The angle per step"
+  },
+  {
+   "t": 612,
+   "ar": "الزخم حلقة",
+   "en": "Momentum is a ring"
+  },
+  {
+   "t": 898,
+   "ar": "ممتلئ أو ناقص",
+   "en": "Full or not"
+  },
+  {
+   "t": 1172,
+   "ar": "متى يتكافأ عازلان؟",
+   "en": "When are two insulators equivalent?"
+  },
+  {
+   "t": 1451,
+   "ar": "السبورة كلها",
+   "en": "The whole board"
+  }
+ ],
+ "files": [
+  {
+   "kind": "notes",
+   "name": "L05_notes.pdf",
+   "bytes": 712517,
+   "ar": "النصّ الكامل مع أربع عشرة نتيجة وتعريفًا وبراهينها، والأشكال، وستّ مسائل مع حلولها، والمراجع",
+   "en": "Full text with fourteen results and definitions and their proofs, figures, six problems with solutions, references"
+  },
+  {
+   "kind": "code",
+   "name": "L05_code.zip",
+   "bytes": 1458977,
+   "ar": "محاكاة صفّ من البندولات، وصفوف من الحفر، وذرّة سيزيوم تُدفع في ضوء باريس، وحلقة نملؤها بالإلكترونات، وثلاثمئة مادّة عشوائيّة، وخريطة الجزر، ورسم كلّ الأشكال",
+   "en": "Simulation of a row of pendulums, rows of wells, a caesium atom pushed in the light of Paris, a ring filled with electrons, three hundred random materials, the map of the islands, and all figures"
+  },
+  {
+   "kind": "cover",
+   "name": "L05_cover.jpg",
+   "bytes": 254630
+  },
+  {
+   "kind": "captions_ar",
+   "name": "L05_ar.srt",
+   "bytes": 38932
+  },
+  {
+   "kind": "captions_en",
+   "name": "L05_en.srt",
+   "bytes": 37014
+  }
+ ],
+ "references": [
+  {
+   "text": "M. Ben Dahan, E. Peik, J. Reichel, Y. Castin, C. Salomon, Phys. Rev. Lett. 76, 4508 (1996). doi:10.1103/PhysRevLett.76.4508",
+   "url": "https://doi.org/10.1103/PhysRevLett.76.4508"
+  },
+  {
+   "text": "F. Bloch, Z. Phys. 52, 555 (1929). doi:10.1007/BF01339455",
+   "url": "https://doi.org/10.1007/BF01339455"
+  },
+  {
+   "text": "F. Bloch, Proc. R. Soc. Lond. A 371, 24 (1980). doi:10.1098/rspa.1980.0052",
+   "url": "https://doi.org/10.1098/rspa.1980.0052"
+  },
+  {
+   "text": "C. Zener, Proc. R. Soc. Lond. A 145, 523 (1934). doi:10.1098/rspa.1934.0116",
+   "url": "https://doi.org/10.1098/rspa.1934.0116"
+  },
+  {
+   "text": "A. H. Wilson, Proc. R. Soc. Lond. A 133, 458 (1931). doi:10.1098/rspa.1931.0162",
+   "url": "https://doi.org/10.1098/rspa.1931.0162"
+  },
+  {
+   "text": "J. A. Sobota, Y. He, Z.-X. Shen, Rev. Mod. Phys. 93, 025006 (2021). doi:10.1103/RevModPhys.93.025006",
+   "url": "https://doi.org/10.1103/RevModPhys.93.025006"
+  },
+  {
+   "text": "A. Inbar et al., Nature 614, 682 (2023). doi:10.1038/s41586-022-05685-y, arXiv:2208.05492",
+   "url": "https://doi.org/10.1038/s41586-022-05685-y"
+  },
+  {
+   "text": "J. W. Milnor, Topology from the Differentiable Viewpoint (Princeton University Press, 1997), Sec. 7.",
+   "url": null
+  },
+  {
+   "text": "B. Bradlyn et al., Nature 547, 298 (2017). doi:10.1038/nature23268, arXiv:1703.02050",
+   "url": "https://doi.org/10.1038/nature23268"
+  },
+  {
+   "text": "C. Brouder, G. Panati, M. Calandra, C. Mourougane, N. Marzari, Phys. Rev. Lett. 98, 046402 (2007). doi:10.1103/PhysRevLett.98.046402",
+   "url": "https://doi.org/10.1103/PhysRevLett.98.046402"
+  },
+  {
+   "text": "X.-L. Qi, Y.-S. Wu, S.-C. Zhang, Phys. Rev. B 74, 085308 (2006). doi:10.1103/PhysRevB.74.085308",
+   "url": "https://doi.org/10.1103/PhysRevB.74.085308"
+  },
+  {
+   "text": "M. G. Vergniory et al., Science 376, eabg9094 (2022). doi:10.1126/science.abg9094, arXiv:2105.09954",
+   "url": "https://doi.org/10.1126/science.abg9094"
+  },
+  {
+   "text": "M. Raizen, C. Salomon, Q. Niu, Physics Today 50 (7), 30 (1997). doi:10.1063/1.881845",
+   "url": "https://doi.org/10.1063/1.881845"
+  },
+  {
+   "text": "G. Ferrari, N. Poli, F. Sorrentino, G. M. Tino, Phys. Rev. Lett. 97, 060402 (2006). doi:10.1103/PhysRevLett.97.060402",
+   "url": "https://doi.org/10.1103/PhysRevLett.97.060402"
+  }
+ ]
+}

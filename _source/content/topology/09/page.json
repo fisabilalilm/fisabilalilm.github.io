@@ -1,0 +1,219 @@
+{
+ "course": {
+  "ar": "المادة الطوبولوجية: من الصفر إلى حدود البحث",
+  "en": "Topological matter: from zero to the edge of research"
+ },
+ "kind": "lecture",
+ "lecture": 9,
+ "title": {
+  "ar": "حالات الحافّة ونصف الإلكترون",
+  "en": "Edge states and half an electron"
+ },
+ "question": {
+  "ar": "هل يعرف الطرف ما في الداخل؟ ومن قسم الإلكترون نصفين؟",
+  "en": "Does the end know what is inside? And who split the electron in two?"
+ },
+ "needs": {
+  "ar": "المحاضرات الأولى والخامسة والثامنة، والأعداد المركّبة، والتكامل",
+  "en": "Lectures 1, 5 and 8, complex numbers, integrals"
+ },
+ "summary": {
+  "ar": [
+   "بلاستيك نقيّ فيه لفّ مغزليّ يجري ولا شحنة معه. نضيف إليه قليلًا من اليود، فتجري شحنات ولا لفّ معها. والإلكترون الذي نعرفه يحمل الاثنين معًا. فمن قسمه نصفين؟ المشتبه به الأوّل ذرّة وحيدة تركناها في المحاضرة الماضية بلا شريك، عند ملتقى ترتيبين، ومستواها في وسط الفجوة بالضبط.",
+   "هذه المحاضرة التاسعة من مقرّر كامل في المادة الطوبولوجية (topological matter)، من الصفر إلى أبحاث اليوم، بالعربية الفصحى، مع البراهين والمحاكاة. نجد الحالة التي عند طرف السلسلة (edge state) ونكتبها بأيدينا، ثمّ نعرف لماذا تقع طاقتها في الوسط بالضبط، ثمّ نبرهن أنّ عدد اللفّات في الداخل يساوي عدد الحالات عند الطرف (bulk-boundary correspondence)، ثمّ ننقل الحدّ إلى وسط السلسلة فنجد السوليتون (soliton)، ثمّ نعدّ الشحنة حوله فنجد نصف إلكترون (fractional charge)."
+  ],
+  "en": [
+   "In a clean piece of plastic there is a spin that runs, with no charge. Add a little iodine, and charges run, with no spin. The electron we know carries both. So who split it in two? The first suspect is a lone atom that we left without a partner in the last lecture. It sits where two patterns meet, and its level lies exactly in the middle of the gap.",
+   "This is the ninth lecture of a full course on topological matter, from zero to current research, in standard Arabic with English captions, with proofs and simulations. We find the state at the end of a chain (edge state) and write it by hand, learn why its energy lies exactly in the middle, prove that the winding number of the inside equals the number of states at the end (bulk-boundary correspondence), move the border into the middle of the chain and find the soliton, and count the charge around it: half an electron (fractional charge)."
+  ]
+ },
+ "results": [
+  {
+   "ar": "على طرف السلسلة التي عددها واحد حالة محصورة (edge state)، يحصرها التداخل الهدّام (destructive interference) على نصف الذرّات",
+   "en": "At the end of a chain with number one sits a bound state, the edge state, held by destructive interference on half of the atoms"
+  },
+  {
+   "ar": "طاقتها في وسط الفجوة بالضبط، لأنّها صورة نفسها في مرآة التناظر الكيراليّ، ولو كانت الجسور كلّها عشوائيّة",
+   "en": "Its energy is exactly in the middle of the gap, because it is its own mirror image under chiral symmetry, even when all hopping amplitudes are random"
+  },
+  {
+   "ar": "عدد حالات الطرف هو عدد اللفّات في الداخل، لكلّ سلسلة مهما كثرت جسورها (bulk-boundary correspondence)",
+   "en": "The number of states at the end is the winding number of the inside, for every chain, however many bridges it has (bulk-boundary correspondence)"
+  },
+  {
+   "ar": "حيث يلتقي الترتيبان يقع السوليتون، وفيه حالة طاقتها صفر (Jackiw-Rebbi zero mode)، ونحسب شكله وطاقته وكتلته",
+   "en": "Where the two patterns meet stands a soliton with a state at zero energy (Jackiw-Rebbi zero mode), and we compute its shape, its energy and its mass"
+  },
+  {
+   "ar": "حول السوليتون نصف إلكترون من كلّ نوع لفّ، وهو عدد مضبوط لا متوسّط، ومنه يفترق اللفّ المغزليّ عن الشحنة (spin-charge separation)",
+   "en": "Around the soliton sits half an electron of each spin, a sharp number and not an average, and so the spin parts from the charge (spin-charge separation)"
+  }
+ ],
+ "video": {
+  "youtube_id": "MbBCTYqjIC4",
+  "premiere": "2027-02-01T18:00:00Z",
+  "title_ar": "من قسم الإلكترون نصفين؟ | المادة الطوبولوجية، المحاضرة 9",
+  "title_en": "Who split the electron in two? | Topological Matter, Lecture 9 (in Arabic)",
+  "language": "ar",
+  "duration_s": 1461.3,
+  "private": true
+ },
+ "chapters": [
+  {
+   "t": 0,
+   "ar": "من قسم الإلكترون؟",
+   "en": "Who split the electron?"
+  },
+  {
+   "t": 93,
+   "ar": "حالة الحافّة",
+   "en": "The edge state"
+  },
+  {
+   "t": 383,
+   "ar": "لماذا صفر بالضبط؟",
+   "en": "Why exactly zero?"
+  },
+  {
+   "t": 594,
+   "ar": "الداخل يحدّد الحافّة",
+   "en": "The inside decides the edge"
+  },
+  {
+   "t": 815,
+   "ar": "السوليتون",
+   "en": "The soliton"
+  },
+  {
+   "t": 1032,
+   "ar": "نصف إلكترون",
+   "en": "Half an electron"
+  },
+  {
+   "t": 1310,
+   "ar": "السبورة كلها",
+   "en": "The whole board"
+  }
+ ],
+ "files": [
+  {
+   "kind": "notes",
+   "name": "L09_notes.pdf",
+   "bytes": 349664,
+   "ar": "النصّ الكامل مع عشر مبرهنات وثلاث تمهيديّات وبراهينها، وأربعة أشكال، وسبع مسائل مع حلولها، والمراجع",
+   "en": "Full text with ten theorems, three lemmas and their proofs, four figures, seven problems with solutions, references"
+  },
+  {
+   "kind": "code",
+   "name": "L09_code.zip",
+   "bytes": 934802,
+   "ar": "محاكاة سلاسل عشوائيّة لها طرفان، وعدّ الحالات من الطرف ومن الحلقة، وحلقة من الذرّات على نوابض تصنع السوليتون وحدها، وقياس الشحنة وانحرافها المعياريّ في نافذة، ورسم كلّ الأشكال",
+   "en": "Simulation of random chains with two ends, counting the states at the end and on the ring, a ring of atoms on springs that makes its solitons by itself, the charge in a window and its standard deviation, and all figures"
+  },
+  {
+   "kind": "cover",
+   "name": "L09_cover.jpg",
+   "bytes": 446872
+  },
+  {
+   "kind": "captions_ar",
+   "name": "L09_ar.srt",
+   "bytes": 35080
+  },
+  {
+   "kind": "captions_en",
+   "name": "L09_en.srt",
+   "bytes": 33759
+  }
+ ],
+ "references": [
+  {
+   "text": "M. T. Figge, M. Mostovoy, J. Knoester, arXiv:cond-mat/9903133 (1999), with the measured density of spins from H. Shirakawa, T. Ito, S. Ikeda, Makromol. Chem. 179, 1565 (1978) and I. B. Goldberg et al., J. Chem. Phys. 70, 1132 (1979). arXiv:cond-mat/9903133",
+   "url": "https://arxiv.org/abs/cond-mat/9903133"
+  },
+  {
+   "text": "B. R. Weinberger, J. Kaufer, A. J. Heeger, A. Pron, A. G. MacDiarmid, Phys. Rev. B 20, 223 (1979). doi:10.1103/PhysRevB.20.223",
+   "url": "https://doi.org/10.1103/PhysRevB.20.223"
+  },
+  {
+   "text": "S. Ikehata et al., Phys. Rev. Lett. 45, 1123 (1980). doi:10.1103/PhysRevLett.45.1123",
+   "url": "https://doi.org/10.1103/PhysRevLett.45.1123"
+  },
+  {
+   "text": "E. J. Meier, F. A. An, B. Gadway, Nature Commun. 7, 13986 (2016), CC BY. doi:10.1038/ncomms13986",
+   "url": "https://doi.org/10.1038/ncomms13986"
+  },
+  {
+   "text": "B. Sutherland, Phys. Rev. B 34, 5208 (1986). doi:10.1103/PhysRevB.34.5208",
+   "url": "https://doi.org/10.1103/PhysRevB.34.5208"
+  },
+  {
+   "text": "E. H. Lieb, Phys. Rev. Lett. 62, 1201 (1989). doi:10.1103/PhysRevLett.62.1201",
+   "url": "https://doi.org/10.1103/PhysRevLett.62.1201"
+  },
+  {
+   "text": "M. Kiczynski et al., Nature 606, 694 (2022), CC BY. doi:10.1038/s41586-022-04706-0",
+   "url": "https://doi.org/10.1038/s41586-022-04706-0"
+  },
+  {
+   "text": "Y. Hatsugai, Phys. Rev. Lett. 71, 3697 (1993). doi:10.1103/PhysRevLett.71.3697",
+   "url": "https://doi.org/10.1103/PhysRevLett.71.3697"
+  },
+  {
+   "text": "S. Ryu, Y. Hatsugai, Phys. Rev. Lett. 89, 077002 (2002). doi:10.1103/PhysRevLett.89.077002",
+   "url": "https://doi.org/10.1103/PhysRevLett.89.077002"
+  },
+  {
+   "text": "E. Prodan, H. Schulz-Baldes, Bulk and Boundary Invariants for Complex Topological Insulators (Springer, 2016). doi:10.1007/978-3-319-29351-6",
+   "url": "https://doi.org/10.1007/978-3-319-29351-6"
+  },
+  {
+   "text": "R. Jackiw, C. Rebbi, Phys. Rev. D 13, 3398 (1976). doi:10.1103/PhysRevD.13.3398",
+   "url": "https://doi.org/10.1103/PhysRevD.13.3398"
+  },
+  {
+   "text": "W. P. Su, J. R. Schrieffer, A. J. Heeger, Phys. Rev. Lett. 42, 1698 (1979). doi:10.1103/PhysRevLett.42.1698",
+   "url": "https://doi.org/10.1103/PhysRevLett.42.1698"
+  },
+  {
+   "text": "W. P. Su, J. R. Schrieffer, A. J. Heeger, Phys. Rev. B 22, 2099 (1980). doi:10.1103/PhysRevB.22.2099",
+   "url": "https://doi.org/10.1103/PhysRevB.22.2099"
+  },
+  {
+   "text": "A. J. Heeger, S. Kivelson, J. R. Schrieffer, W. P. Su, Rev. Mod. Phys. 60, 781 (1988). doi:10.1103/RevModPhys.60.781",
+   "url": "https://doi.org/10.1103/RevModPhys.60.781"
+  },
+  {
+   "text": "H. Takayama, Y. R. Lin-Liu, K. Maki, Phys. Rev. B 21, 2388 (1980). doi:10.1103/PhysRevB.21.2388",
+   "url": "https://doi.org/10.1103/PhysRevB.21.2388"
+  },
+  {
+   "text": "X. Peng et al., arXiv:2508.02365 (2025). arXiv:2508.02365",
+   "url": "https://arxiv.org/abs/2508.02365"
+  },
+  {
+   "text": "S. Kivelson, J. R. Schrieffer, Phys. Rev. B 25, 6447 (1982). doi:10.1103/PhysRevB.25.6447",
+   "url": "https://doi.org/10.1103/PhysRevB.25.6447"
+  },
+  {
+   "text": "R. Rajaraman, J. S. Bell, Phys. Lett. B 116, 151 (1982). doi:10.1016/0370-2693(82)90996-0",
+   "url": "https://doi.org/10.1016/0370-2693(82)90996-0"
+  },
+  {
+   "text": "W. P. Su, J. R. Schrieffer, Phys. Rev. Lett. 46, 738 (1981). doi:10.1103/PhysRevLett.46.738",
+   "url": "https://doi.org/10.1103/PhysRevLett.46.738"
+  },
+  {
+   "text": "J. Goldstone, F. Wilczek, Phys. Rev. Lett. 47, 986 (1981). doi:10.1103/PhysRevLett.47.986",
+   "url": "https://doi.org/10.1103/PhysRevLett.47.986"
+  },
+  {
+   "text": "D. J. Rizzo et al., Nature 560, 204 (2018). doi:10.1038/s41586-018-0376-8",
+   "url": "https://doi.org/10.1038/s41586-018-0376-8"
+  },
+  {
+   "text": "O. Gröning et al., Nature 560, 209 (2018). doi:10.1038/s41586-018-0375-9",
+   "url": "https://doi.org/10.1038/s41586-018-0375-9"
+  }
+ ]
+}

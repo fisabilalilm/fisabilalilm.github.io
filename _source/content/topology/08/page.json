@@ -1,0 +1,211 @@
+{
+ "course": {
+  "ar": "المادة الطوبولوجية: من الصفر إلى حدود البحث",
+  "en": "Topological matter: from zero to the edge of research"
+ },
+ "kind": "lecture",
+ "lecture": 8,
+ "title": {
+  "ar": "سلسلة SSH: عازلان بطاقات واحدة",
+  "en": "The SSH chain: two insulators with the same energies"
+ },
+ "question": {
+  "ar": "إذا تساوت طاقات مادّتين كلّها، فبماذا تختلفان؟",
+  "en": "If all the energies of two materials are equal, what makes them different?"
+ },
+ "needs": {
+  "ar": "المحاضرات الأولى والرابعة والخامسة والسادسة، والأعداد المركّبة، والتكامل",
+  "en": "Lectures 1, 4, 5 and 6, complex numbers, integrals"
+ },
+ "summary": {
+  "ar": [
+   "عام 1967 أخطأ مختبر في طوكيو في تركيز المحفّز، فزاد نحو ألف مرّة. وبدل المسحوق الأسود خرج غشاء رقيق يلمع كالفضّة. قال الحساب إنّه معدن، وقال القياس لا. ثمّ عرّضوه لبخار اليود، فزاد التيّار نحو عشرة ملايين مرّة. من أغلق الطريق؟ وماذا فعل اليود؟ وكيف تختلف مادّتان طاقاتهما واحدة حتّى آخر منزلة؟",
+   "هذه المحاضرة الثامنة من مقرّر كامل في المادة الطوبولوجية (topological matter)، من الصفر إلى أبحاث اليوم، بالعربية الفصحى، مع البراهين والمحاكاة. نرى الذرّات تتقارب أزواجًا (Peierls instability)، ثمّ نبني من الأزواج عازلين طاقاتهما واحدة (SSH model)، ونجد بينهما عددًا لا يظهر في الطاقات (winding number)، ونعرف التناظر الذي يحميه (chiral symmetry)، ونسدّد دين ميونيخ (Zak phase). وفي النهاية نترك إلكترونًا يتحرّك، فنقرأ العدد من حركته (mean chiral displacement)، حتّى في صفّ جسوره كلّها عشوائيّة."
+  ],
+  "en": [
+   "In 1967 a laboratory in Tokyo made a mistake with its catalyst: about a thousand times too much. Instead of a black powder a film came out that shone like silver. The calculation said it was a metal. The measurement said no. Then they gave it iodine vapour, and the current grew about ten million times. Who closed the road? What did the iodine do? And how can two materials be different when all their energies are the same, down to the last digit?",
+   "This is the eighth lecture of a full course on topological matter, from zero to current research, in standard Arabic with English captions, with proofs and simulations. We see the atoms move closer in pairs (Peierls instability), build two insulators with the same energies out of the pairs (SSH model), find a number that tells them apart and does not show in the energies (winding number), learn which symmetry protects it (chiral symmetry), and pay the debt of Munich (Zak phase). At the end we let an electron move, and its motion reads the number for us (mean chiral displacement), even in a row whose hopping amplitudes are all random."
+  ]
+ },
+ "results": [
+  {
+   "ar": "الصفّ الذي نصف مقاعده فارغ يصير أزواجًا، مهما كانت النوابض قاسية (Peierls instability)",
+   "en": "A row whose seats are half empty turns into pairs, however stiff the springs are (Peierls instability)"
+  },
+  {
+   "ar": "للأزواج ترتيبان، طاقاتهما واحدة عند كلّ زخم (SSH model)",
+   "en": "The pairs have two arrangements with the same energies at every momentum (SSH model)"
+  },
+  {
+   "ar": "يفرّق بينهما عدد اللفّات (winding number)، ويحميه التناظر الكيراليّ (chiral symmetry)، ولا يتغيّر حتّى تنغلق الفجوة",
+   "en": "The winding number tells them apart; chiral symmetry protects it, and it does not change until the gap closes"
+  },
+  {
+   "ar": "العدد يحدّد موضع الزوج، والفرق بين طوريهما نصف دورة (Zak phase)",
+   "en": "The number says where the pair sits, and the phases of the two differ by half a turn (Zak phase)"
+  },
+  {
+   "ar": "إلكترون يتحرّك في وسط الصفّ يقرأ العدد (mean chiral displacement)، ولو كانت الجسور كلّها عشوائيّة",
+   "en": "An electron that walks in the middle of the row reads the number (mean chiral displacement), even when all hopping amplitudes are random"
+  }
+ ],
+ "video": {
+  "youtube_id": "w-Wo4B6lvJA",
+  "premiere": "2027-01-27T18:00:00Z",
+  "title_ar": "البلاستيك الذي صار معدنًا | المادة الطوبولوجية، المحاضرة 8",
+  "title_en": "The plastic that became a metal | Topological Matter, Lecture 8 (in Arabic)",
+  "language": "ar",
+  "duration_s": 1657.9,
+  "private": true
+ },
+ "chapters": [
+  {
+   "t": 0,
+   "ar": "خطأ في طوكيو",
+   "en": "A mistake in Tokyo"
+  },
+  {
+   "t": 133,
+   "ar": "الأزواج",
+   "en": "The pairs"
+  },
+  {
+   "t": 492,
+   "ar": "التوأمان",
+   "en": "The twins"
+  },
+  {
+   "t": 701,
+   "ar": "متّجه في ورقة",
+   "en": "A vector on a sheet of paper"
+  },
+  {
+   "t": 975,
+   "ar": "من أين نعدّ؟",
+   "en": "Where do we begin to count?"
+  },
+  {
+   "t": 1165,
+   "ar": "المشّاء يعدّ",
+   "en": "The electron counts"
+  },
+  {
+   "t": 1491,
+   "ar": "السبورة كلها",
+   "en": "The whole board"
+  }
+ ],
+ "files": [
+  {
+   "kind": "notes",
+   "name": "L08_notes.pdf",
+   "bytes": 427366,
+   "ar": "النصّ الكامل مع اثنتي عشرة مبرهنة وبراهينها، وسبعة أشكال، وستّ مسائل مع حلولها، والمراجع",
+   "en": "Full text with twelve theorems and their proofs, seven figures, six problems with solutions, references"
+  },
+  {
+   "kind": "code",
+   "name": "L08_code.zip",
+   "bytes": 1090783,
+   "ar": "محاكاة ذرّات على نوابض تتقارب أزواجًا، وألف ومئتي صفّ عشوائيّ، وثلاثمئة طريق بين التوأمين، وصفوف لها طرفان، ومعادلة شرودنغر لإلكترون يتحرّك، وتجربة عام 2019 بأرقام أصحابها، ورسم كلّ الأشكال",
+   "en": "Simulation of atoms on springs that choose their pairs alone, twelve hundred random rows, three hundred ways between the twins, rows with two ends, the Schrödinger equation for a walking electron, the experiment of 2019 with its own numbers, and all figures"
+  },
+  {
+   "kind": "cover",
+   "name": "L08_cover.jpg",
+   "bytes": 299861
+  },
+  {
+   "kind": "captions_ar",
+   "name": "L08_ar.srt",
+   "bytes": 39803
+  },
+  {
+   "kind": "captions_en",
+   "name": "L08_en.srt",
+   "bytes": 38430
+  }
+ ],
+ "references": [
+  {
+   "text": "H. Shirakawa, Nobel Lecture (2000), Rev. Mod. Phys. 73, 713 (2001). doi:10.1103/RevModPhys.73.713. The film itself: T. Ito, H. Shirakawa, S. Ikeda, J. Polym. Sci. Polym. Chem. Ed. 12, 11 (1974). doi:10.1002/pol.1974.170120102",
+   "url": "https://doi.org/10.1103/RevModPhys.73.713"
+  },
+  {
+   "text": "A. J. Heeger, Nobel Lecture (2000), Rev. Mod. Phys. 73, 681 (2001). doi:10.1103/RevModPhys.73.681",
+   "url": "https://doi.org/10.1103/RevModPhys.73.681"
+  },
+  {
+   "text": "C. K. Chiang et al., Phys. Rev. Lett. 39, 1098 (1977). doi:10.1103/PhysRevLett.39.1098",
+   "url": "https://doi.org/10.1103/PhysRevLett.39.1098"
+  },
+  {
+   "text": "The Royal Swedish Academy of Sciences, Advanced information: The Nobel Prize in Chemistry 2000, conductive polymers. nobelprize.org",
+   "url": "https://www.nobelprize.org/prizes/chemistry/2000/advanced-information/"
+  },
+  {
+   "text": "M. Atala et al., Nature Phys. 9, 795 (2013). doi:10.1038/nphys2790, arXiv:1212.0572",
+   "url": "https://doi.org/10.1038/nphys2790"
+  },
+  {
+   "text": "R. E. Peierls, Quantum Theory of Solids (Clarendon Press, Oxford, 1955), Chap. 5.",
+   "url": null
+  },
+  {
+   "text": "T. Kennedy, E. H. Lieb, Phys. Rev. Lett. 59, 1309 (1987). doi:10.1103/PhysRevLett.59.1309",
+   "url": "https://doi.org/10.1103/PhysRevLett.59.1309"
+  },
+  {
+   "text": "W. P. Su, J. R. Schrieffer, A. J. Heeger, Phys. Rev. Lett. 42, 1698 (1979). doi:10.1103/PhysRevLett.42.1698",
+   "url": "https://doi.org/10.1103/PhysRevLett.42.1698"
+  },
+  {
+   "text": "W. P. Su, J. R. Schrieffer, A. J. Heeger, Phys. Rev. B 22, 2099 (1980). doi:10.1103/PhysRevB.22.2099. Review: A. J. Heeger, S. Kivelson, J. R. Schrieffer, W. P. Su, Rev. Mod. Phys. 60, 781 (1988). doi:10.1103/RevModPhys.60.781",
+   "url": "https://doi.org/10.1103/PhysRevB.22.2099"
+  },
+  {
+   "text": "C. S. Yannoni, T. C. Clarke, Phys. Rev. Lett. 51, 1191 (1983). doi:10.1103/PhysRevLett.51.1191",
+   "url": "https://doi.org/10.1103/PhysRevLett.51.1191"
+  },
+  {
+   "text": "C. R. Fincher, C.-E. Chen, A. J. Heeger, A. G. MacDiarmid, J. B. Hastings, Phys. Rev. Lett. 48, 100 (1982). doi:10.1103/PhysRevLett.48.100",
+   "url": "https://doi.org/10.1103/PhysRevLett.48.100"
+  },
+  {
+   "text": "X. Peng et al., arXiv:2508.02365 (2025). arXiv:2508.02365",
+   "url": "https://arxiv.org/abs/2508.02365"
+  },
+  {
+   "text": "S. Mazumdar, S. N. Dixit, Phys. Rev. Lett. 51, 292 (1983). doi:10.1103/PhysRevLett.51.292",
+   "url": "https://doi.org/10.1103/PhysRevLett.51.292"
+  },
+  {
+   "text": "J. E. Hirsch, Phys. Rev. Lett. 51, 296 (1983). doi:10.1103/PhysRevLett.51.296",
+   "url": "https://doi.org/10.1103/PhysRevLett.51.296"
+  },
+  {
+   "text": "E. Fradkin, J. E. Hirsch, Phys. Rev. B 27, 1680 (1983). doi:10.1103/PhysRevB.27.1680",
+   "url": "https://doi.org/10.1103/PhysRevB.27.1680"
+  },
+  {
+   "text": "J. Zak, Phys. Rev. Lett. 62, 2747 (1989). doi:10.1103/PhysRevLett.62.2747",
+   "url": "https://doi.org/10.1103/PhysRevLett.62.2747"
+  },
+  {
+   "text": "F. Cardano et al., Nature Commun. 8, 15516 (2017). doi:10.1038/ncomms15516",
+   "url": "https://doi.org/10.1038/ncomms15516"
+  },
+  {
+   "text": "D. Xie, W. Gou, T. Xiao, B. Gadway, B. Yan, npj Quantum Inf. 5, 55 (2019). doi:10.1038/s41534-019-0159-6, arXiv:1906.12019",
+   "url": "https://doi.org/10.1038/s41534-019-0159-6"
+  },
+  {
+   "text": "E. J. Meier et al., Science 362, 929 (2018). doi:10.1126/science.aat3406",
+   "url": "https://doi.org/10.1126/science.aat3406"
+  },
+  {
+   "text": "I. Mondragon-Shem, T. L. Hughes, J. Song, E. Prodan, Phys. Rev. Lett. 113, 046802 (2014). doi:10.1103/PhysRevLett.113.046802",
+   "url": "https://doi.org/10.1103/PhysRevLett.113.046802"
+  }
+ ]
+}

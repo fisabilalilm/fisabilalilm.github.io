@@ -1,0 +1,158 @@
+{
+ "course": {
+  "ar": "المادة الطوبولوجية: من الصفر إلى حدود البحث",
+  "en": "Topological matter: from zero to the edge of research"
+ },
+ "kind": "problems",
+ "session": 3,
+ "lectures": [
+  5,
+  6
+ ],
+ "title": {
+  "ar": "جلسة المسائل الثالثة: سبع مسائل من المحاضرتين 5 و6",
+  "en": "Problem session 3: seven problems from Lectures 5 and 6"
+ },
+ "question": {
+  "ar": "كيف تنقلب القطّة في الهواء ولا شيء تستند إليه؟",
+  "en": "How does a cat turn over in the air with nothing to push against?"
+ },
+ "needs": {
+  "ar": "المحاضرتان الخامسة والسادسة",
+  "en": "Lectures 5 and 6"
+ },
+ "summary": {
+  "ar": [
+   "تسقط القطّة على ظهرها، ولا شيء تستند إليه، فتصل إلى الأرض على أرجلها. كم درجة يدور جسمها إذا ثنت ظهرها؟ هذه واحدة من سبع مسائل من المحاضرتين الخامسة والسادسة، نحلّها سطرًا سطرًا.",
+   "الطريقة واحدة في كلّ مسألة: ما نعرف، وما نريد، ثمّ الحلّ، ثمّ الشكّ في الجواب بالحاسوب وبحالة نعرف جوابها. بعد كلّ سؤال سكتة قصيرة: أوقفوا الفيديو، وحاولوا وحدكم."
+  ],
+  "en": [
+   "A cat falls on its back with nothing to push against, and lands on its feet. By how many degrees does its body turn if it bends its back? This is one of seven problems from Lectures 5 and 6, solved line by line.",
+   "Every problem follows the same method: what we know, what we want, the solution, then doubt, with a computer and with a case whose answer we know. After each question there is a short silence: pause the video and try it on your own."
+  ]
+ },
+ "results": [
+  {
+   "ar": "كلّ جارين متقابلين يزيدان عرض النطاق أربعة أمثال القفز، والقفز الأقوى يعطي كتلة فعّالة (effective mass) أصغر",
+   "en": "Each pair of opposite neighbours widens the band by four times the hopping, and stronger hopping gives a smaller effective mass"
+  },
+  {
+   "ar": "احتمال عبور ذرّة مختلفة يقارن الفرق في طاقتها بسرعة الإلكترون، ومن الشوائب تأتي المقاومة المتبقّية (residual resistance)",
+   "en": "The probability of passing one different atom compares its energy difference with the speed of the electron; impurities cause the residual resistance"
+  },
+  {
+   "ar": "حفظ الطاقة وحده يعطي أبعد مسافة في ذبذبات بلوخ (Bloch oscillations): عرض النطاق على القوّة",
+   "en": "Conservation of energy alone gives the farthest distance in Bloch oscillations: the width of the band over the force"
+  },
+  {
+   "ar": "بين عازلين عددهما واحد طريق يحفظ الفجوة: نزيح الزخم نصف دورة",
+   "en": "Between two insulators with the same number there is a way that keeps the gap: shift the momentum by half a turn"
+  },
+  {
+   "ar": "قطّة زخمها الزاويّ صفر تدور نصف دورة إذا دارت جهة انثناء ظهرها دورة واحدة",
+   "en": "A cat with zero angular momentum turns by half a turn when the direction of its bend goes round once"
+  },
+  {
+   "ar": "دوران بندول فوكو في اليوم هو زاوية مخروط من الورق بعد بسطه، وهذه حالة من مبرهنة غاوس وبونيه (Gauss-Bonnet theorem)",
+   "en": "The daily turn of Foucault's pendulum is the angle of a paper cone laid flat, a case of the Gauss-Bonnet theorem"
+  },
+  {
+   "ar": "طور بيري (Berry phase) هو الحدّ الوحيد في الطور الكامل الذي لا يتعلّق بزمن الدورة",
+   "en": "The Berry phase is the only term of the full phase that does not depend on the time of the round"
+  }
+ ],
+ "video": {
+  "youtube_id": "wMKNr-7WzXU",
+  "premiere": "2027-01-24T18:00:00Z",
+  "title_ar": "كيف تنقلب القطّة في الهواء بلا سند؟ سبع مسائل محلولة | المادة الطوبولوجية، جلسة المسائل 3",
+  "title_en": "A cat turns over with nothing to push against. How? | Topological Matter, problems 3 (in Arabic)",
+  "language": "ar",
+  "duration_s": 1162.6,
+  "private": true
+ },
+ "chapters": [
+  {
+   "t": 0,
+   "ar": "سبع مسائل، وحلقات تُغلق",
+   "en": "Rows that repeat, and loops that close"
+  },
+  {
+   "t": 44,
+   "ar": "المسألة 1: كتلة من القفز",
+   "en": "Problem 1: a mass made by hopping"
+  },
+  {
+   "t": 193,
+   "ar": "المسألة 2: ذرّة مختلفة",
+   "en": "Problem 2: one different atom"
+  },
+  {
+   "t": 340,
+   "ar": "المسألة 3: ميزان من ذرّات",
+   "en": "Problem 3: a balance made of atoms"
+  },
+  {
+   "t": 487,
+   "ar": "المسألة 4: طريق آخر",
+   "en": "Problem 4: another way"
+  },
+  {
+   "t": 654,
+   "ar": "المسألة 5: القطّة تثني ظهرها",
+   "en": "Problem 5: the cat bends its back"
+  },
+  {
+   "t": 824,
+   "ar": "المسألة 6: فوكو بالورق والمقصّ",
+   "en": "Problem 6: Foucault with paper and scissors"
+  },
+  {
+   "t": 960,
+   "ar": "المسألة 7: الطور بلا تقريب",
+   "en": "Problem 7: the phase without approximation"
+  },
+  {
+   "t": 1100,
+   "ar": "ثلاث عادات",
+   "en": "Three habits"
+  }
+ ],
+ "files": [
+  {
+   "kind": "code",
+   "name": "P03_code.zip",
+   "bytes": 7124,
+   "ar": "حساب مستقلّ لكلّ جواب",
+   "en": "An independent calculation of every answer"
+  },
+  {
+   "kind": "cover",
+   "name": "P03_cover.jpg",
+   "bytes": 224745
+  },
+  {
+   "kind": "captions_ar",
+   "name": "P03_ar.srt",
+   "bytes": 27011
+  },
+  {
+   "kind": "captions_en",
+   "name": "P03_en.srt",
+   "bytes": 24824
+  }
+ ],
+ "references": [
+  {
+   "text": "M. Ben Dahan et al., Phys. Rev. Lett. 76, 4508 (1996)",
+   "url": "https://doi.org/10.1103/PhysRevLett.76.4508"
+  },
+  {
+   "text": "G. Ferrari et al., Phys. Rev. Lett. 97, 060402 (2006)",
+   "url": "https://doi.org/10.1103/PhysRevLett.97.060402"
+  },
+  {
+   "text": "T. R. Kane, M. P. Scher, Int. J. Solids Struct. 5, 663 (1969)",
+   "url": "https://doi.org/10.1016/0020-7683(69)90086-9"
+  }
+ ]
+}

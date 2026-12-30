@@ -1,0 +1,239 @@
+{
+ "course": {
+  "ar": "المادة الطوبولوجية: من الصفر إلى حدود البحث",
+  "en": "Topological matter: from zero to the edge of research"
+ },
+ "kind": "lecture",
+ "lecture": 6,
+ "title": {
+  "ar": "طور بيري",
+  "en": "The Berry phase"
+ },
+ "question": {
+  "ar": "هل يبقى شيء من رحلة انتهت حيث بدأت؟",
+  "en": "Does anything remain of a journey that ends where it began?"
+ },
+ "needs": {
+  "ar": "المحاضرات الخمس الأولى، والأعداد المركّبة، والمشتقّة والتكامل",
+  "en": "Lectures 1 to 5, complex numbers, derivatives and integrals"
+ },
+ "summary": {
+  "ar": [
+   "في باريس، عام 1894، صوّر عالم اسمه ماريه قطّة تسقط وأرجلها إلى الأعلى. لا أرض تدفعها، ولا أحد يديرها، ومع ذلك هبطت على أقدامها. وفي اليابان، عام 1986، غيّر مجال مغناطيسيّ طور إلكترونات لم تلمسه. للّغزين جواب واحد.",
+   "هذه المحاضرة السادسة من مقرّر كامل في المادة الطوبولوجية (topological matter)، من الصفر إلى أبحاث اليوم، بالعربية الفصحى، مع البراهين والمحاكاة. نبدأ من القطّة ومن بندول فوكو (Foucault pendulum)، فنرى كيف تترك حلقة مغلقة أثرًا، والأثر مساحة (holonomy). ثمّ نحمل حالة كمّيّة على مهل (adiabatic theorem)، ونقسم طورها إلى جزءين (dynamical phase, geometric phase)، ونبرهن أنّ طور بيري (Berry phase) نصف مساحة. وفي النهاية نحلّ لغز اليابان (Aharonov-Bohm effect)، ونعود إلى إلكترون البلّورة (Zak phase)."
+  ],
+  "en": [
+   "In Paris, in 1894, a scientist named Marey photographed a cat that fell with its feet in the air. No ground pushed it, nobody turned it, and still it landed on its feet. In Japan, in 1986, a magnetic field changed the phase of electrons that never touched it. Both riddles have one answer.",
+   "This is the sixth lecture of a full course on topological matter, from zero to current research, in standard Arabic with English captions, with proofs and simulations. We start from the cat and from the Foucault pendulum and see how a closed loop leaves something behind, and that this something is an area (holonomy). Then we lead a quantum state slowly round a loop (adiabatic theorem), split its phase into two parts (dynamical phase, geometric phase), and prove that the Berry phase is half an area. At the end we solve the riddle from Japan (Aharonov-Bohm effect) and return to the electron in the crystal (Zak phase)."
+  ]
+ },
+ "results": [
+  {
+   "ar": "قطّة تمرّ بحلقة مغلقة من الأشكال تدور ولا يديرها أحد، والزاوية مساحة (holonomy)",
+   "en": "A cat that goes through a closed loop of shapes turns although nobody turns it, and the angle is an area (holonomy)"
+  },
+  {
+   "ar": "متّجه بلوخ يتبع المتّجه d إذا أبطأنا بالنسبة إلى الفجوة (adiabatic theorem)",
+   "en": "The Bloch vector follows the vector d when we are slow compared with the gap (adiabatic theorem)"
+  },
+  {
+   "ar": "لطور الحالة جزءان، ديناميكيّ وهندسيّ (dynamical phase, geometric phase)، والاصطلاح لا يمحو طور حلقة مغلقة (Berry phase)",
+   "en": "The phase of a state has two parts, the dynamical phase and the geometric phase, and no convention can remove the phase of a closed loop (Berry phase)"
+  },
+  {
+   "ar": "طور الحلقة لمستويين نصف المساحة التي يرسمها متّجه بلوخ",
+   "en": "The phase of a loop of a two-level system is half the area drawn by its Bloch vector"
+  },
+  {
+   "ar": "طور الموجة يتعلّق بالفيض الذي في داخل حلقتها وإن لم تلمسه (Aharonov-Bohm effect)",
+   "en": "The phase of a wave depends on the flux inside its loop even if the wave never touches it (Aharonov-Bohm effect)"
+  },
+  {
+   "ar": "طور حلقة الزخم (Zak phase) يلتفّ هو نفسه في الصفيحة، وعدد لفّه عدد التغطيات",
+   "en": "The phase of the ring of momentum (Zak phase) itself winds in a sheet, and it winds as often as the covering number says"
+  }
+ ],
+ "video": {
+  "youtube_id": "4uPlJROrTj4",
+  "premiere": "2027-01-20T18:00:00Z",
+  "title_ar": "لماذا تسقط القطّة على أقدامها؟ | المادة الطوبولوجية، المحاضرة 6",
+  "title_en": "Why does a cat land on its feet? | Topological Matter, Lecture 6 (in Arabic)",
+  "language": "ar",
+  "duration_s": 1696.8,
+  "private": true
+ },
+ "chapters": [
+  {
+   "t": 0,
+   "ar": "القطّة التي لم يُدِرها أحد",
+   "en": "The cat that nobody turned"
+  },
+  {
+   "t": 126,
+   "ar": "كيف تدور القطّة؟",
+   "en": "How does the cat turn?"
+  },
+  {
+   "t": 506,
+   "ar": "على مهل",
+   "en": "Slowly"
+  },
+  {
+   "t": 672,
+   "ar": "للطور جزءان",
+   "en": "The phase has two parts"
+  },
+  {
+   "t": 968,
+   "ar": "نصف المساحة",
+   "en": "Half the area"
+  },
+  {
+   "t": 1230,
+   "ar": "مجال لم يلمسه الإلكترون",
+   "en": "A field the electron never touched"
+  },
+  {
+   "t": 1519,
+   "ar": "السبورة كلها",
+   "en": "The whole board"
+  }
+ ],
+ "files": [
+  {
+   "kind": "notes",
+   "name": "L06_notes.pdf",
+   "bytes": 355076,
+   "ar": "النصّ الكامل مع اثنتي عشرة نتيجة وتعريفًا وبراهينها، والأشكال، وستّ مسائل مع حلولها، والمراجع",
+   "en": "Full text with twelve results and definitions and their proofs, figures, six problems with solutions, references"
+  },
+  {
+   "kind": "code",
+   "name": "L06_code.zip",
+   "bytes": 2896875,
+   "ar": "محاكاة قطّة من اثنتي عشرة كتلة، ومتّجه محمول على كرة، وبندول فوكو، وحالة كمّيّة تُدار على حلقات، وموجة حول مغناطيس لا تلمسه، وطور حلقة الزخم، ورسم كلّ الأشكال",
+   "en": "Simulation of a cat made of twelve masses, a vector carried over a sphere, Foucault's pendulum, a quantum state led round loops, a wave round a magnet it never touches, the phase of the ring of momentum, and all figures"
+  },
+  {
+   "kind": "cover",
+   "name": "L06_cover.jpg",
+   "bytes": 244609
+  },
+  {
+   "kind": "captions_ar",
+   "name": "L06_ar.srt",
+   "bytes": 40724
+  },
+  {
+   "kind": "captions_en",
+   "name": "L06_en.srt",
+   "bytes": 38776
+  }
+ ],
+ "references": [
+  {
+   "text": "Photographs of a tumbling cat, Nature 51, 80 (1894). doi:10.1038/051080a0",
+   "url": "https://doi.org/10.1038/051080a0"
+  },
+  {
+   "text": "A. Tonomura, N. Osakabe, T. Matsuda, T. Kawasaki, J. Endo, S. Yano, H. Yamada, Phys. Rev. Lett. 56, 792 (1986). doi:10.1103/PhysRevLett.56.792",
+   "url": "https://doi.org/10.1103/PhysRevLett.56.792"
+  },
+  {
+   "text": "A. Tonomura, Proc. Jpn. Acad. B 82, 45 (2006). doi:10.2183/pjab.82.45",
+   "url": "https://doi.org/10.2183/pjab.82.45"
+  },
+  {
+   "text": "T. R. Kane, M. P. Scher, Int. J. Solids Struct. 5, 663 (1969). doi:10.1016/0020-7683(69)90086-9",
+   "url": "https://doi.org/10.1016/0020-7683(69)90086-9"
+  },
+  {
+   "text": "J. Sommeria, C. R. Physique 18, 520 (2017). doi:10.1016/j.crhy.2017.11.003",
+   "url": "https://doi.org/10.1016/j.crhy.2017.11.003"
+  },
+  {
+   "text": "M. Born, V. Fock, Z. Phys. 51, 165 (1928). doi:10.1007/BF01343193",
+   "url": "https://doi.org/10.1007/BF01343193"
+  },
+  {
+   "text": "T. Kato, J. Phys. Soc. Jpn. 5, 435 (1950). doi:10.1143/JPSJ.5.435",
+   "url": "https://doi.org/10.1143/JPSJ.5.435"
+  },
+  {
+   "text": "S. Jansen, M.-B. Ruskai, R. Seiler, J. Math. Phys. 48, 102111 (2007). doi:10.1063/1.2798382, arXiv:quant-ph/0603175",
+   "url": "https://doi.org/10.1063/1.2798382"
+  },
+  {
+   "text": "M. V. Berry, Proc. R. Soc. Lond. A 392, 45 (1984). doi:10.1098/rspa.1984.0023",
+   "url": "https://doi.org/10.1098/rspa.1984.0023"
+  },
+  {
+   "text": "Y. Aharonov, J. Anandan, Phys. Rev. Lett. 58, 1593 (1987). doi:10.1103/PhysRevLett.58.1593",
+   "url": "https://doi.org/10.1103/PhysRevLett.58.1593"
+  },
+  {
+   "text": "V. Fock, Z. Phys. 49, 323 (1928). doi:10.1007/BF01337922",
+   "url": "https://doi.org/10.1007/BF01337922"
+  },
+  {
+   "text": "D. Xiao, M.-C. Chang, Q. Niu, Rev. Mod. Phys. 82, 1959 (2010). doi:10.1103/RevModPhys.82.1959, arXiv:0907.2021",
+   "url": "https://doi.org/10.1103/RevModPhys.82.1959"
+  },
+  {
+   "text": "B. Simon, Phys. Rev. Lett. 51, 2167 (1983). doi:10.1103/PhysRevLett.51.2167",
+   "url": "https://doi.org/10.1103/PhysRevLett.51.2167"
+  },
+  {
+   "text": "Abu al-Fida, Taqwim al-buldan, ed. J. T. Reinaud and W. MacGuckin de Slane (Imprimerie Royale, Paris, 1840), pp. 3–4.",
+   "url": null
+  },
+  {
+   "text": "H. C. Longuet-Higgins, U. Öpik, M. H. L. Pryce, R. A. Sack, Proc. R. Soc. Lond. A 244, 1 (1958). doi:10.1098/rspa.1958.0022",
+   "url": "https://doi.org/10.1098/rspa.1958.0022"
+  },
+  {
+   "text": "S. Pancharatnam, Proc. Indian Acad. Sci. A 44, 247 (1956). doi:10.1007/BF03046050",
+   "url": "https://doi.org/10.1007/BF03046050"
+  },
+  {
+   "text": "P. J. Leek et al., Science 318, 1889 (2007). doi:10.1126/science.1149858, arXiv:0711.0218",
+   "url": "https://doi.org/10.1126/science.1149858"
+  },
+  {
+   "text": "P. J. Barge, Q. Cao, N. Hörnedal, A. Chenu, K. W. Murch, arXiv:2605.16559 (2026).",
+   "url": "https://arxiv.org/abs/2605.16559"
+  },
+  {
+   "text": "Y. Aharonov, D. Bohm, Phys. Rev. 115, 485 (1959). doi:10.1103/PhysRev.115.485",
+   "url": "https://doi.org/10.1103/PhysRev.115.485"
+  },
+  {
+   "text": "W. Ehrenberg, R. E. Siday, Proc. Phys. Soc. B 62, 8 (1949). doi:10.1088/0370-1301/62/1/303",
+   "url": "https://doi.org/10.1088/0370-1301/62/1/303"
+  },
+  {
+   "text": "R. G. Chambers, Phys. Rev. Lett. 5, 3 (1960). doi:10.1103/PhysRevLett.5.3",
+   "url": "https://doi.org/10.1103/PhysRevLett.5.3"
+  },
+  {
+   "text": "C. Overstreet, P. Asenbaum, J. Curti, M. Kim, M. A. Kasevich, Science 375, 226 (2022). doi:10.1126/science.abl7152",
+   "url": "https://doi.org/10.1126/science.abl7152"
+  },
+  {
+   "text": "J. Zak, Phys. Rev. Lett. 62, 2747 (1989). doi:10.1103/PhysRevLett.62.2747",
+   "url": "https://doi.org/10.1103/PhysRevLett.62.2747"
+  },
+  {
+   "text": "M. Atala et al., Nature Phys. 9, 795 (2013). doi:10.1038/nphys2790, arXiv:1212.0572",
+   "url": "https://doi.org/10.1038/nphys2790"
+  },
+  {
+   "text": "M. Berry, Physics Today 43 (12), 34 (1990). doi:10.1063/1.881219",
+   "url": "https://doi.org/10.1063/1.881219"
+  },
+  {
+   "text": "R. W. Batterman, Stud. Hist. Philos. Mod. Phys. 34, 527 (2003). doi:10.1016/S1355-2198(03)00062-5",
+   "url": "https://doi.org/10.1016/S1355-2198(03)00062-5"
+  }
+ ]
+}

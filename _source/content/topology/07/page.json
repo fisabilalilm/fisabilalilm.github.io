@@ -1,0 +1,250 @@
+{
+ "course": {
+  "ar": "المادة الطوبولوجية: من الصفر إلى حدود البحث",
+  "en": "Topological matter: from zero to the edge of research"
+ },
+ "kind": "lecture",
+ "lecture": 7,
+ "title": {
+  "ar": "انحناء بيري وعدد تشيرن",
+  "en": "Berry curvature and the Chern number"
+ },
+ "question": {
+  "ar": "من أخبر القطع أن يكون مجموعها عددًا صحيحًا؟",
+  "en": "Who told the pieces to add up to a whole number?"
+ },
+ "needs": {
+  "ar": "المحاضرات الستّ الأولى، والأعداد المركّبة، والمشتقّة والتكامل",
+  "en": "Lectures 1 to 6, complex numbers, derivatives and integrals"
+ },
+ "summary": {
+  "ar": [
+   "أمسكوا كرة قدم من الطراز القديم، واجمعوا الزاوية التي تنقص عند كلّ ركن من أركانها. المجموع 720 درجة، وهو نفسه في المكعّب، وفي كلّ صندوق معوجّ لا ثقب فيه. وفي عام 2023 أخرج فيزيائيّون من الصين آلاف الأعداد من ذرّات باردة، ثمّ جمعوها، فخرج ناقص واحد. من أخبر القطع أن تتّفق؟",
+   "هذه المحاضرة السابعة من مقرّر كامل في المادة الطوبولوجية (topological matter)، من الصفر إلى أبحاث اليوم، بالعربية الفصحى، مع البراهين والمحاكاة. نبدأ من صفحة لديكارت ومن خريطة مقيسة، فنرى ما تحمله كلّ قطعة صغيرة من صفحة الزخم (Berry curvature). ثمّ نبرهن أنّ المجموع عدد صحيح (Chern number)، ونبحث عن المكان الذي يختبئ فيه، ونرى من أين ينبع (Berry monopole)، وكيف يعطي الإلكترون سرعة إلى الجانب (anomalous velocity). وفي النهاية نحسب ما يتطلّبه هذا العدد (quantum metric)."
+  ],
+  "en": [
+   "Take an old football and add up the angle that is missing at every one of its corners. The sum is 720 degrees, and it is the same for a cube and for every crooked box without a hole. In 2023 physicists in China took thousands of numbers out of a cloud of cold atoms and added them: the result was minus one. Who told the pieces to agree?",
+   "This is the seventh lecture of a full course on topological matter, from zero to current research, in standard Arabic with English captions, with proofs and simulations. We start from a page by Descartes and from a measured map and see what every small piece of the page of momentum carries (Berry curvature). Then we prove that the sum is a whole number (Chern number), look for the place where it hides, see where it springs from (Berry monopole) and how it gives an electron a sideways velocity (anomalous velocity). At the end we work out what this number requires (quantum metric)."
+  ]
+ },
+ "results": [
+  {
+   "ar": "لكلّ قطعة صغيرة من صفحة الزخم طور، والطور مقسومًا على المساحة هو الانحناء (Berry curvature)",
+   "en": "Every small piece of the page of momentum has a phase, and the phase divided by the area is the curvature (Berry curvature)"
+  },
+  {
+   "ar": "السطح المغلق لا حافّة له، فمجموع أطوار بلاطه عدد صحيح من الدورات (Chern number)، والبرهان نفسه يعدّ أركان كرة القدم",
+   "en": "A closed surface has no edge, so the phases of its tiles add up to a whole number of turns (Chern number), and the same proof counts the corners of a football"
+  },
+  {
+   "ar": "ما دام العدد غير الصفر فلا قاعدة واحدة (gauge) تصلح لكلّ زخم، وعدد اللفّات على الدرزة هو العدد نفسه",
+   "en": "As long as the number is not zero, no single rule (gauge) works for every momentum, and the winding along the seam is the number itself"
+  },
+  {
+   "ar": "ينبع الانحناء من نقاط تلامس المستويات (Berry monopole)، ولا يتغيّر العدد إلّا إذا انغلقت الفجوة",
+   "en": "Curvature springs from the points where levels touch (Berry monopole), and the number changes only when the gap closes"
+  },
+  {
+   "ar": "الانحناء يعطي سرعة إلى الجانب، ومجموعها العدد نفسه (anomalous velocity)",
+   "en": "Curvature gives a sideways velocity, and its sum is the same number (anomalous velocity)"
+  },
+  {
+   "ar": "للعدد شرطان: إلكترونات لا تنحصر (quantum metric)، وفجوة لها سقف",
+   "en": "The number has two conditions: electrons that cannot be confined (quantum metric), and a gap with a ceiling"
+  }
+ ],
+ "video": {
+  "youtube_id": "ZZ-zWeRkeEI",
+  "premiere": "2027-01-25T18:00:00Z",
+  "title_ar": "العدد المخبّأ في كرة القدم | المادة الطوبولوجية، المحاضرة 7",
+  "title_en": "The number hidden in a football | Topological Matter, Lecture 7 (in Arabic)",
+  "language": "ar",
+  "duration_s": 1726.4
+ },
+ "chapters": [
+  {
+   "t": 0,
+   "ar": "من أخبر الأركان؟",
+   "en": "Who told the corners?"
+  },
+  {
+   "t": 147,
+   "ar": "الانحناء",
+   "en": "The curvature"
+  },
+  {
+   "t": 462,
+   "ar": "بلا حافة",
+   "en": "No edge"
+  },
+  {
+   "t": 744,
+   "ar": "خطوط التاريخ",
+   "en": "Date lines"
+  },
+  {
+   "t": 982,
+   "ar": "المنبع",
+   "en": "The source"
+  },
+  {
+   "t": 1267,
+   "ar": "شروط العدد",
+   "en": "What the number requires"
+  },
+  {
+   "t": 1541,
+   "ar": "السبورة كلها",
+   "en": "The whole board"
+  }
+ ],
+ "files": [
+  {
+   "kind": "notes",
+   "name": "L07_notes.pdf",
+   "bytes": 468918,
+   "ar": "النصّ الكامل مع اثنتين وعشرين نتيجة وتعريفًا وبراهينها، وسبعة أشكال، وستّ مسائل مع حلولها، والمراجع",
+   "en": "Full text with twenty-two results and definitions and their proofs, seven figures, six problems with solutions, references"
+  },
+  {
+   "kind": "code",
+   "name": "L07_code.zip",
+   "bytes": 2257715,
+   "ar": "محاكاة أركان كرات مجعّدة، وأطوار البلاط لثلاثمئة بلّورة عشوائيّة، وقواعد المراجع ودوّاماتها، والمنبع داخل غطاء مجعّد، والسرعة الجانبيّة من معادلة شرودنغر، وشروط العدد، ورسم كلّ الأشكال",
+   "en": "Simulation of the corners of crooked balls, tile phases of three hundred random crystals, gauge rules and their vortices, the source inside a crooked cover, the sideways velocity from the Schrödinger equation, what the number requires, and all figures"
+  },
+  {
+   "kind": "cover",
+   "name": "L07_cover.jpg",
+   "bytes": 267390
+  },
+  {
+   "kind": "captions_ar",
+   "name": "L07_ar.srt",
+   "bytes": 41896
+  },
+  {
+   "kind": "captions_en",
+   "name": "L07_en.srt",
+   "bytes": 39223
+  }
+ ],
+ "references": [
+  {
+   "text": "R. Descartes, Progymnasmata de solidorum elementis, in Oeuvres de Descartes, ed. C. Adam and P. Tannery (Cerf, Paris, 1908), Vol. X, p. 265.",
+   "url": null
+  },
+  {
+   "text": "P. J. Federico, Descartes on Polyhedra: A Study of the De Solidorum Elementis (Springer, New York, 1982).",
+   "url": null
+  },
+  {
+   "text": "C.-R. Yi et al., Phys. Rev. Research 5, L032016 (2023). doi:10.1103/PhysRevResearch.5.L032016, arXiv:2301.06090",
+   "url": "https://doi.org/10.1103/PhysRevResearch.5.L032016"
+  },
+  {
+   "text": "J. L. Berggren, J. Hist. Arabic Sci. 6, 47 (1982).",
+   "url": null
+  },
+  {
+   "text": "S.-S. Chern, Ann. Math. 47, 85 (1946). doi:10.2307/1969037",
+   "url": "https://doi.org/10.2307/1969037"
+  },
+  {
+   "text": "C. N. Yang, Ann. N. Y. Acad. Sci. 294, 86 (1977). doi:10.1111/j.1749-6632.1977.tb26477.x",
+   "url": "https://doi.org/10.1111/j.1749-6632.1977.tb26477.x"
+  },
+  {
+   "text": "B. Simon, Phys. Rev. Lett. 51, 2167 (1983). doi:10.1103/PhysRevLett.51.2167",
+   "url": "https://doi.org/10.1103/PhysRevLett.51.2167"
+  },
+  {
+   "text": "D. J. Thouless, M. Kohmoto, M. P. Nightingale, M. den Nijs, Phys. Rev. Lett. 49, 405 (1982). doi:10.1103/PhysRevLett.49.405",
+   "url": "https://doi.org/10.1103/PhysRevLett.49.405"
+  },
+  {
+   "text": "T. Fukui, Y. Hatsugai, H. Suzuki, J. Phys. Soc. Jpn. 74, 1674 (2005). doi:10.1143/JPSJ.74.1674, arXiv:cond-mat/0503172",
+   "url": "https://doi.org/10.1143/JPSJ.74.1674"
+  },
+  {
+   "text": "P. A. M. Dirac, Proc. R. Soc. Lond. A 133, 60 (1931). doi:10.1098/rspa.1931.0130",
+   "url": "https://doi.org/10.1098/rspa.1931.0130"
+  },
+  {
+   "text": "T. T. Wu, C. N. Yang, Phys. Rev. D 12, 3845 (1975). doi:10.1103/PhysRevD.12.3845",
+   "url": "https://doi.org/10.1103/PhysRevD.12.3845"
+  },
+  {
+   "text": "M. Kohmoto, Ann. Phys. 160, 343 (1985). doi:10.1016/0003-4916(85)90148-4",
+   "url": "https://doi.org/10.1016/0003-4916(85)90148-4"
+  },
+  {
+   "text": "L. E. J. Brouwer, Math. Ann. 71, 97 (1911). doi:10.1007/BF01456931",
+   "url": "https://doi.org/10.1007/BF01456931"
+  },
+  {
+   "text": "J. Milnor, Am. Math. Mon. 85, 521 (1978). doi:10.2307/2320860",
+   "url": "https://doi.org/10.2307/2320860"
+  },
+  {
+   "text": "P. Roushan et al., Nature 515, 241 (2014). doi:10.1038/nature13891, arXiv:1407.1585",
+   "url": "https://doi.org/10.1038/nature13891"
+  },
+  {
+   "text": "M. D. Schroer et al., Phys. Rev. Lett. 113, 050402 (2014). doi:10.1103/PhysRevLett.113.050402",
+   "url": "https://doi.org/10.1103/PhysRevLett.113.050402"
+  },
+  {
+   "text": "V. Gritsev, A. Polkovnikov, Proc. Natl. Acad. Sci. USA 109, 6457 (2012). doi:10.1073/pnas.1116693109",
+   "url": "https://doi.org/10.1073/pnas.1116693109"
+  },
+  {
+   "text": "R. Karplus, J. M. Luttinger, Phys. Rev. 95, 1154 (1954). doi:10.1103/PhysRev.95.1154",
+   "url": "https://doi.org/10.1103/PhysRev.95.1154"
+  },
+  {
+   "text": "D. Xiao, M.-C. Chang, Q. Niu, Rev. Mod. Phys. 82, 1959 (2010). doi:10.1103/RevModPhys.82.1959, arXiv:0907.2021",
+   "url": "https://doi.org/10.1103/RevModPhys.82.1959"
+  },
+  {
+   "text": "J. P. Provost, G. Vallee, Commun. Math. Phys. 76, 289 (1980). doi:10.1007/BF02193559",
+   "url": "https://doi.org/10.1007/BF02193559"
+  },
+  {
+   "text": "R. Roy, Phys. Rev. B 90, 165139 (2014). doi:10.1103/PhysRevB.90.165139",
+   "url": "https://doi.org/10.1103/PhysRevB.90.165139"
+  },
+  {
+   "text": "S. Peotta, P. Törmä, Nature Commun. 6, 8944 (2015). doi:10.1038/ncomms9944",
+   "url": "https://doi.org/10.1038/ncomms9944"
+  },
+  {
+   "text": "D. J. Thouless, J. Phys. C 17, L325 (1984). doi:10.1088/0022-3719/17/12/003",
+   "url": "https://doi.org/10.1088/0022-3719/17/12/003"
+  },
+  {
+   "text": "C. Brouder, G. Panati, M. Calandra, C. Mourougane, N. Marzari, Phys. Rev. Lett. 98, 046402 (2007). doi:10.1103/PhysRevLett.98.046402",
+   "url": "https://doi.org/10.1103/PhysRevLett.98.046402"
+  },
+  {
+   "text": "N. Marzari, D. Vanderbilt, Phys. Rev. B 56, 12847 (1997). doi:10.1103/PhysRevB.56.12847",
+   "url": "https://doi.org/10.1103/PhysRevB.56.12847"
+  },
+  {
+   "text": "I. Souza, T. Wilkens, R. M. Martin, Phys. Rev. B 62, 1666 (2000). doi:10.1103/PhysRevB.62.1666",
+   "url": "https://doi.org/10.1103/PhysRevB.62.1666"
+  },
+  {
+   "text": "Y. Onishi, L. Fu, Phys. Rev. X 14, 011052 (2024). doi:10.1103/PhysRevX.14.011052, arXiv:2306.00078",
+   "url": "https://doi.org/10.1103/PhysRevX.14.011052"
+  },
+  {
+   "text": "M. Kang et al., Nature Phys. 21, 110 (2025). doi:10.1038/s41567-024-02678-8",
+   "url": "https://doi.org/10.1038/s41567-024-02678-8"
+  },
+  {
+   "text": "S. Kim et al., Science 388, 1050 (2025). doi:10.1126/science.ado6049",
+   "url": "https://doi.org/10.1126/science.ado6049"
+  }
+ ]
+}
