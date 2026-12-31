@@ -1,0 +1,172 @@
+{
+ "course": {
+  "ar": "الذكاء الاصطناعي من الصفر",
+  "en": "Artificial intelligence from zero"
+ },
+ "lecture": 2,
+ "title": {
+  "ar": "المتّجهات",
+  "en": "Vectors"
+ },
+ "question": {
+  "ar": "من يصنع الأصفر على شاشة ليس فيها مصباح أصفر؟",
+  "en": "Who makes the yellow on a screen without a yellow lamp?"
+ },
+ "needs": {
+  "ar": "الجمع والضرب ومبرهنة فيثاغورس، والعَصَبون من المحاضرة الأولى",
+  "en": "Addition, multiplication, the theorem of Pythagoras, and the neuron of Lecture 1"
+ },
+ "summary": {
+  "ar": [
+   "على شاشة الهاتف ليمونة صفراء، وليس في الشاشة مصباح أصفر واحد. من يصنع الأصفر؟ نجيب بالمتّجهات. وبها يقرأ الحاسوب في آخر المحاضرة أرقامًا كتبها سبعمئة إنسان بأيديهم.",
+   "هذه المحاضرة الثانية من مقرّر كامل في الذكاء الاصطناعي (artificial intelligence)، بالعربية الفصحى، من عصبون واحد إلى نموذج لغويّ صغير تبنيه بنفسك. نشرح كلّ معادلة نكتبها، ومعناها. نبدأ من المتّجه (vector) والتركيبة الخطّيّة (linear combination)، ونبرهن كم متّجهًا يكفي (linear independence, basis, dimension)، ثمّ نجعل الصورة متّجهًا من 784 عددًا، ونقرؤها بأقرب متوسّط (nearest-mean classifier)، ونبرهن أنّ هذا الاختيار عَصَبون (artificial neuron). وفي النهاية نرى لماذا يكون كلّ متّجهين عشوائيّين في فضاء أبعاده كثيرة متعامدين تقريبًا (nearly orthogonal)."
+  ],
+  "en": [
+   "There is a yellow lemon on the screen of your phone, and not one yellow lamp in the screen. Who makes the yellow? We answer with vectors, and with them a computer reads, at the end of the lecture, digits written by the hands of seven hundred people.",
+   "This is the second lecture of a full course on artificial intelligence in standard Arabic with English captions, from one neuron to a small language model that you build yourself. Every equation we write is explained, with its meaning. We start from the vector and the linear combination, prove how many vectors are enough (linear independence, basis, dimension), make a picture a vector of 784 numbers, read it by the nearest average (nearest-mean classifier), and prove that this choice is a neuron. At the end we see why any two random vectors in a space of many dimensions are nearly orthogonal."
+  ]
+ },
+ "results": [
+  {
+   "ar": "المتّجه (vector) قائمة مرتّبة من الأعداد، نرسمها سهمًا: نضربه بعدد ونجمعه مع غيره",
+   "en": "A vector is an ordered list of numbers that we draw as an arrow: we multiply it by a number and add it to another"
+  },
+  {
+   "ar": "الأصفر تركيبة خطّيّة (linear combination) من الأحمر والأخضر، تصنعها العين لا الهاتف",
+   "en": "Yellow is a linear combination of red and green, made by the eye and not by the phone"
+  },
+  {
+   "ar": "الوزن السالب في الألوان: المصباح ينتقل إلى الجهة الأخرى من المساواة، ولهذا لا تعرض الشاشة كلّ الألوان (colour gamut)",
+   "en": "A negative weight in colours means that the lamp moves to the other side of the equality; that is why no screen shows every colour (colour gamut)"
+  },
+  {
+   "ar": "الأساس (basis) في الفضاء ذي الأبعاد n: n من المتّجهات المستقلّة خطّيًّا (linearly independent)، لا أكثر ولا أقلّ",
+   "en": "A basis of a space of n dimensions has exactly n linearly independent vectors, no more and no less"
+  },
+  {
+   "ar": "اختيار أقرب متوسّط (nearest-mean classifier) هو عَصَبون: أوزانه فرق المتوسّطين",
+   "en": "Choosing the nearest average (nearest-mean classifier) is a neuron: its weights are the difference of the two averages"
+  },
+  {
+   "ar": "متّجهان عشوائيّان في فضاء أبعاده كثيرة متعامدان تقريبًا: متوسّط مربّع جيب التمام واحد على n",
+   "en": "Two random vectors in a space of many dimensions are nearly orthogonal: the mean of the squared cosine is one over n"
+  }
+ ],
+ "video": {
+  "youtube_id": "h-EXyr-UM8g",
+  "premiere": "2027-01-10T18:00:00Z",
+  "title_ar": "من يصنع الأصفر على شاشتك؟ المتّجهات | الذكاء الاصطناعي من الصفر، المحاضرة 2",
+  "title_en": "Who makes the yellow on your screen? Vectors | AI from Zero, Lecture 2 (in Arabic)",
+  "language": "ar",
+  "duration_s": 1810.6,
+  "private": true
+ },
+ "chapters": [
+  {
+   "t": 0,
+   "ar": "اللغز: أصفر بلا مصباح أصفر",
+   "en": "The puzzle: yellow without a yellow lamp"
+  },
+  {
+   "t": 150,
+   "ar": "المتّجه: قائمة وسهم",
+   "en": "The vector: a list and an arrow"
+  },
+  {
+   "t": 490,
+   "ar": "التركيبة الخطّيّة",
+   "en": "The linear combination"
+  },
+  {
+   "t": 779,
+   "ar": "كم متّجهًا يكفي؟",
+   "en": "How many vectors are enough?"
+  },
+  {
+   "t": 1097,
+   "ar": "الصورة متّجه",
+   "en": "A picture is a vector"
+  },
+  {
+   "t": 1395,
+   "ar": "الأبعاد الكثيرة",
+   "en": "Many dimensions"
+  },
+  {
+   "t": 1621,
+   "ar": "السبّورة كلّها",
+   "en": "The whole board"
+  }
+ ],
+ "files": [
+  {
+   "kind": "notes",
+   "name": "L02_notes.pdf",
+   "bytes": 300248,
+   "ar": "النصّ الكامل مع اثنتي عشرة نتيجة وتعريفًا وبراهينها، والأشكال، وثماني مسائل مع حلولها المفصّلة، ومعجم الأسماء ومصادرها، والمراجع",
+   "en": "Full text with twelve results and definitions and their proofs, figures, eight problems with detailed solutions, a glossary with sources, references"
+  },
+  {
+   "kind": "code",
+   "name": "L02_code.zip",
+   "bytes": 1663826,
+   "ar": "مزج الألوان من منحنيات العين المقيسة، وحاسوب يقرأ أرقامًا عربيّة كتبها سبعمئة إنسان، والصور المزاحة وعلاجها، ومتّجهات عشوائيّة حتّى 784 بُعدًا، ورسم كلّ الأشكال",
+   "en": "Mixing colours from the measured curves of the eye, a computer that reads Arabic digits written by seven hundred people, shifted pictures and their cure, random vectors in up to 784 dimensions, and all figures"
+  },
+  {
+   "kind": "cover",
+   "name": "L02_cover.jpg",
+   "bytes": 189770
+  },
+  {
+   "kind": "captions_ar",
+   "name": "L02_ar.srt",
+   "bytes": 43420
+  },
+  {
+   "kind": "captions_en",
+   "name": "L02_en.srt",
+   "bytes": 39785
+  }
+ ],
+ "references": [
+  {
+   "text": "J. C. Maxwell, Experiments on Colour, as perceived by the Eye, with Remarks on Colour-Blindness, Trans. R. Soc. Edinburgh 21, 275 (1857), read 19 March 1855; equations (1) and (3) on p. 277, a colour as a point in space on p. 279. doi:10.1017/S0080456800032117",
+   "url": "https://doi.org/10.1017/S0080456800032117"
+  },
+  {
+   "text": "H. Grassmann, Zur Theorie der Farbenmischung, Ann. Phys. 165, 69 (1853). doi:10.1002/andp.18531650505",
+   "url": "https://doi.org/10.1002/andp.18531650505"
+  },
+  {
+   "text": "A. Stockman, L. T. Sharpe, Vision Res. 40, 1711 (2000). doi:10.1016/S0042-6989(00)00021-3. The tables of sensitivities and of the measured weights are taken from the package colour-science (BSD licence).",
+   "url": "https://doi.org/10.1016/S0042-6989(00)00021-3"
+  },
+  {
+   "text": "W. D. Wright, Trans. Opt. Soc. 30, 141 (1929). doi:10.1088/1475-4878/30/4/301",
+   "url": "https://doi.org/10.1088/1475-4878/30/4/301"
+  },
+  {
+   "text": "J. Guild, Philos. Trans. R. Soc. A 230, 149 (1931). doi:10.1098/rsta.1932.0005",
+   "url": "https://doi.org/10.1098/rsta.1932.0005"
+  },
+  {
+   "text": "J. Neitz, T. Geist, G. H. Jacobs, Color vision in the dog, Vis. Neurosci. 3, 119 (1989). doi:10.1017/S0952523800004430",
+   "url": "https://doi.org/10.1017/S0952523800004430"
+  },
+  {
+   "text": "S. Abdleazeem, E. El-Sherif, Arabic handwritten digit recognition, Int. J. Doc. Anal. Recognit. 11, 127 (2008). doi:10.1007/s10032-008-0073-5",
+   "url": "https://doi.org/10.1007/s10032-008-0073-5"
+  },
+  {
+   "text": "W. Hoeffding, J. Am. Stat. Assoc. 58, 13 (1963). doi:10.1080/01621459.1963.10500830",
+   "url": "https://doi.org/10.1080/01621459.1963.10500830"
+  },
+  {
+   "text": "arabterm, multilingual technical dictionaries (ALECSO and the academies), data set, CC BY 4.0. huggingface.co/datasets/forzagreen/arabterm",
+   "url": "https://huggingface.co/datasets/forzagreen/arabterm"
+  }
+ ],
+ "youtube_id": "h-EXyr-UM8g",
+ "premiere": "2027-01-10T18:00:00Z"
+}

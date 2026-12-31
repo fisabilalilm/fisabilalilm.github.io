@@ -1,0 +1,134 @@
+{
+ "course": {
+  "ar": "الذكاء الاصطناعي من الصفر",
+  "en": "Artificial intelligence from zero"
+ },
+ "kind": "problems",
+ "session": 1,
+ "lectures": [
+  1,
+  2
+ ],
+ "title": {
+  "ar": "مسائل محلولة 1: العَصَبون والمتّجهات",
+  "en": "Solved problems 1: the neuron and vectors"
+ },
+ "question": {
+  "ar": "كيف نكتب برنامجًا يتعرّف إلى الأرقام في سبعة أسطر، ومتى يخطئ؟",
+  "en": "How do we write a program of seven lines that recognizes digits, and when does it fail?"
+ },
+ "needs": {
+  "ar": "المحاضرتان الأولى والثانية",
+  "en": "Lectures 1 and 2"
+ },
+ "summary": {
+  "ar": [
+   "ستّ مسائل من المحاضرتين الأولى والثانية، نحلّها كاملة خطوة بعد خطوة، ونشرح كلّ معادلة. وفي آخرها نكتب معًا بلغة Python برنامجًا يتعرّف إلى الأرقام العربيّة المكتوبة باليد، ثمّ نختبره بصور مزاحة ونحسّنه.",
+   "بعد كلّ سؤال أوقفوا الفيديو وجرّبوا وحدكم."
+  ],
+  "en": [
+   "Six problems from Lectures 1 and 2, solved completely, step by step, with every equation explained. In the last one we write a Python program together that recognizes handwritten Arabic digits, test it with shifted pictures and improve it.",
+   "After every question pause the video and try it yourself."
+  ]
+ },
+ "results": [
+  {
+   "ar": "وزنا العَصَبون وانحيازه يحدّدان خطًّا مستقيمًا هو حدّ القرار (decision boundary)، ونحسب المسافة من كلّ نقطة إليه",
+   "en": "The weights and the bias of a neuron define a straight line, the decision boundary, and we calculate the distance of every point from it"
+  },
+  {
+   "ar": "مدخل ثالث يجعل عَصَبونًا واحدًا يحسب «أو» القاصرة (exclusive or)",
+   "en": "A third input lets one neuron compute the exclusive or"
+  },
+  {
+   "ar": "قاعدة تعلّم البيرسبترون باليد، والحدّ الأعلى لعدد أخطائها (upper bound)",
+   "en": "The perceptron learning rule by hand, and an upper bound on the number of its mistakes"
+  },
+  {
+   "ar": "المتوسّط هو النقطة التي مجموع مربّعات مسافاتها إلى الأمثلة أصغر ما يمكن (parallel axis theorem)",
+   "en": "The mean is the point with the smallest sum of squared distances to the examples (parallel axis theorem)"
+  },
+  {
+   "ar": "برنامج من سبعة أسطر بلغة Python يتعرّف إلى الأرقام العربيّة، نختبره بصور مزاحة ثمّ نحسّنه (nearest mean classifier)",
+   "en": "A program of seven lines of Python that recognizes Arabic digits, tested with shifted pictures and then improved (nearest mean classifier)"
+  }
+ ],
+ "video": {
+  "youtube_id": "UqrpfsAX6Qo",
+  "premiere": "2027-01-13T18:00:00Z",
+  "title_ar": "ستّ مسائل محلولة خطوة بخطوة: العصبون والمتّجهات | الذكاء الاصطناعي من الصفر، مسائل 1",
+  "title_en": "Six problems solved step by step: neuron and vectors | AI from Zero, Problems 1 (in Arabic)",
+  "language": "ar",
+  "duration_s": 1206.0,
+  "private": true
+ },
+ "chapters": [
+  {
+   "t": 0,
+   "ar": "كيف نعمل",
+   "en": "How we work"
+  },
+  {
+   "t": 49,
+   "ar": "حدّ القرار",
+   "en": "The decision boundary"
+  },
+  {
+   "t": 219,
+   "ar": "مدخل ثالث",
+   "en": "A third input"
+  },
+  {
+   "t": 421,
+   "ar": "قاعدة التعلّم باليد",
+   "en": "The learning rule by hand"
+  },
+  {
+   "t": 642,
+   "ar": "إحداثيّات اللون",
+   "en": "The coordinates of a colour"
+  },
+  {
+   "t": 808,
+   "ar": "لماذا المتوسّط؟",
+   "en": "Why the average?"
+  },
+  {
+   "t": 967,
+   "ar": "التعرّف إلى الأرقام",
+   "en": "Recognizing digits"
+  },
+  {
+   "t": 1161,
+   "ar": "الخلاصة",
+   "en": "Summary"
+  }
+ ],
+ "files": [
+  {
+   "kind": "code",
+   "name": "P01_code.zip",
+   "bytes": 1818,
+   "ar": "حساب مستقلّ لكلّ جواب في الفيديو، وبرنامج التعرّف إلى الأرقام",
+   "en": "An independent calculation of every answer in the video, and the program that recognizes digits"
+  },
+  {
+   "kind": "cover",
+   "name": "P01_cover.jpg",
+   "bytes": 180828
+  },
+  {
+   "kind": "captions_ar",
+   "name": "P01_ar.srt",
+   "bytes": 29519
+  },
+  {
+   "kind": "captions_en",
+   "name": "P01_en.srt",
+   "bytes": 27116
+  }
+ ],
+ "references": [],
+ "youtube_id": "UqrpfsAX6Qo",
+ "premiere": "2027-01-13T18:00:00Z"
+}

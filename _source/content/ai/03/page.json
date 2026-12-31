@@ -1,0 +1,172 @@
+{
+ "course": {
+  "ar": "الذكاء الاصطناعي من الصفر",
+  "en": "Artificial intelligence from zero"
+ },
+ "lecture": 3,
+ "title": {
+  "ar": "المصفوفات",
+  "en": "Matrices"
+ },
+ "question": {
+  "ar": "رأى دالتون الزهرة الورديّة زرقاء في النهار وحمراء على ضوء الشمعة. فماذا كان ينقص عينه؟",
+  "en": "Dalton saw a pink flower blue by day and red by candle light. What was missing in his eye?"
+ },
+ "needs": {
+  "ar": "التركيبة الخطّيّة والأساس من المحاضرة الثانية، والعَصَبون من المحاضرة الأولى",
+  "en": "Linear combinations and bases from Lecture 2, and the neuron of Lecture 1"
+ },
+ "summary": {
+  "ar": [
+   "زهرة ورديّة، يراها جون دالتون في النهار بلون السماء، وعلى ضوء الشمعة حمراء. ماذا كان ينقص عينه؟ الجواب سطر واحد من مصفوفة (matrix) فيها تسعة أعداد. وبضرب المصفوفات نفسه يحسب الحاسوب نواتج آلاف العَصَبونات مرّة واحدة.",
+   "هذه المحاضرة الثالثة من مقرّر كامل في الذكاء الاصطناعي (artificial intelligence)، بالعربية الفصحى، من عصبون واحد إلى نموذج لغويّ صغير تبنيه بنفسك. نشرح كلّ معادلة نكتبها، ومعناها. نبدأ من المصفوفة (matrix) والتحويل الخطّيّ (linear transformation)، ثمّ ضرب المصفوفات (matrix multiplication) والمحدّد (determinant) والمعكوس (inverse)، ثمّ نبرهن معنى الجداء الداخليّ (dot product) ونصل إلى تشابه جيب التمام (cosine similarity). وفي النهاية نجد أنّ المصفوفة طبقة من العَصَبونات (layer)، ونبرهن أنّ مئة مصفوفة متتالية ليست أقوى من طبقة واحدة."
+  ],
+  "en": [
+   "A pink flower that John Dalton saw sky-blue by day, and red by the light of a candle. What was missing in his eye? The answer is one row of a matrix of nine numbers. With the same matrix multiplication a computer calculates the outputs of thousands of neurons at once.",
+   "This is the third lecture of a full course on artificial intelligence in standard Arabic with English captions, from one neuron to a small language model that you build yourself. Every equation we write is explained, with its meaning. We start from the matrix and the linear transformation, go on to matrix multiplication, the determinant and the inverse, prove the meaning of the dot product and reach cosine similarity. At the end we find that a matrix is a layer of neurons, and prove that a hundred matrices one after the other can do no more than a single layer."
+  ]
+ },
+ "results": [
+  {
+   "ar": "المصفوفة (matrix) تحوّل كلّ متّجه (vector) إلى متّجه، وأعمدتها هي نواتج متّجهات الأساس. وكلّ تحويل خطّيّ (linear transformation) ضرب في مصفوفة",
+   "en": "A matrix turns every vector into a vector, and its columns are the results of the basis vectors. Every linear transformation is multiplication by a matrix"
+  },
+  {
+   "ar": "تحويلان متتاليان هما مصفوفة واحدة: جداء المصفوفتين (matrix multiplication)، والناتج يعتمد على الترتيب",
+   "en": "Two transformations, one after the other, are one matrix: the product of the two matrices (matrix multiplication), and the result depends on the order"
+  },
+  {
+   "ar": "المحدّد (determinant) يقول كم مرّة كبرت المساحات. وإذا كان صفرًا، فمتّجهان مختلفان لهما الناتج نفسه، ولا معكوس (inverse)",
+   "en": "The determinant says how many times areas grow. If it is zero, two different vectors have the same result, and there is no inverse"
+  },
+  {
+   "ar": "عين دالتون مصفوفة ينقصها سطر، ولا تعيد نظّارة عددًا لم تقسه العين",
+   "en": "Dalton's eye is a matrix with a row missing, and no glasses give back a number that the eye did not measure"
+  },
+  {
+   "ar": "الجداء الداخليّ (dot product) طول في طول في جيب تمام الزاوية، والزاوية لا تتغيّر إذا كان الحبر خفيفًا: تشابه جيب التمام (cosine similarity)",
+   "en": "The dot product is length times length times the cosine of the angle, and the angle does not change when the ink is faint: cosine similarity"
+  },
+  {
+   "ar": "المصفوفة طبقة (layer) من العَصَبونات، ومئة مصفوفة متتالية هي طبقة واحدة",
+   "en": "A matrix is a layer of neurons, and a hundred matrices one after the other are one layer"
+  }
+ ],
+ "video": {
+  "youtube_id": "ciNm6pTKhGU",
+  "premiere": "2027-01-16T18:00:00Z",
+  "title_ar": "لماذا رأى دالتون الورد أزرق؟ المصفوفات | الذكاء الاصطناعي من الصفر، المحاضرة 3",
+  "title_en": "Why did Dalton see a pink flower blue? Matrices | AI from Zero, Lecture 3 (in Arabic)",
+  "language": "ar",
+  "duration_s": 1616.9,
+  "private": true
+ },
+ "chapters": [
+  {
+   "t": 0,
+   "ar": "اللغز: عين دالتون",
+   "en": "The puzzle: Dalton's eye"
+  },
+  {
+   "t": 128,
+   "ar": "المصفوفة تحوّل المتّجهات",
+   "en": "A matrix transforms vectors"
+  },
+  {
+   "t": 441,
+   "ar": "ضرب المصفوفات",
+   "en": "Matrix multiplication"
+  },
+  {
+   "t": 623,
+   "ar": "المعكوس والمحدّد",
+   "en": "The inverse and the determinant"
+  },
+  {
+   "t": 976,
+   "ar": "الجداء الداخليّ والزاوية",
+   "en": "The dot product and the angle"
+  },
+  {
+   "t": 1249,
+   "ar": "الطبقة: مصفوفة من العَصَبونات",
+   "en": "The layer: a matrix of neurons"
+  },
+  {
+   "t": 1459,
+   "ar": "السبّورة كلّها",
+   "en": "The whole board"
+  }
+ ],
+ "files": [
+  {
+   "kind": "notes",
+   "name": "L03_notes.pdf",
+   "bytes": 252181,
+   "ar": "النصّ الكامل مع خمس عشرة نتيجة وتعريفًا وبراهينها، والأشكال، وثماني مسائل مع حلولها المفصّلة، ومعجم الأسماء ومصادرها، والمراجع",
+   "en": "Full text with fifteen results and definitions and their proofs, figures, eight problems with detailed solutions, a glossary with sources, references"
+  },
+  {
+   "kind": "code",
+   "name": "L03_code.zip",
+   "bytes": 1225752,
+   "ar": "مصفوفة العين من المنحنيات المقيسة، ومصفوفة تحاكي عين دالتون على الشاشة، وقراءة الأرقام العربيّة بالمسافة وبالزاوية مع حبر خفيف، واختبار الطبقات، ورسم كلّ الأشكال",
+   "en": "The matrix of the eye from measured curves, a matrix that simulates Dalton's eye on a screen, reading Arabic digits by distance and by angle with faint ink, tests of the layers, and all figures"
+  },
+  {
+   "kind": "cover",
+   "name": "L03_cover.jpg",
+   "bytes": 179875
+  },
+  {
+   "kind": "captions_ar",
+   "name": "L03_ar.srt",
+   "bytes": 39219
+  },
+  {
+   "kind": "captions_en",
+   "name": "L03_en.srt",
+   "bytes": 36587
+  }
+ ],
+ "references": [
+  {
+   "text": "A. Cayley, A memoir on the theory of matrices, Phil. Trans. R. Soc. London 148, 17 (1858); three equations as one table on p. 17, order on p. 21, inverse and determinant on p. 22. doi:10.1098/rstl.1858.0002",
+   "url": "https://doi.org/10.1098/rstl.1858.0002"
+  },
+  {
+   "text": "J. J. Sylvester, Philos. Mag. 37, 363 (1850). doi:10.1080/14786445008646629",
+   "url": "https://doi.org/10.1080/14786445008646629"
+  },
+  {
+   "text": "J. Dalton, Extraordinary facts relating to the vision of colours, Mem. Lit. Philos. Soc. Manchester 5, 28 (1798), read 31 October 1794.",
+   "url": null
+  },
+  {
+   "text": "D. M. Hunt, K. S. Dulai, J. K. Bowmaker, J. D. Mollon, The chemistry of John Dalton's color blindness, Science 267, 984 (1995). doi:10.1126/science.7863342",
+   "url": "https://doi.org/10.1126/science.7863342"
+  },
+  {
+   "text": "F. Viénot, H. Brettel, J. D. Mollon, Digital video colourmaps for checking the legibility of displays by dichromats, Color Res. Appl. 24, 243 (1999).",
+   "url": null
+  },
+  {
+   "text": "A. Stockman, L. T. Sharpe, Vision Res. 40, 1711 (2000). doi:10.1016/S0042-6989(00)00021-3",
+   "url": "https://doi.org/10.1016/S0042-6989(00)00021-3"
+  },
+  {
+   "text": "M. Born, P. Jordan, Zur Quantenmechanik, Z. Phys. 34, 858 (1925); M. Born, W. Heisenberg, P. Jordan, Z. Phys. 35, 557 (1926).",
+   "url": null
+  },
+  {
+   "text": "S. Abdleazeem, E. El-Sherif, Arabic handwritten digit recognition, Int. J. Doc. Anal. Recognit. 11, 127 (2008). doi:10.1007/s10032-008-0073-5. The pictures of digits (MADBase).",
+   "url": "https://doi.org/10.1007/s10032-008-0073-5"
+  },
+  {
+   "text": "arabterm, multilingual technical dictionaries (ALECSO and the academies), data set, CC BY 4.0. huggingface.co/datasets/forzagreen/arabterm",
+   "url": "https://huggingface.co/datasets/forzagreen/arabterm"
+  }
+ ],
+ "youtube_id": "ciNm6pTKhGU",
+ "premiere": "2027-01-16T18:00:00Z"
+}
