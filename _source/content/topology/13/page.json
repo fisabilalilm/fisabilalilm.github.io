@@ -1,0 +1,239 @@
+{
+ "course": {
+  "ar": "المادة الطوبولوجية: من الصفر إلى حدود البحث",
+  "en": "Topological matter: from zero to the edge of research"
+ },
+ "kind": "lecture",
+ "lecture": 13,
+ "title": {
+  "ar": "صيغة TKNN: مواصلة هول عدد صحيح",
+  "en": "The TKNN formula: the Hall conductance is a whole number"
+ },
+ "question": {
+  "ar": "لماذا تكون الموصليّة عدد تشيرن؟",
+  "en": "Why is conductance a Chern number?"
+ },
+ "needs": {
+  "ar": "المحاضرات الخامسة والسابعة والعاشرة والحادية عشرة والثانية عشرة",
+  "en": "Lectures 5, 7, 10, 11 and 12"
+ },
+ "summary": {
+  "ar": [
+   "ضوء يدور في حلقة من الزجاج. دفعوه إلى الأمام، فانساق إلى الجانب! وحين جمعوا انسياقه كلّه، خرج عدد يكاد يكون واحدًا. ولا إلكترون هنا، ولا مقاومة، ولا شحنة. فماذا يعدّ هذا الواحد؟",
+   "هذه المحاضرة الثالثة عشرة من مقرّر كامل في المادة الطوبولوجية (topological matter)، من الصفر إلى أبحاث اليوم، بالعربية الفصحى، مع البراهين والمحاكاة. ندفع بلّورة ممتلئة، فنكتشف أنّ القوّة تغيّر الزخم دورة بعد دورة، وأنّ الإلكترونات كلّها تصعد عددًا صحيحًا من البيوت في كلّ دورة، كمن يمشي حول الملويّة في سامراء. ثمّ نترجم البيوت إلى أوم، فتخرج صيغة ثاولس وكوموتو ونايتنغيل ودن نايس (TKNN formula). ثمّ نبرهن أنّ عدد تشيرن لكلّ مستوى من مستويات لانداو واحد. ثمّ نضيف الشوائب إلى الورقة، فلا يبقى زخم ويبقى العدد (twisted boundary conditions). وفي النهاية نقارن أربعة حسابات مستقلّة، ثمّ نقرأ قياسات على ذرّات باردة وعلى الضوء."
+  ],
+  "en": [
+   "Light goes around a ring of glass fibre. They pushed it forward, and it drifted to the side! When they added up all the drift, the result was a number close to one. There is no electron here, no resistance, no charge. So what does this one count?",
+   "This is the thirteenth lecture of a full course on topological matter, from zero to current research, in standard Arabic with English captions, with proofs and simulations. We push a filled crystal and find that the force carries the momentum round and round, and that all electrons climb a whole number of cells in every turn, like someone who walks around the spiral minaret of Samarra. We translate cells into ohms and arrive at the formula of Thouless, Kohmoto, Nightingale and den Nijs (the TKNN formula). We prove that every Landau level has Chern number one. We add impurities to the sheet: there is no momentum any more, but the number stays (twisted boundary conditions). At the end we test four calculations together and read measurements with cold atoms and with light."
+  ]
+ },
+ "results": [
+  {
+   "ar": "المجال الكهربائيّ يغيّر الزخم بانتظام، والزخم بارامتر (parameter) المضخّة. فالبلّورة الممتلئة تنساق إلى الجانب عددًا صحيحًا من البيوت في كلّ دورة. ومن كان عدد تشيرن فيه غير الصفر، فاسمه عازل تشيرن (Chern insulator)",
+   "en": "An electric field changes the momentum steadily, and the momentum is the parameter of a pump. So a filled crystal drifts sideways by a whole number of cells in every turn. One whose Chern number is not zero is a Chern insulator"
+  },
+  {
+   "ar": "صيغة TKNN: في الورقة الأطول عابرون أكثر ودورة أبطأ، فيختصر الطول مع الطول، ولا يبقى في موصليّة هول إلّا عدد تشيرن في مربّع الشحنة على ثابت بلانك",
+   "en": "The TKNN formula: a longer sheet has more electrons that cross and a slower turn, so length cancels length, and in the Hall conductivity only the Chern number times e²/h is left"
+  },
+  {
+   "ar": "لكلّ مستوى من مستويات لانداو عدد تشيرن يساوي واحدًا. ففي كلّ بيت مغناطيسيّ صفر واحد للموجة، ومع تغيّر الزخم يمرّ الصفر بكلّ مكان مرّة واحدة",
+   "en": "Every Landau level has Chern number one. The wave has one zero in every magnetic cell, and the momentum carries it to every place exactly once"
+  },
+  {
+   "ar": "في ورقة فيها شوائب لا يبقى زخم، فتحلّ زاويتان محلّ الزخمين (twisted boundary conditions). والعدد يبقى مع الشوائب ومع تنافر الإلكترونات، ما دامت الفجوة مفتوحة",
+   "en": "In a sheet with impurities there is no momentum, and, two angles take the place of the two momenta (twisted boundary conditions). The number survives impurities and the repulsion of electrons, as long as the gap stays open"
+  },
+  {
+   "ar": "أربعة حسابات مستقلّة، وقياسات على ذرّات باردة وعلى ضوء في ألياف، تعطي كلّها الأعداد نفسها",
+   "en": "Four calculations that know nothing of one another, and measurements with cold atoms and with light in fibres, all give the same whole numbers"
+  }
+ ],
+ "video": {
+  "youtube_id": "tn0hXHqa090",
+  "premiere": "2027-02-15T18:00:00Z",
+  "title_ar": "لماذا تأتي هذه المقاومة عددًا صحيحًا؟ | المادة الطوبولوجية، المحاضرة 13",
+  "title_en": "Why does this resistance come in whole numbers? | Topological Matter, Lecture 13 (in Arabic)",
+  "language": "ar",
+  "duration_s": 1602.7,
+  "private": true
+ },
+ "chapters": [
+  {
+   "t": 0,
+   "ar": "ضوء ينساق إلى الجانب",
+   "en": "Light that drifts to the side"
+  },
+  {
+   "t": 119,
+   "ar": "المجال الكهربائيّ يغيّر الزخم",
+   "en": "The electric field changes the momentum"
+  },
+  {
+   "t": 450,
+   "ar": "من البيوت إلى الأوم",
+   "en": "From cells to ohms"
+  },
+  {
+   "t": 732,
+   "ar": "عدد تشيرن لكلّ مستوى",
+   "en": "The Chern number of every level"
+  },
+  {
+   "t": 960,
+   "ar": "عدد تشيرن مع الشوائب",
+   "en": "The Chern number with impurities"
+  },
+  {
+   "t": 1222,
+   "ar": "ثلاثة أسماء لعدد واحد",
+   "en": "Three names for one number"
+  },
+  {
+   "t": 1423,
+   "ar": "السبورة كلّها",
+   "en": "The whole board"
+  }
+ ],
+ "files": [
+  {
+   "kind": "notes",
+   "name": "L13_notes.pdf",
+   "bytes": 623606,
+   "ar": "النصّ الكامل مع المبرهنات وبراهينها، والأشكال، وستّ مسائل مع حلولها، والمراجع",
+   "en": "Full text with the theorems and their proofs, the figures, six problems with solutions, references"
+  },
+  {
+   "kind": "code",
+   "name": "L13_code.zip",
+   "bytes": 2645584,
+   "ar": "محاكاة من معادلة شرودنغر وحدها: بلّورة ندفعها ونعدّ بيوتها، وصيغة كوبو، وأطوار البلاط، وعدد الشوارع على الحافّة، وأصفار موجات لانداو على كعكة الزخم، وأوراق فيها شوائب من ستّة أحجام فوق زاويتين، مع التنافر وبدونه، ورسم كلّ الأشكال",
+   "en": "Simulations from the Schrödinger equation alone: a crystal that we push while we count its cells, the Kubo formula, the phases of the tiles, the number of streets on the edge, the zeros of Landau waves over the momentum doughnut, sheets with impurities of six sizes over two angles, with and without repulsion, and all figures"
+  },
+  {
+   "kind": "cover",
+   "name": "L13_cover.jpg",
+   "bytes": 247355
+  },
+  {
+   "kind": "captions_ar",
+   "name": "L13_ar.srt",
+   "bytes": 38421
+  },
+  {
+   "kind": "captions_en",
+   "name": "L13_en.srt",
+   "bytes": 35936
+  }
+ ],
+ "references": [
+  {
+   "text": "D. J. Thouless, M. Kohmoto, M. P. Nightingale, M. den Nijs, Phys. Rev. Lett. 49, 405 (1982). doi:10.1103/PhysRevLett.49.405",
+   "url": "https://doi.org/10.1103/PhysRevLett.49.405"
+  },
+  {
+   "text": "A. Chénier, B. d’Aligny, F. Pellerin, P.-É. Blanchard, T. Ozawa, I. Carusotto, P. St-Jean, Phys. Rev. X 16, 011020 (2026). doi:10.1103/2dyh-yhrb, arXiv:2412.04347",
+   "url": "https://doi.org/10.1103/2dyh-yhrb"
+  },
+  {
+   "text": "C.-R. Yi et al., Phys. Rev. Research 5, L032016 (2023). doi:10.1103/PhysRevResearch.5.L032016, arXiv:2301.06090",
+   "url": "https://doi.org/10.1103/PhysRevResearch.5.L032016"
+  },
+  {
+   "text": "D. J. Thouless, Phys. Rev. B 27, 6083 (1983). doi:10.1103/PhysRevB.27.6083",
+   "url": "https://doi.org/10.1103/PhysRevB.27.6083"
+  },
+  {
+   "text": "R. Karplus, J. M. Luttinger, Phys. Rev. 95, 1154 (1954). doi:10.1103/PhysRev.95.1154",
+   "url": "https://doi.org/10.1103/PhysRev.95.1154"
+  },
+  {
+   "text": "A. Northedge, The Historical Topography of Samarra (British School of Archaeology in Iraq, London, 2005).",
+   "url": null
+  },
+  {
+   "text": "K. v. Klitzing, G. Dorda, M. Pepper, Phys. Rev. Lett. 45, 494 (1980). doi:10.1103/PhysRevLett.45.494",
+   "url": "https://doi.org/10.1103/PhysRevLett.45.494"
+  },
+  {
+   "text": "R. Kubo, J. Phys. Soc. Jpn. 12, 570 (1957). doi:10.1143/JPSJ.12.570",
+   "url": "https://doi.org/10.1143/JPSJ.12.570"
+  },
+  {
+   "text": "F. D. M. Haldane, Nobel Lecture, Rev. Mod. Phys. 89, 040502 (2017). doi:10.1103/RevModPhys.89.040502",
+   "url": "https://doi.org/10.1103/RevModPhys.89.040502"
+  },
+  {
+   "text": "B. Simon, Twelve tales in mathematical physics, J. Math. Phys. 63, 021101 (2022). doi:10.1063/5.0056008, arXiv:2011.12335",
+   "url": "https://doi.org/10.1063/5.0056008"
+  },
+  {
+   "text": "B. Simon, Phys. Rev. Lett. 51, 2167 (1983). doi:10.1103/PhysRevLett.51.2167",
+   "url": "https://doi.org/10.1103/PhysRevLett.51.2167"
+  },
+  {
+   "text": "J. E. Avron, R. Seiler, B. Simon, Phys. Rev. Lett. 51, 51 (1983). doi:10.1103/PhysRevLett.51.51",
+   "url": "https://doi.org/10.1103/PhysRevLett.51.51"
+  },
+  {
+   "text": "M. Kohmoto, Ann. Phys. (N.Y.) 160, 343 (1985). doi:10.1016/0003-4916(85)90148-4",
+   "url": "https://doi.org/10.1016/0003-4916(85)90148-4"
+  },
+  {
+   "text": "M. E. Cage, C. F. Lavine, J. Res. Natl. Inst. Stand. Technol. 100, 269 (1995). doi:10.6028/jres.100.019",
+   "url": "https://doi.org/10.6028/jres.100.019"
+  },
+  {
+   "text": "M. Klein, R. Seiler, Commun. Math. Phys. 128, 141 (1990). doi:10.1007/BF02097050",
+   "url": "https://doi.org/10.1007/BF02097050"
+  },
+  {
+   "text": "J. Zak, Phys. Rev. 134, A1602 (1964). doi:10.1103/PhysRev.134.A1602",
+   "url": "https://doi.org/10.1103/PhysRev.134.A1602"
+  },
+  {
+   "text": "T. Fukui, Y. Hatsugai, H. Suzuki, J. Phys. Soc. Jpn. 74, 1674 (2005). doi:10.1143/JPSJ.74.1674",
+   "url": "https://doi.org/10.1143/JPSJ.74.1674"
+  },
+  {
+   "text": "Q. Niu, D. J. Thouless, Y.-S. Wu, Phys. Rev. B 31, 3372 (1985). doi:10.1103/PhysRevB.31.3372",
+   "url": "https://doi.org/10.1103/PhysRevB.31.3372"
+  },
+  {
+   "text": "Q. Niu, D. J. Thouless, Phys. Rev. B 35, 2188 (1987). doi:10.1103/PhysRevB.35.2188",
+   "url": "https://doi.org/10.1103/PhysRevB.35.2188"
+  },
+  {
+   "text": "M. B. Hastings, S. Michalakis, Commun. Math. Phys. 334, 433 (2015). doi:10.1007/s00220-014-2167-x",
+   "url": "https://doi.org/10.1007/s00220-014-2167-x"
+  },
+  {
+   "text": "J. Bellissard, A. van Elst, H. Schulz-Baldes, J. Math. Phys. 35, 5373 (1994). doi:10.1063/1.530758",
+   "url": "https://doi.org/10.1063/1.530758"
+  },
+  {
+   "text": "D. P. Arovas, R. N. Bhatt, F. D. M. Haldane, P. B. Littlewood, R. Rammal, Phys. Rev. Lett. 60, 619 (1988). doi:10.1103/PhysRevLett.60.619",
+   "url": "https://doi.org/10.1103/PhysRevLett.60.619"
+  },
+  {
+   "text": "Y. Hatsugai, Phys. Rev. Lett. 71, 3697 (1993). doi:10.1103/PhysRevLett.71.3697",
+   "url": "https://doi.org/10.1103/PhysRevLett.71.3697"
+  },
+  {
+   "text": "M. Aidelsburger et al., Nat. Phys. 11, 162 (2015). doi:10.1038/nphys3171",
+   "url": "https://doi.org/10.1038/nphys3171"
+  },
+  {
+   "text": "H. M. Price, O. Zilberberg, T. Ozawa, I. Carusotto, N. Goldman, Phys. Rev. B 93, 245113 (2016). doi:10.1103/PhysRevB.93.245113",
+   "url": "https://doi.org/10.1103/PhysRevB.93.245113"
+  },
+  {
+   "text": "D. Xiao, M.-C. Chang, Q. Niu, Rev. Mod. Phys. 82, 1959 (2010). doi:10.1103/RevModPhys.82.1959",
+   "url": "https://doi.org/10.1103/RevModPhys.82.1959"
+  },
+  {
+   "text": "D. Tong, Lectures on the Quantum Hall Effect (2016). arXiv:1606.06687",
+   "url": "https://arxiv.org/abs/1606.06687"
+  }
+ ]
+}

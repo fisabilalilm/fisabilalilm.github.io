@@ -1,0 +1,215 @@
+{
+ "course": {
+  "ar": "المادة الطوبولوجية: من الصفر إلى حدود البحث",
+  "en": "Topological matter: from zero to the edge of research"
+ },
+ "kind": "lecture",
+ "lecture": 12,
+ "title": {
+  "ar": "لماذا الهضبة مستوية؟",
+  "en": "Why is the plateau flat?"
+ },
+ "question": {
+  "ar": "الشوائب تفسد كلّ قياس إلّا هذا القياس. فكيف تجعله الشوائب أدقّ؟",
+  "en": "Impurities spoil every measurement except this one. How can impurities make it more exact?"
+ },
+ "needs": {
+  "ar": "المحاضرات الأولى والخامسة والسادسة والتاسعة والحادية عشرة، والمشتقّة",
+  "en": "Lectures 1, 5, 6, 9 and 11, derivatives"
+ },
+ "summary": {
+  "ar": [
+   "في كلّ مختبر، أوّل وصيّة: نظّفوا العيّنة! إلّا في قياس واحد. ورقة مليئة بالشوائب أعطت عددًا صحيحًا دقّته جزء من عشرة مليارات، والورقة النظيفة لا تعطي شيئًا منه. فكيف تصنع الشوائب هذه الدقّة؟",
+   "هذه المحاضرة الثانية عشرة من مقرّر كامل في المادة الطوبولوجية (topological matter)، من الصفر إلى أبحاث اليوم، بالعربية الفصحى، مع البراهين والمحاكاة. نضع إلكترونًا على أرض فيها جبال ووديان، فنجده يدور حول الجبل ولا ينزل. ثمّ نلعب لعبة لا تعادل فيها، اسمها هكس (Hex)، فنعرف منها أنّ أكثر الإلكترونات محصورة في أماكنها (localized states). ثمّ نثني الورقة حلقة كما فعل لافلن (Laughlin)، ونعدّ من يعبرها مع كلّ كمّ من الفيض. ثمّ نمشي على الحافّة، فنجد شارعًا باتّجاه واحد (edge channel). وفي النهاية نسأل: كم من الشوائب نحتمل؟"
+  ],
+  "en": [
+   "In every laboratory the first rule is: clean the sample! Except in one measurement. A sheet full of impurities gave a whole number, exact to one part in ten billion, and a clean sheet gives nothing of the kind. How can impurities make precision?",
+   "This is the twelfth lecture of a full course on topological matter, from zero to current research, in standard Arabic with English captions, with proofs and simulations. We put an electron on a ground with mountains and valleys, and find that it walks around the mountain and never goes down. We play Hex, a game that knows no draw, and learn from it that most electrons are localized. We bend the sheet into a ring, as Laughlin did, and count who crosses it with every flux quantum. We walk along the edge and find a one-way street (edge channel). And at the end we ask: how many impurities can we bear?"
+  ]
+ },
+ "results": [
+  {
+   "ar": "الشوائب تجعل الورقة أرضًا فيها جبال ووديان. والإلكترون في المجال لا ينزل من الجبل، بل يمشي حوله على خطّ كفافيّ (contour line)، والعالي عن يساره",
+   "en": "Impurities turn the sheet into a landscape. In the field an electron does not go down a mountain, it walks around it on a contour line, with the high side on its left"
+  },
+  {
+   "ar": "عند ارتفاع واحد فقط يعبر الشاطئ الورقة من جانب إلى جانب، وبرهانه لعبة لا تعادل فيها، اسمها هكس (Hex). فأكثر الإلكترونات محصورة في أماكنها (localized)",
+   "en": "Only at one height does the shore cross the sheet from side to side, and the proof is a game that knows no draw, called Hex. So most electrons are localized"
+  },
+  {
+   "ar": "حلقة لافلن: كلّ كمّ من الفيض ينقل إلكترونًا كاملًا لكلّ مستوى ممتلئ، مهما كان عدد الإلكترونات المحصورة. فمقاومة هول عدد صحيح لا أثر فيه للشوائب",
+   "en": "Laughlin's ring: every flux quantum carries one whole electron across for every full level, however many electrons are trapped. So the Hall resistance holds a whole number without a trace of the impurities"
+  },
+  {
+   "ar": "على الحافّة شارع باتّجاه واحد (edge channel). لا رجوع فيه، ولذلك تنعدم المقاومة على طول الشريط",
+   "en": "On the edge there is a one-way street (edge channel). Nobody can turn back on it, and so the resistance along the bar vanishes"
+  },
+  {
+   "ar": "للهضبة حدّان: الجبال أعلى بكثير من الطاقة الحراريّة، وأدنى من الفجوة بين مستويين",
+   "en": "The plateau has two limits: the mountains must be much higher than the thermal energy, and lower than the gap between two levels"
+  }
+ ],
+ "video": {
+  "youtube_id": "z8TFrGD_2Q8",
+  "premiere": "2027-02-10T18:00:00Z",
+  "title_ar": "الشوائب التي جعلت القياس مثاليًّا! | المادة الطوبولوجية، المحاضرة 12",
+  "title_en": "The impurities that made a measurement perfect | Topological Matter, Lecture 12 (in Arabic)",
+  "language": "ar",
+  "duration_s": 1535.0,
+  "private": true
+ },
+ "chapters": [
+  {
+   "t": 0,
+   "ar": "قياس تزيده الشوائب دقّة",
+   "en": "A measurement that impurities make better"
+  },
+  {
+   "t": 104,
+   "ar": "إلكترون لا ينزل من الجبل",
+   "en": "An electron that does not go down the hill"
+  },
+  {
+   "t": 378,
+   "ar": "لعبة لا تعادل فيها",
+   "en": "A game without a draw"
+  },
+  {
+   "t": 661,
+   "ar": "لماذا لا ينقص التيّار؟",
+   "en": "Why does the current not drop?"
+  },
+  {
+   "t": 963,
+   "ar": "قناة الحافّة: شارع باتّجاه واحد",
+   "en": "The edge channel: a one-way street"
+  },
+  {
+   "t": 1185,
+   "ar": "كم من الشوائب نحتمل؟",
+   "en": "How many impurities can we bear?"
+  },
+  {
+   "t": 1362,
+   "ar": "السبورة كلّها",
+   "en": "The whole board"
+  }
+ ],
+ "files": [
+  {
+   "kind": "notes",
+   "name": "L12_notes.pdf",
+   "bytes": 520007,
+   "ar": "النصّ الكامل مع المبرهنات وبراهينها، والأشكال، وستّ مسائل مع حلولها، والمراجع",
+   "en": "Full text with the theorems and their proofs, the figures, six problems with solutions, references"
+  },
+  {
+   "kind": "code",
+   "name": "L12_code.zip",
+   "bytes": 2460709,
+   "ar": "محاكاة من معادلة شرودنغر وحدها: موجات تمشي حول جبل وواد وعلى جدار، و225 حالة على أرض وعرة، ولعبة هكس على 9200 أرض، وحلقة لافلن مع الشوائب، وشريط بستّة أسلاك، واتّساع الهضبة وانهيارها في 48 ورقة، ورسم كلّ الأشكال",
+   "en": "Simulations from the Schrödinger equation alone: waves that walk around a hill, a valley and along a wall, 225 states on a rough ground, the game of Hex on 9200 landscapes, Laughlin's ring with impurities, a bar with six wires, the growth and collapse of the plateau in 48 sheets, and all figures"
+  },
+  {
+   "kind": "cover",
+   "name": "L12_cover.jpg",
+   "bytes": 319955
+  },
+  {
+   "kind": "captions_ar",
+   "name": "L12_ar.srt",
+   "bytes": 36815
+  },
+  {
+   "kind": "captions_en",
+   "name": "L12_en.srt",
+   "bytes": 33983
+  }
+ ],
+ "references": [
+  {
+   "text": "K. v. Klitzing, G. Dorda, M. Pepper, Phys. Rev. Lett. 45, 494 (1980). doi:10.1103/PhysRevLett.45.494",
+   "url": "https://doi.org/10.1103/PhysRevLett.45.494"
+  },
+  {
+   "text": "T. J. B. M. Janssen, N. E. Fletcher, R. Goebel, J. M. Williams, A. Tzalenchuk, R. Yakimova, S. Kubatkin, S. Lara-Avila, V. I. Falko, New J. Phys. 13, 093026 (2011). doi:10.1088/1367-2630/13/9/093026",
+   "url": "https://doi.org/10.1088/1367-2630/13/9/093026"
+  },
+  {
+   "text": "R. B. Laughlin, Phys. Rev. B 23, 5632 (1981). doi:10.1103/PhysRevB.23.5632",
+   "url": "https://doi.org/10.1103/PhysRevB.23.5632"
+  },
+  {
+   "text": "B. I. Halperin, Phys. Rev. B 25, 2185 (1982). doi:10.1103/PhysRevB.25.2185",
+   "url": "https://doi.org/10.1103/PhysRevB.25.2185"
+  },
+  {
+   "text": "D. Gale, Am. Math. Mon. 86, 818 (1979). doi:10.1080/00029890.1979.11994922",
+   "url": "https://doi.org/10.1080/00029890.1979.11994922"
+  },
+  {
+   "text": "H. Kesten, Commun. Math. Phys. 74, 41 (1980). doi:10.1007/BF01197577",
+   "url": "https://doi.org/10.1007/BF01197577"
+  },
+  {
+   "text": "A. Rivera, H. Vanneuville, Ann. Henri Lebesgue 3, 169 (2020). doi:10.5802/ahl.29",
+   "url": "https://doi.org/10.5802/ahl.29"
+  },
+  {
+   "text": "S. Smirnov, W. Werner, Math. Res. Lett. 8, 729 (2001). doi:10.4310/MRL.2001.v8.n6.a4",
+   "url": "https://doi.org/10.4310/MRL.2001.v8.n6.a4"
+  },
+  {
+   "text": "S. A. Trugman, Phys. Rev. B 27, 7539 (1983). doi:10.1103/PhysRevB.27.7539",
+   "url": "https://doi.org/10.1103/PhysRevB.27.7539"
+  },
+  {
+   "text": "R. F. Kazarinov, S. Luryi, Phys. Rev. B 25, 7626 (1982). doi:10.1103/PhysRevB.25.7626",
+   "url": "https://doi.org/10.1103/PhysRevB.25.7626"
+  },
+  {
+   "text": "M. Büttiker, Phys. Rev. B 38, 9375 (1988). doi:10.1103/PhysRevB.38.9375",
+   "url": "https://doi.org/10.1103/PhysRevB.38.9375"
+  },
+  {
+   "text": "R. J. Haug, A. H. MacDonald, P. Streda, K. von Klitzing, Phys. Rev. Lett. 61, 2797 (1988). doi:10.1103/PhysRevLett.61.2797",
+   "url": "https://doi.org/10.1103/PhysRevLett.61.2797"
+  },
+  {
+   "text": "S. Washburn, A. B. Fowler, H. Schmid, D. Kern, Phys. Rev. Lett. 61, 2801 (1988). doi:10.1103/PhysRevLett.61.2801",
+   "url": "https://doi.org/10.1103/PhysRevLett.61.2801"
+  },
+  {
+   "text": "B. Huckestein, Rev. Mod. Phys. 67, 357 (1995). doi:10.1103/RevModPhys.67.357",
+   "url": "https://doi.org/10.1103/RevModPhys.67.357"
+  },
+  {
+   "text": "K. Slevin, T. Ohtsuki, Phys. Rev. B 80, 041304 (2009). doi:10.1103/PhysRevB.80.041304",
+   "url": "https://doi.org/10.1103/PhysRevB.80.041304"
+  },
+  {
+   "text": "W. Li, C. L. Vicente, J. S. Xia, W. Pan, D. C. Tsui, L. N. Pfeiffer, K. W. West, Phys. Rev. Lett. 102, 216801 (2009). doi:10.1103/PhysRevLett.102.216801",
+   "url": "https://doi.org/10.1103/PhysRevLett.102.216801"
+  },
+  {
+   "text": "Y. Li, J. Chen, R. Wang, Y. Zhang, Y. Deng, J. Xie, X. Kou, Y. Liu, T. Liang, arXiv:2509.08701 (2025), CC BY. arXiv:2509.08701",
+   "url": "https://arxiv.org/abs/2509.08701"
+  },
+  {
+   "text": "J. Yu, H. Han, K. G. Wolinski, R. Fan, A. S. Mohammadi, T. Wang, T. Wang, L. Cohen, K. Watanabe, T. Taniguchi, A. F. Young, M. P. Zaletel, A. Yazdani, arXiv:2511.00156 (2025), CC BY. arXiv:2511.00156",
+   "url": "https://arxiv.org/abs/2511.00156"
+  },
+  {
+   "text": "P. T. Madathil, K. A. Villegas Rosales, C. T. Tai, Y. J. Chung, L. N. Pfeiffer, K. W. West, K. W. Baldwin, M. Shayegan, arXiv:2306.03704 (2023), CC BY. arXiv:2306.03704",
+   "url": "https://arxiv.org/abs/2306.03704"
+  },
+  {
+   "text": "D. Tong, Lectures on the Quantum Hall Effect (2016). arXiv:1606.06687",
+   "url": "https://arxiv.org/abs/1606.06687"
+  },
+  {
+   "text": "S. M. Girvin, The Quantum Hall Effect: Novel Excitations and Broken Symmetries (1999). arXiv:cond-mat/9907002",
+   "url": "https://arxiv.org/abs/cond-mat/9907002"
+  }
+ ]
+}

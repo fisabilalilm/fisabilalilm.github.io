@@ -1,0 +1,166 @@
+{
+ "course": {
+  "ar": "المادة الطوبولوجية: من الصفر إلى حدود البحث",
+  "en": "Topological matter: from zero to the edge of research"
+ },
+ "kind": "problems",
+ "session": 5,
+ "lectures": [
+  9,
+  10
+ ],
+ "title": {
+  "ar": "جلسة المسائل الخامسة: سبع مسائل من المحاضرتين 9 و10",
+  "en": "Problem session 5: seven problems from Lectures 9 and 10"
+ },
+ "question": {
+  "ar": "كيف تتقدّم الموجة إلى اليمين، وتنتقل الإلكترونات إلى اليسار؟",
+  "en": "How can a wave move to the right while the electrons move to the left?"
+ },
+ "needs": {
+  "ar": "المحاضرتان التاسعة والعاشرة",
+  "en": "Lectures 9 and 10"
+ },
+ "summary": {
+  "ar": [
+   "موجة من الجهد تتحرّك إلى اليمين على صفّ من الذرّات، والإلكترونات تنتقل إلى اليسار. كيف؟ السبب هو نفسه الذي يجعل العجلة في الأفلام تبدو كأنّها تدور إلى الخلف. هذه واحدة من سبع مسائل من المحاضرتين التاسعة والعاشرة، نحلّها سطرًا سطرًا.",
+   "الطريقة واحدة في كلّ مسألة: ما نعرف، وما نريد، ثمّ الحلّ، ثمّ الشكّ في الجواب بالحاسوب وبحالة نعرف جوابها. بعد كلّ سؤال سكتة قصيرة: أوقفوا الفيديو، وحاولوا وحدكم."
+  ],
+  "en": [
+   "A wave of potential moves to the right along a row of atoms, and the electrons move to the left. How? The reason is the same one that makes a wheel in a film seem to turn backward. This is one of seven problems from Lectures 9 and 10, solved line by line.",
+   "Every problem follows the same method: what we know, what we want, the solution, then doubt, with a computer and with a case whose answer we know. After each question there is a short silence: pause the video and try it on your own."
+  ]
+ },
+ "results": [
+  {
+   "ar": "تضعف حالة الحافّة (edge state) من خليّة إلى التالية بنسبة الجسرين، فتكفي خلايا قليلة لتحوي احتمالها كلّه تقريبًا",
+   "en": "The edge state decays from cell to cell with the ratio of the two bridges, so a few cells hold almost all of its probability"
+  },
+  {
+   "ar": "في الصفّ القصير ينتقل الإلكترون من طرف إلى طرف بالعبور النفقيّ (quantum tunnelling)، وكلّ خليّة تطيل الزمن بالنسبة نفسها",
+   "en": "In a short row an electron goes from end to end by quantum tunnelling, and every cell lengthens the time by the same factor"
+  },
+  {
+   "ar": "حالتان عند طرف واحد لا ينشقّ مستواهما، ما دام التناظر الكيراليّ (chiral symmetry) قائمًا",
+   "en": "Two states at one end do not split as long as chiral symmetry holds"
+  },
+  {
+   "ar": "شحنة السوليتون (fractional charge) هي الزاوية التي يدورها المتّجه d بين الجانبين، مقيسة بالدورات",
+   "en": "The charge of a soliton (fractional charge) is the angle through which the vector d turns between the two sides, measured in turns"
+  },
+  {
+   "ar": "لا تنقل المضخّة إلكترونات إلّا إذا دار الطريق حول نقطة انغلاق الفجوة، واتّجاه الدوران يحدّد اتّجاه الانتقال",
+   "en": "A pump moves electrons only if the way goes around the closing point of the gap, and the sense of the turn sets the direction"
+  },
+  {
+   "ar": "عدد المضخّة C يحقّق: C في p يساوي 1 زائد مضاعف لـ q، فقد تنتقل الإلكترونات عكس الموجة (aliasing)",
+   "en": "The number C of the pump obeys: C times p equals 1 plus a multiple of q, so the electrons can move against the wave (aliasing)"
+  },
+  {
+   "ar": "نصف دورة من المضخّة في نصف الصفّ تترك عند الحدّ نصف شحنة الإلكترون، وهي شحنة السوليتون",
+   "en": "Half a round of the pump in half of the row leaves half the charge of the electron at the border: the charge of the soliton"
+  }
+ ],
+ "video": {
+  "youtube_id": "uZyX7VqgJLw",
+  "premiere": "2027-02-07T18:00:00Z",
+  "title_ar": "الموجة تتقدّم والإلكترونات ترجع! كيف؟ سبع مسائل محلولة | المادة الطوبولوجية، جلسة المسائل 5",
+  "title_en": "The wave goes forward, the electrons go back! | Topological Matter, problems 5 (in Arabic)",
+  "language": "ar",
+  "duration_s": 1056.4,
+  "private": true
+ },
+ "chapters": [
+  {
+   "t": 0,
+   "ar": "سبع مسائل من الحافّة إلى المضخّة",
+   "en": "From the edge to the pump"
+  },
+  {
+   "t": 44,
+   "ar": "المسألة 1: إلى أين تمتدّ حالة الحافّة؟",
+   "en": "Problem 1: how far does the edge state reach?"
+  },
+  {
+   "t": 173,
+   "ar": "المسألة 2: من طرف إلى طرف",
+   "en": "Problem 2: from one end to the other"
+  },
+  {
+   "t": 317,
+   "ar": "المسألة 3: حالتان عند طرف واحد",
+   "en": "Problem 3: two states at one end"
+  },
+  {
+   "t": 438,
+   "ar": "المسألة 4: سوليتون شحنته ثلث",
+   "en": "Problem 4: a soliton with the charge of a third"
+  },
+  {
+   "t": 580,
+   "ar": "المسألة 5: أيّ الطرق يضخّ؟",
+   "en": "Problem 5: which ways pump?"
+  },
+  {
+   "t": 728,
+   "ar": "المسألة 6: الموجة إلى اليمين، والإلكترونات إلى اليسار",
+   "en": "Problem 6: the wave to the right, the electrons to the left"
+  },
+  {
+   "t": 870,
+   "ar": "المسألة 7: نصف دورة",
+   "en": "Problem 7: half a round"
+  },
+  {
+   "t": 994,
+   "ar": "ثلاث عادات",
+   "en": "Three habits"
+  }
+ ],
+ "files": [
+  {
+   "kind": "code",
+   "name": "P05_code.zip",
+   "bytes": 5767,
+   "ar": "حساب مستقلّ لكلّ جواب",
+   "en": "An independent calculation of every answer"
+  },
+  {
+   "kind": "cover",
+   "name": "P05_cover.jpg",
+   "bytes": 268571
+  },
+  {
+   "kind": "captions_ar",
+   "name": "P05_ar.srt",
+   "bytes": 24863
+  },
+  {
+   "kind": "captions_en",
+   "name": "P05_en.srt",
+   "bytes": 22646
+  }
+ ],
+ "references": [
+  {
+   "text": "R. Jackiw, C. Rebbi, Phys. Rev. D 13, 3398 (1976)",
+   "url": "https://doi.org/10.1103/PhysRevD.13.3398"
+  },
+  {
+   "text": "J. Goldstone, F. Wilczek, Phys. Rev. Lett. 47, 986 (1981)",
+   "url": "https://doi.org/10.1103/PhysRevLett.47.986"
+  },
+  {
+   "text": "M. J. Rice, E. J. Mele, Phys. Rev. Lett. 49, 1455 (1982)",
+   "url": "https://doi.org/10.1103/PhysRevLett.49.1455"
+  },
+  {
+   "text": "D. J. Thouless, Phys. Rev. B 27, 6083 (1983)",
+   "url": "https://doi.org/10.1103/PhysRevB.27.6083"
+  },
+  {
+   "text": "I. Dana, Y. Avron, J. Zak, J. Phys. C 18, L679 (1985)",
+   "url": "https://doi.org/10.1088/0022-3719/18/22/004"
+  }
+ ]
+}

@@ -1,0 +1,203 @@
+{
+ "course": {
+  "ar": "المادة الطوبولوجية: من الصفر إلى حدود البحث",
+  "en": "Topological matter: from zero to the edge of research"
+ },
+ "kind": "lecture",
+ "lecture": 11,
+ "title": {
+  "ar": "مستويات لانداو: المغناطيس يبني سلّمًا، والمقاعد عليه تعدّ الفيض",
+  "en": "Landau levels: a magnet builds a ladder, and the seats on it count the flux"
+ },
+ "question": {
+  "ar": "في سنة 1879 كان الجواب خطًّا مستقيمًا، وبعد مئة عام صار درجًا يعدّ 1، 2، 3. فمن بنى الدرج؟",
+  "en": "In 1879 the answer was a straight line, a hundred years later it became a staircase that counts 1, 2, 3. Who built it?"
+ },
+ "needs": {
+  "ar": "المحاضرات الأولى والخامسة والسادسة والسابعة، والأعداد المركّبة، والمشتقّة",
+  "en": "Lectures 1, 5, 6 and 7, complex numbers, derivatives"
+ },
+ "summary": {
+  "ar": [
+   "في سنة 1879 وضع طالب ورقة من الذهب أمام مغناطيس، فوجد التيّار ينحرف إلى جانبها، ورسم خطًّا مستقيمًا. وبعد مئة عام أعيدت التجربة، فصار الخطّ درجًا يعدّ: واحد، اثنان، ثلاثة. من بنى هذا الدرج؟",
+   "هذه المحاضرة الحادية عشرة من مقرّر كامل في المادة الطوبولوجية (topological matter)، من الصفر إلى أبحاث اليوم، بالعربية الفصحى، مع البراهين والمحاكاة. تؤثّر في إلكترون واحد قوّة من جانبه فيدور. ثمّ نجعله موجة، فتصير طاقته سلّمًا من المستويات متساوية البعد: مستويات لانداو (Landau levels). ثمّ نعدّ المقاعد في كلّ مستوى، فنجد مقعدًا لكلّ كمّ من الفيض (flux quantum)، مهما كانت المادّة. ثمّ نملأ السلّم ونحسب مقاومة هول (Hall resistance). وفي آخر المحاضرة امتحان لا مجاملة فيه: هل يكفي السلّم ليصنع الدرج؟"
+  ],
+  "en": [
+   "In 1879 a student put a leaf of gold in front of a magnet, found that the current is pushed to its side, and drew a straight line. A hundred years later the experiment was repeated, and the line had become a staircase that counts: one, two, three. Who built these stairs?",
+   "This is the eleventh lecture of a full course on topological matter, from zero to current research, in standard Arabic with English captions, with proofs and simulations. We push one electron from its side, and it turns. We make it a wave, and its energy becomes a ladder with equal steps: the Landau levels. We count the seats in every level and find one seat for each flux quantum, whatever the material. We fill the ladder and compute the Hall resistance. The lecture ends with a hard test: is the ladder enough to make the stairs?"
+  ]
+ },
+ "results": [
+  {
+   "ar": "زمن الدورة في المجال لا يتعلّق بالسرعة. وإذا أضفنا مجالًا كهربائيًّا انزلقت دائرة الإلكترون إلى الجانب، بسرعة واحدة للجميع (drift velocity)",
+   "en": "The time of one turn in the field does not depend on the speed. In an electric field the circle drifts sideways, with one speed for all (drift velocity)"
+  },
+  {
+   "ar": "السرعتان في المجال لا تتبادلان، فطاقة الدائرة طاقة نابض، والطاقات سلّم من المستويات متساوية البعد: مستويات لانداو (Landau levels)",
+   "en": "The two speeds in a field do not commute, so the energy of the circle is that of a spring, and the energies are a ladder with equal steps: the Landau levels"
+  },
+  {
+   "ar": "في كلّ مستوى مقعد، أي حالة كمّيّة، لكلّ كمّ من الفيض، مهما كانت المادّة والشكل. والعدد مضبوط على الورقة المغلقة",
+   "en": "In every level there is one seat, one quantum state, for each flux quantum, whatever the material and the shape. On a closed sheet the count is exact"
+  },
+  {
+   "ar": "مقاومة هول (Hall resistance) تعدّ المستويات الممتلئة، ووحدتها من ثابت بلانك وشحنة الإلكترون وحدهما. وفجوة السلّم تبلغ السقف الذي برهنّاه في المحاضرة السابعة",
+   "en": "The Hall resistance counts the full levels, and its unit is made of Planck's constant and the charge of the electron alone. The gap of the ladder reaches the ceiling proved in Lecture 7"
+  },
+  {
+   "ar": "الورقة النظيفة لا تصنع هضبة، مع كلّ تنافر وعند كلّ درجة حرارة: ثبات غاليليو (Galilean invariance). فالهضبة تحتاج إلى الشوائب (impurities)",
+   "en": "A clean sheet makes no plateau, with any repulsion and at any temperature: Galilean invariance. The plateau needs impurities"
+  },
+  {
+   "ar": "والدوران يصنع مقاعد كالمغناطيس، ولهذا نزلت سحابة ذرّات لا شحنة لها إلى أدنى مستويات لانداو حين أداروها",
+   "en": "Rotation makes seats just like a magnet, and so a cloud of atoms without charge came down to the lowest Landau level when it was spun"
+  }
+ ],
+ "video": {
+  "youtube_id": "BR3Dos_Hy8U",
+  "premiere": "2027-02-08T18:00:00Z",
+  "title_ar": "هذا المغناطيس يبني سلّمًا للإلكترونات | المادة الطوبولوجية، المحاضرة 11",
+  "title_en": "This magnet builds a ladder for electrons | Topological Matter, Lecture 11 (in Arabic)",
+  "language": "ar",
+  "duration_s": 1599.9,
+  "private": true
+ },
+ "chapters": [
+  {
+   "t": 0,
+   "ar": "خطّ صار درجًا",
+   "en": "A line became a staircase"
+  },
+  {
+   "t": 130,
+   "ar": "القوّة من الجانب",
+   "en": "The force from the side"
+  },
+  {
+   "t": 374,
+   "ar": "سلّم من المستويات",
+   "en": "A ladder of levels"
+  },
+  {
+   "t": 751,
+   "ar": "المقاعد",
+   "en": "The seats"
+  },
+  {
+   "t": 1018,
+   "ar": "كم مستوى امتلأ؟",
+   "en": "How many levels are full?"
+  },
+  {
+   "t": 1232,
+   "ar": "الخطّ يبقى مستقيمًا",
+   "en": "The line stays straight"
+  },
+  {
+   "t": 1425,
+   "ar": "السبورة كلّها",
+   "en": "The whole board"
+  }
+ ],
+ "files": [
+  {
+   "kind": "notes",
+   "name": "L11_notes.pdf",
+   "bytes": 332160,
+   "ar": "النصّ الكامل مع ثلاث عشرة مبرهنة وتمهيديّتين وبراهينها، وخمسة أشكال، وستّ مسائل مع حلولها، والمراجع",
+   "en": "Full text with thirteen theorems, two lemmas and their proofs, five figures, six problems with solutions, references"
+  },
+  {
+   "kind": "code",
+   "name": "L11_code.zip",
+   "bytes": 889593,
+   "ar": "محاكاة موجة إلكترون في المجال، ومنها عنزة تعود بعد دورة، وعدّ المقاعد على أوراق مغلقة مع الشوائب ومن غيرها، وحشد من ستّة وثلاثين إلكترونًا يدفع بعضها بعضًا، ومقاومة هول في 72 ورقة فيها شوائب، ورسم كلّ الأشكال",
+   "en": "Simulation of the wave of an electron in the field, with a goat that comes back after one turn, a count of the seats on closed sheets with and without impurities, a crowd of 36 electrons that push each other, the Hall resistance of 72 sheets with impurities, and all figures"
+  },
+  {
+   "kind": "cover",
+   "name": "L11_cover.jpg",
+   "bytes": 243932
+  },
+  {
+   "kind": "captions_ar",
+   "name": "L11_ar.srt",
+   "bytes": 37931
+  },
+  {
+   "kind": "captions_en",
+   "name": "L11_en.srt",
+   "bytes": 35343
+  }
+ ],
+ "references": [
+  {
+   "text": "E. H. Hall, Am. J. Math. 2, 287 (1879). doi:10.2307/2369245",
+   "url": "https://doi.org/10.2307/2369245"
+  },
+  {
+   "text": "K. v. Klitzing, G. Dorda, M. Pepper, Phys. Rev. Lett. 45, 494 (1980). doi:10.1103/PhysRevLett.45.494",
+   "url": "https://doi.org/10.1103/PhysRevLett.45.494"
+  },
+  {
+   "text": "G. Dresselhaus, A. F. Kip, C. Kittel, Phys. Rev. 98, 368 (1955). doi:10.1103/PhysRev.98.368",
+   "url": "https://doi.org/10.1103/PhysRev.98.368"
+  },
+  {
+   "text": "L. Landau, Z. Phys. 64, 629 (1930). doi:10.1007/BF01397213",
+   "url": "https://doi.org/10.1007/BF01397213"
+  },
+  {
+   "text": "V. Fock, Z. Phys. 47, 446 (1928). doi:10.1007/BF01390750",
+   "url": "https://doi.org/10.1007/BF01390750"
+  },
+  {
+   "text": "J. Deng, Y. Sun, D. Pimenov, T. Taniguchi, K. Watanabe, E. J. Mueller, X. Liu, arXiv:2606.25036 (2026), CC BY. arXiv:2606.25036",
+   "url": "https://arxiv.org/abs/2606.25036"
+  },
+  {
+   "text": "P. Schattschneider, T. Schachinger, M. Stöger-Pollach, S. Löffler, A. Steiger-Thirsfeld, K. Y. Bliokh, F. Nori, Nat. Commun. 5, 4586 (2014), CC BY. doi:10.1038/ncomms5586",
+   "url": "https://doi.org/10.1038/ncomms5586"
+  },
+  {
+   "text": "L. Schubnikow, W. J. de Haas, Nature 126, 500 (1930). doi:10.1038/126500a0",
+   "url": "https://doi.org/10.1038/126500a0"
+  },
+  {
+   "text": "Y. Onishi, L. Fu, Phys. Rev. X 14, 011052 (2024), CC BY. doi:10.1103/PhysRevX.14.011052",
+   "url": "https://doi.org/10.1103/PhysRevX.14.011052"
+  },
+  {
+   "text": "W. Kohn, Phys. Rev. 123, 1242 (1961). doi:10.1103/PhysRev.123.1242",
+   "url": "https://doi.org/10.1103/PhysRev.123.1242"
+  },
+  {
+   "text": "Q. Niu, D. J. Thouless, Y.-S. Wu, Phys. Rev. B 31, 3372 (1985). doi:10.1103/PhysRevB.31.3372",
+   "url": "https://doi.org/10.1103/PhysRevB.31.3372"
+  },
+  {
+   "text": "T. Fukui, Y. Hatsugai, H. Suzuki, J. Phys. Soc. Jpn. 74, 1674 (2005). doi:10.1143/JPSJ.74.1674",
+   "url": "https://doi.org/10.1143/JPSJ.74.1674"
+  },
+  {
+   "text": "BIPM, The International System of Units, 9th edition (2019). bipm.org",
+   "url": "https://www.bipm.org/en/publications/si-brochure"
+  },
+  {
+   "text": "R. J. Fletcher, A. Shaffer, C. C. Wilson, P. B. Patel, Z. Yan, V. Crépel, B. Mukherjee, M. W. Zwierlein, Science 372, 1318 (2021). doi:10.1126/science.aba7202",
+   "url": "https://doi.org/10.1126/science.aba7202"
+  },
+  {
+   "text": "K. S. Novoselov, Z. Jiang, Y. Zhang, S. V. Morozov, H. L. Stormer, U. Zeitler, J. C. Maan, G. S. Boebinger, P. Kim, A. K. Geim, Science 315, 1379 (2007). doi:10.1126/science.1137201",
+   "url": "https://doi.org/10.1126/science.1137201"
+  },
+  {
+   "text": "D. Tong, Lectures on the Quantum Hall Effect (2016). arXiv:1606.06687",
+   "url": "https://arxiv.org/abs/1606.06687"
+  },
+  {
+   "text": "S. M. Girvin, The Quantum Hall Effect: Novel Excitations and Broken Symmetries (1999). arXiv:cond-mat/9907002",
+   "url": "https://arxiv.org/abs/cond-mat/9907002"
+  }
+ ]
+}

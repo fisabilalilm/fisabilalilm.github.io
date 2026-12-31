@@ -1,0 +1,223 @@
+{
+ "course": {
+  "ar": "المادة الطوبولوجية: من الصفر إلى حدود البحث",
+  "en": "Topological matter: from zero to the edge of research"
+ },
+ "kind": "lecture",
+ "lecture": 10,
+ "title": {
+  "ar": "مضخّة ثاولس: لفّة حول البئر، وإلكترون واحد بالضبط",
+  "en": "The Thouless pump: one turn round the well, exactly one electron"
+ },
+ "question": {
+  "ar": "تعود السلسلة كما كانت، ومع ذلك عبر كلّ جدار إلكترون واحد. فمن يعدّ؟",
+  "en": "The chain comes back exactly as it was, and yet one electron has crossed every wall. Who counts?"
+ },
+ "needs": {
+  "ar": "المحاضرات السادسة والسابعة والثامنة، والأعداد المركّبة، والتكامل",
+  "en": "Lectures 6, 7 and 8, complex numbers, integrals"
+ },
+ "summary": {
+  "ar": [
+   "أمامكم صورتان لسلسلة من الذرّات، قبل وبعد. الجسور كما كانت، والذرّات كما كانت، والمقاعد المشغولة كما كانت. لا فرق! ومع ذلك عبر كلّ جدار بين الصورتين إلكترون واحد. لا نصفه، ولا واحد وقليل. فمن يعدّ؟",
+   "هذه المحاضرة العاشرة من مقرّر كامل في المادة الطوبولوجية (topological matter)، من الصفر إلى أبحاث اليوم، بالعربية الفصحى، مع البراهين والمحاكاة. ندور حول البئر التي وجدناها في المحاضرة الثامنة، ونعرف مكان الإلكترون في كلّ لحظة: طور بيري (Berry phase) يعطي مكانًا نقيسه بالمسطرة. ثمّ نبرهن أنّ ما يعبر عدد صحيح، وهو عدد تشيرن (Chern number). ثمّ نعرف ما الذي يحمل التيّار (Berry curvature)، وهو صفر في كلّ صورة. ثمّ ندخل المختبر: مضخّة ثاولس (Thouless pump) من ضوء الليزر، وما يفعله بها التنافر، وعدد الأكسدة في الكيمياء."
+  ],
+  "en": [
+   "Two pictures of a chain of atoms, before and after. The bridges are as they were, the atoms are as they were, the filled seats are as they were. No difference! And yet, between the two pictures, one electron has crossed every wall. Not half of one, not one and a bit. Who counts?",
+   "This is the tenth lecture of a full course on topological matter, from zero to current research, in standard Arabic with English captions, with proofs and simulations. We walk round the well that we found in Lecture 8 and follow the place of the electron: the Berry phase gives a place that we read on a ruler. We prove that what crosses is an integer, the Chern number. We find what carries the current, which is zero in every snapshot (Berry curvature). Then we enter the laboratory: a Thouless pump made of laser light, what repulsion does to it, and the oxidation number of chemistry."
+  ]
+ },
+ "results": [
+  {
+   "ar": "نصف الفجوة هو البعد عن البئر على خريطة البارامترين، فكلّ طريق حولها آمن",
+   "en": "Half of the gap is the distance to the well on the map of the two parameters, so every path round it is safe"
+  },
+  {
+   "ar": "مكان رزمة الإلكترون هو طور بيري (Berry phase): زاوية تعطي مكانًا نقيسه بالمسطرة، ومنه الاستقطاب الكهربائيّ (electric polarization)",
+   "en": "The place of the packet of an electron is the Berry phase: an angle that gives a place on a ruler, and with it the electric polarization"
+  },
+  {
+   "ar": "ما يعبر في الدورة عدد صحيح، وهو عدد لفّات الطريق حول البئر، وهو عدد تشيرن (Chern number)، ولو كانت البيوت كلّها مختلفة",
+   "en": "What crosses in one turn is an integer, the number of turns round the well, the Chern number, even when all cells are different"
+  },
+  {
+   "ar": "يحمل التيّارَ ميل صغير في متّجه بلوخ (Bloch vector) لا يظهر في الصور، وسرعته انحناء بيري (Berry curvature) في سرعة تغيّر البارامتر، ولذلك لا يتعلّق العدد بمدّة الدورة",
+   "en": "The current is carried by a small tilt of the Bloch vector that no snapshot shows, its speed is the Berry curvature times the rate of change of the parameter, so the number does not depend on how long the turn takes"
+  },
+  {
+   "ar": "التنافر يقسم البئر بئرين، ويصنع مضخّة لا وجود لها من غيره، وقد رُئيت في زيورخ",
+   "en": "Repulsion splits the well in two and makes a pump that does not exist without it, seen in Zurich"
+  },
+  {
+   "ar": "عدد الأكسدة في الكيمياء (oxidation number) شحنة تنتقل حين ننقل ذرّة إلى مكان جارتها، ولذلك هو عدد صحيح",
+   "en": "The oxidation number of chemistry is the charge that moves when an atom is taken to the place of its neighbour, and so it is an integer"
+  }
+ ],
+ "video": {
+  "youtube_id": "Tj-k2Z9d0jg",
+  "premiere": "2027-02-03T18:00:00Z",
+  "title_ar": "رجع كلّ شيء إلى مكانه، إلّا إلكترونًا واحدًا | المادة الطوبولوجية، المحاضرة 10",
+  "title_en": "Everything came back, except one electron | Topological Matter, Lecture 10 (in Arabic)",
+  "language": "ar",
+  "duration_s": 1372.0,
+  "private": true
+ },
+ "chapters": [
+  {
+   "t": 0,
+   "ar": "لعبة الفروق",
+   "en": "Spot the difference"
+  },
+  {
+   "t": 111,
+   "ar": "دورة حول البئر",
+   "en": "A walk round the well"
+  },
+  {
+   "t": 329,
+   "ar": "أين الإلكترون؟",
+   "en": "Where is the electron?"
+  },
+  {
+   "t": 528,
+   "ar": "واحد بالضبط",
+   "en": "Exactly one"
+  },
+  {
+   "t": 775,
+   "ar": "ما الذي يحمل التيّار؟",
+   "en": "What carries the current?"
+  },
+  {
+   "t": 961,
+   "ar": "المضخّة في المختبر",
+   "en": "The pump in the laboratory"
+  },
+  {
+   "t": 1198,
+   "ar": "السبورة كلها",
+   "en": "The whole board"
+  }
+ ],
+ "files": [
+  {
+   "kind": "notes",
+   "name": "L10_notes.pdf",
+   "bytes": 454171,
+   "ar": "النصّ الكامل مع ثماني عشرة مبرهنة وتمهيديّة وبراهينها، وسبعة أشكال، وسبع مسائل مع حلولها، والمراجع",
+   "en": "Full text with eighteen theorems, one lemma and their proofs, seven figures, seven problems with solutions, references"
+  },
+  {
+   "kind": "code",
+   "name": "L10_code.zip",
+   "bytes": 2434895,
+   "ar": "محاكاة رزم النطاق الممتلئ ومكانها أثناء الدورة، و300 صفّ عشوائيّ، ومعادلة شرودنغر لدورة كاملة وأثر العجلة، وسلسلة لها طرفان، وحالة الإلكترونات كلّها معًا مع التنافر، ورسم كلّ الأشكال",
+   "en": "Simulation of the packets of a full band and their place during the turn, 300 random rows, Schroedinger's equation for a whole turn and the effect of haste, a chain with two ends, the exact state of all electrons with repulsion, and all figures"
+  },
+  {
+   "kind": "cover",
+   "name": "L10_cover.jpg",
+   "bytes": 292720
+  },
+  {
+   "kind": "captions_ar",
+   "name": "L10_ar.srt",
+   "bytes": 32509
+  },
+  {
+   "kind": "captions_en",
+   "name": "L10_en.srt",
+   "bytes": 31680
+  }
+ ],
+ "references": [
+  {
+   "text": "A.-S. Walter, Z. Zhu, M. Gächter, J. Minguzzi, S. Roschinski, K. Sandholzer, K. Viebahn, T. Esslinger, Nature Phys. 19, 1471 (2023), CC BY. doi:10.1038/s41567-023-02145-w",
+   "url": "https://doi.org/10.1038/s41567-023-02145-w"
+  },
+  {
+   "text": "M. Lohse, C. Schweizer, O. Zilberberg, M. Aidelsburger, I. Bloch, Nature Phys. 12, 350 (2016). doi:10.1038/nphys3584",
+   "url": "https://doi.org/10.1038/nphys3584"
+  },
+  {
+   "text": "S. Nakajima et al., Nature Phys. 12, 296 (2016). doi:10.1038/nphys3622",
+   "url": "https://doi.org/10.1038/nphys3622"
+  },
+  {
+   "text": "M. J. Rice, E. J. Mele, Phys. Rev. Lett. 49, 1455 (1982). doi:10.1103/PhysRevLett.49.1455",
+   "url": "https://doi.org/10.1103/PhysRevLett.49.1455"
+  },
+  {
+   "text": "G. H. Wannier, Phys. Rev. 52, 191 (1937). doi:10.1103/PhysRev.52.191",
+   "url": "https://doi.org/10.1103/PhysRev.52.191"
+  },
+  {
+   "text": "W. Kohn, Phys. Rev. 115, 809 (1959). doi:10.1103/PhysRev.115.809",
+   "url": "https://doi.org/10.1103/PhysRev.115.809"
+  },
+  {
+   "text": "R. D. King-Smith, D. Vanderbilt, Phys. Rev. B 47, 1651 (1993). doi:10.1103/PhysRevB.47.1651",
+   "url": "https://doi.org/10.1103/PhysRevB.47.1651"
+  },
+  {
+   "text": "R. Resta, Rev. Mod. Phys. 66, 899 (1994). doi:10.1103/RevModPhys.66.899",
+   "url": "https://doi.org/10.1103/RevModPhys.66.899"
+  },
+  {
+   "text": "D. J. Thouless, Phys. Rev. B 27, 6083 (1983). doi:10.1103/PhysRevB.27.6083",
+   "url": "https://doi.org/10.1103/PhysRevB.27.6083"
+  },
+  {
+   "text": "E. M. Purcell, Am. J. Phys. 45, 3 (1977). doi:10.1119/1.10903",
+   "url": "https://doi.org/10.1119/1.10903"
+  },
+  {
+   "text": "R. Resta, Phys. Rev. Lett. 80, 1800 (1998). doi:10.1103/PhysRevLett.80.1800",
+   "url": "https://doi.org/10.1103/PhysRevLett.80.1800"
+  },
+  {
+   "text": "L. Privitera, A. Russomanno, R. Citro, G. E. Santoro, Phys. Rev. Lett. 120, 106601 (2018). doi:10.1103/PhysRevLett.120.106601",
+   "url": "https://doi.org/10.1103/PhysRevLett.120.106601"
+  },
+  {
+   "text": "K. Viebahn, A.-S. Walter, E. Bertok, Z. Zhu, M. Gächter, A. A. Aligia, F. Heidrich-Meisner, T. Esslinger, Phys. Rev. X 14, 021049 (2024), CC BY. doi:10.1103/PhysRevX.14.021049",
+   "url": "https://doi.org/10.1103/PhysRevX.14.021049"
+  },
+  {
+   "text": "E. Bertok, F. Heidrich-Meisner, A. A. Aligia, Phys. Rev. B 106, 045141 (2022). doi:10.1103/PhysRevB.106.045141",
+   "url": "https://doi.org/10.1103/PhysRevB.106.045141"
+  },
+  {
+   "text": "L. Jiang, S. V. Levchenko, A. M. Rappe, Phys. Rev. Lett. 108, 166403 (2012). doi:10.1103/PhysRevLett.108.166403",
+   "url": "https://doi.org/10.1103/PhysRevLett.108.166403"
+  },
+  {
+   "text": "F. Grasselli, S. Baroni, Nature Phys. 15, 967 (2019). doi:10.1038/s41567-019-0562-0",
+   "url": "https://doi.org/10.1038/s41567-019-0562-0"
+  },
+  {
+   "text": "Bureau International des Poids et Mesures, The International System of Units (SI), 9th edition (2019). bipm.org/en/publications/si-brochure",
+   "url": "https://www.bipm.org/en/publications/si-brochure"
+  },
+  {
+   "text": "Q. Niu, Phys. Rev. Lett. 64, 1812 (1990). doi:10.1103/PhysRevLett.64.1812",
+   "url": "https://doi.org/10.1103/PhysRevLett.64.1812"
+  },
+  {
+   "text": "N. Marzari, A. A. Mostofi, J. R. Yates, I. Souza, D. Vanderbilt, Rev. Mod. Phys. 84, 1419 (2012). doi:10.1103/RevModPhys.84.1419",
+   "url": "https://doi.org/10.1103/RevModPhys.84.1419"
+  },
+  {
+   "text": "Q. Niu, D. J. Thouless, J. Phys. A 17, 2453 (1984). doi:10.1088/0305-4470/17/12/016",
+   "url": "https://doi.org/10.1088/0305-4470/17/12/016"
+  },
+  {
+   "text": "R. Citro, M. Aidelsburger, Nature Rev. Phys. 5, 87 (2023). doi:10.1038/s42254-022-00545-0",
+   "url": "https://doi.org/10.1038/s42254-022-00545-0"
+  },
+  {
+   "text": "L. Peralta Gavensky, A. A. Markov, A. M. Nikishin, N. Goldman, P. S. Cornaglia, arXiv:2612.37782 (2026). arXiv:2612.37782",
+   "url": "https://arxiv.org/abs/2612.37782"
+  }
+ ]
+}

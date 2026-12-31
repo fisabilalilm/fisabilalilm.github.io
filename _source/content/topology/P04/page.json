@@ -1,0 +1,158 @@
+{
+ "course": {
+  "ar": "المادة الطوبولوجية: من الصفر إلى حدود البحث",
+  "en": "Topological matter: from zero to the edge of research"
+ },
+ "kind": "problems",
+ "session": 4,
+ "lectures": [
+  7,
+  8
+ ],
+ "title": {
+  "ar": "جلسة المسائل الرابعة: سبع مسائل من المحاضرتين 7 و8",
+  "en": "Problem session 4: seven problems from Lectures 7 and 8"
+ },
+ "question": {
+  "ar": "لماذا في كرة القدم اثنا عشر مخمّسًا، ولا يمكن أن يكون فيها أحد عشر؟",
+  "en": "Why does a football have twelve pentagons, and why can it never have eleven?"
+ },
+ "needs": {
+  "ar": "المحاضرتان السابعة والثامنة",
+  "en": "Lectures 7 and 8"
+ },
+ "summary": {
+  "ar": [
+   "في كرة القدم اثنا عشر مخمّسًا. هل نصنع كرة فيها أحد عشر؟ لا، مهما كان عدد المسدّسات، ونبرهن ذلك في ثلاثة أسطر. هذه واحدة من سبع مسائل من المحاضرتين السابعة والثامنة، نحلّها سطرًا سطرًا.",
+   "الطريقة واحدة في كلّ مسألة: ما نعرف، وما نريد، ثمّ الحلّ، ثمّ الشكّ في الجواب بالحاسوب وبحالة نعرف جوابها. بعد كلّ سؤال سكتة قصيرة: أوقفوا الفيديو، وحاولوا وحدكم."
+  ],
+  "en": [
+   "A football has twelve pentagons. Can we make a ball with eleven? No, whatever the number of hexagons, and three lines prove it. This is one of seven problems from Lectures 7 and 8, solved line by line.",
+   "Every problem follows the same method: what we know, what we want, the solution, then doubt, with a computer and with a case whose answer we know. After each question there is a short silence: pause the video and try it on your own."
+  ]
+ },
+ "results": [
+  {
+   "ar": "كلّ كرة من مخمّسات ومسدّسات فيها اثنا عشر مخمّسًا، مهما كان عدد المسدّسات (Euler's formula)",
+   "en": "Every ball of pentagons and hexagons has twelve pentagons, whatever the number of hexagons (Euler's formula)"
+  },
+  {
+   "ar": "نقيس انحناء سطح ولا نغادره: من نقص محيط دائرة صغيرة (Gaussian curvature)",
+   "en": "The curvature of a surface is measured without leaving it, from the missing circumference of a small circle (Gaussian curvature)"
+  },
+  {
+   "ar": "متوسّط إزاحة الإلكترونات إلى الجانب في دورة بلوخ هو عدد تشيرن (Chern number) مضروبًا في طول الخليّة",
+   "en": "The average sideways displacement of the electrons in one Bloch round is the Chern number times the length of the cell"
+  },
+  {
+   "ar": "للفجوة سقف تحدّده كثافة الإلكترونات، ولا يوجد إلّا إذا كان عدد تشيرن غير الصفر",
+   "en": "The gap has an upper bound set by the density of electrons, and it exists only if the Chern number is not zero"
+  },
+  {
+   "ar": "صفّ فيه ذرّة أولى زائدة له مستوى عند الصفر بالضبط، مهما كانت الجسور (zero mode)",
+   "en": "A row with one extra first atom has a level exactly at zero energy, whatever the bridges (zero mode)"
+  },
+  {
+   "ar": "عدد اللفّات (winding number) هو عدد جذور كثيرة الحدود داخل دائرة الوحدة",
+   "en": "The winding number is the number of roots of a polynomial inside the unit circle"
+  },
+  {
+   "ar": "دورة حول نقطة انغلاق الفجوة تزيد طور زاك (Zak phase) دورة كاملة، وهذه مضخّة ثاولس (Thouless pump)",
+   "en": "A round about the closing point of the gap changes the Zak phase by a full turn: the Thouless pump"
+  }
+ ],
+ "video": {
+  "youtube_id": "7anhVJXyPLA",
+  "premiere": "2027-01-31T18:00:00Z",
+  "title_ar": "كرة القدم فيها 12 مخمّسًا دائمًا! لماذا؟ سبع مسائل محلولة | المادة الطوبولوجية، جلسة المسائل 4",
+  "title_en": "Every football has 12 pentagons. Why never 11? | Topological Matter, problems 4 (in Arabic)",
+  "language": "ar",
+  "duration_s": 1039.9,
+  "private": true
+ },
+ "chapters": [
+  {
+   "t": 0,
+   "ar": "سبع مسائل، وأعداد لا تتغيّر",
+   "en": "Three surfaces and one row"
+  },
+  {
+   "t": 44,
+   "ar": "المسألة 1: كم مخمّسًا في الكرة؟",
+   "en": "Problem 1: how many pentagons in the ball?"
+  },
+  {
+   "t": 187,
+   "ar": "المسألة 2: نملة تقيس الانحناء",
+   "en": "Problem 2: an ant measures curvature"
+  },
+  {
+   "t": 321,
+   "ar": "المسألة 3: قوّة إلى الأمام، وإزاحة إلى الجانب",
+   "en": "Problem 3: a displacement to the side"
+  },
+  {
+   "t": 467,
+   "ar": "المسألة 4: سقف الفجوة بالأعداد",
+   "en": "Problem 4: the ceiling of the gap"
+  },
+  {
+   "t": 589,
+   "ar": "المسألة 5: صفّ فيه ذرّة زائدة",
+   "en": "Problem 5: one atom too many"
+  },
+  {
+   "t": 709,
+   "ar": "المسألة 6: جسر ثالث",
+   "en": "Problem 6: a third bridge"
+  },
+  {
+   "t": 844,
+   "ar": "المسألة 7: طور يتغيّر بالتدريج",
+   "en": "Problem 7: a phase that changes"
+  },
+  {
+   "t": 979,
+   "ar": "ثلاث عادات",
+   "en": "Three habits"
+  }
+ ],
+ "files": [
+  {
+   "kind": "code",
+   "name": "P04_code.zip",
+   "bytes": 6554,
+   "ar": "حساب مستقلّ لكلّ جواب",
+   "en": "An independent calculation of every answer"
+  },
+  {
+   "kind": "cover",
+   "name": "P04_cover.jpg",
+   "bytes": 196285
+  },
+  {
+   "kind": "captions_ar",
+   "name": "P04_ar.srt",
+   "bytes": 24674
+  },
+  {
+   "kind": "captions_en",
+   "name": "P04_en.srt",
+   "bytes": 22430
+  }
+ ],
+ "references": [
+  {
+   "text": "Y. Onishi, L. Fu, Phys. Rev. X 14, 011052 (2024)",
+   "url": "https://doi.org/10.1103/PhysRevX.14.011052"
+  },
+  {
+   "text": "J. Zak, Phys. Rev. Lett. 62, 2747 (1989)",
+   "url": "https://doi.org/10.1103/PhysRevLett.62.2747"
+  },
+  {
+   "text": "D. J. Thouless, Phys. Rev. B 27, 6083 (1983)",
+   "url": "https://doi.org/10.1103/PhysRevB.27.6083"
+  }
+ ]
+}

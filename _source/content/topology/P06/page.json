@@ -1,0 +1,174 @@
+{
+ "course": {
+  "ar": "المادة الطوبولوجية: من الصفر إلى حدود البحث",
+  "en": "Topological matter: from zero to the edge of research"
+ },
+ "kind": "problems",
+ "session": 6,
+ "lectures": [
+  11,
+  12
+ ],
+ "title": {
+  "ar": "جلسة المسائل السادسة: سبع مسائل من المحاضرتين 11 و12",
+  "en": "Problem session 6: seven problems from Lectures 11 and 12"
+ },
+ "question": {
+  "ar": "كيف نصنع مستويات لانداو لذرّات بلا شحنة، وبلا مغناطيس؟",
+  "en": "How can we make Landau levels for atoms without charge, and without a magnet?"
+ },
+ "needs": {
+  "ar": "المحاضرتان الحادية عشرة والثانية عشرة",
+  "en": "Lectures 11 and 12"
+ },
+ "summary": {
+  "ar": [
+   "ذرّة الصوديوم بلا شحنة، فلا يحرفها المجال المغناطيسيّ كما يحرف الإلكترون. ومع ذلك نستطيع أن نجعلها تدور كما يدور الإلكترون في المجال، وأن نصنع لها مستويات لانداو، بلا مغناطيس. كيف؟ هذه واحدة من سبع مسائل من المحاضرتين الحادية عشرة والثانية عشرة.",
+   "الطريقة واحدة في كلّ مسألة: ما نعرف، وما نريد، ثمّ الحلّ، ثمّ الشكّ في الجواب بالحاسوب. بعد كلّ سؤال سكتة قصيرة: أوقفوا الفيديو، وحاولوا وحدكم."
+  ],
+  "en": [
+   "A sodium atom has no charge, so a magnetic field does not bend its path the way it bends the path of an electron. Still, we can make it move in circles like an electron in a field, and give it Landau levels, without a magnet. How? This is one of seven problems from Lectures 11 and 12.",
+   "Every problem follows the same method: what we know, what we want, the solution, then doubt, with a computer. After each question there is a short silence: pause the video and try it on your own."
+  ]
+ },
+ "results": [
+  {
+   "ar": "في طبقة حقيقيّة من زرنيخيد الغاليوم تكتمل الدورة أكثر من مئة مرّة قبل الاصطدام، وعدد المقاعد في مستوى لانداو (Landau level) من المجال وحده لا من الكتلة",
+   "en": "In a real layer of gallium arsenide the round is completed more than a hundred times before a collision, and the number of seats in a Landau level comes from the field alone, not from the mass"
+  },
+  {
+   "ar": "لم يرَ هول الهضاب في الذهب لأنّ شروطها الثلاثة لم تتحقّق، أمّا ميل خطّه فلا أثر فيه للاصطدامات (Drude model)",
+   "en": "Hall saw no plateaus in gold because their three conditions failed, while the slope of his line carries no trace of the collisions (Drude model)"
+  },
+  {
+   "ar": "قوّة كوريوليس (Coriolis force) تقوم مقام القوّة المغناطيسيّة: نكتب ضعف الكتلة في السرعة الزاويّة بدلًا من الشحنة في المجال",
+   "en": "The Coriolis force takes the place of the magnetic force: twice the mass times the angular velocity replaces the charge times the field"
+  },
+  {
+   "ar": "المشي على الخطّ الكفافيّ بسرعة الانسياق (drift velocity) تقريب، وينتهي حين يزيد انحناء التلّ على حدّ نحسبه",
+   "en": "The walk along a contour line at the drift velocity is an approximation, and it ends when the curvature of the hill exceeds a limit that we calculate"
+  },
+  {
+   "ar": "في لعبة هكس تتساوى ألواح الماء وألواح اليابسة في كلّ حجم، وهذا يفسّر موضع الحالة الممتدّة في منتصف المستوى (percolation)",
+   "en": "In the game of Hex the boards won by water and by land are equal in number at every size, which explains why the extended state lies in the middle of the level (percolation)"
+  },
+  {
+   "ar": "تخرج مقاومة هول من زيادة طاقة الحلقة عند إضافة كمّ واحد من الفيض، ومن قانون فاراداي (Faraday's law)",
+   "en": "The Hall resistance follows from the energy a ring gains with one flux quantum, and from Faraday's law"
+  },
+  {
+   "ar": "المقاومة بين طرفي الشريط هي مقاومة هول، والطاقة تصير حرارة في ركنين متقابلين (hot spots)",
+   "en": "The resistance between the two ends of a strip is the Hall resistance, and the energy turns into heat in two opposite corners (hot spots)"
+  }
+ ],
+ "video": {
+  "youtube_id": "tZrluWx4REQ",
+  "premiere": "2027-02-14T18:00:00Z",
+  "title_ar": "ذرّة بلا شحنة كأنّها في مجال مغناطيسيّ! كيف؟ سبع مسائل محلولة | المادة الطوبولوجية، جلسة المسائل 6",
+  "title_en": "Landau levels without a magnet! 7 problems solved | Topological Matter, problems 6 (in Arabic)",
+  "language": "ar",
+  "duration_s": 1155.5,
+  "private": true
+ },
+ "chapters": [
+  {
+   "t": 0,
+   "ar": "سبع مسائل عن الإلكترون في المجال المغناطيسيّ",
+   "en": "The electron in a magnetic field"
+  },
+  {
+   "t": 44,
+   "ar": "المسألة 1: أعداد طبقة حقيقيّة",
+   "en": "Problem 1: the numbers of a real layer"
+  },
+  {
+   "t": 218,
+   "ar": "المسألة 2: لماذا لم يرَ هول الهضاب؟",
+   "en": "Problem 2: why did Hall see no plateaus?"
+  },
+  {
+   "t": 359,
+   "ar": "المسألة 3: مستويات لانداو بلا مغناطيس",
+   "en": "Problem 3: Landau levels without a magnet"
+  },
+  {
+   "t": 527,
+   "ar": "المسألة 4: إلكترون على تلّ",
+   "en": "Problem 4: an electron on a hill"
+  },
+  {
+   "t": 674,
+   "ar": "المسألة 5: لوح من أربع خلايا",
+   "en": "Problem 5: a board of four cells"
+  },
+  {
+   "t": 817,
+   "ar": "المسألة 6: الهضبة من الطاقة",
+   "en": "Problem 6: the plateau from the energy"
+  },
+  {
+   "t": 958,
+   "ar": "المسألة 7: من طرف إلى طرف",
+   "en": "Problem 7: from one end to the other"
+  },
+  {
+   "t": 1094,
+   "ar": "ثلاث عادات",
+   "en": "Three habits"
+  }
+ ],
+ "files": [
+  {
+   "kind": "code",
+   "name": "P06_code.zip",
+   "bytes": 6107,
+   "ar": "حساب مستقلّ لكلّ جواب",
+   "en": "An independent calculation of every answer"
+  },
+  {
+   "kind": "cover",
+   "name": "P06_cover.jpg",
+   "bytes": 261424
+  },
+  {
+   "kind": "captions_ar",
+   "name": "P06_ar.srt",
+   "bytes": 27257
+  },
+  {
+   "kind": "captions_en",
+   "name": "P06_en.srt",
+   "bytes": 24532
+  }
+ ],
+ "references": [
+  {
+   "text": "K. von Klitzing, G. Dorda, M. Pepper, Phys. Rev. Lett. 45, 494 (1980)",
+   "url": "https://doi.org/10.1103/PhysRevLett.45.494"
+  },
+  {
+   "text": "R. B. Laughlin, Phys. Rev. B 23, 5632 (1981)",
+   "url": "https://doi.org/10.1103/PhysRevB.23.5632"
+  },
+  {
+   "text": "B. I. Halperin, Phys. Rev. B 25, 2185 (1982)",
+   "url": "https://doi.org/10.1103/PhysRevB.25.2185"
+  },
+  {
+   "text": "M. Büttiker, Phys. Rev. B 38, 9375 (1988)",
+   "url": "https://doi.org/10.1103/PhysRevB.38.9375"
+  },
+  {
+   "text": "U. Klaß, W. Dietsche, K. von Klitzing, K. Ploog, Z. Phys. B 82, 351 (1991)",
+   "url": "https://doi.org/10.1007/BF01357178"
+  },
+  {
+   "text": "J. R. Abo-Shaeer, C. Raman, J. M. Vogels, W. Ketterle, Science 292, 476 (2001)",
+   "url": "https://doi.org/10.1126/science.1060182"
+  },
+  {
+   "text": "N. R. Cooper, Adv. Phys. 57, 539 (2008)",
+   "url": "https://doi.org/10.1080/00018730802564122"
+  }
+ ]
+}
