@@ -128,7 +128,8 @@
    "seo_en": "free machine learning course in Arabic",
    "desc_ar": "كورس كامل مجّانيّ بالعربية في الذكاء الاصطناعي (AI) وتعلّم الآلة (Machine learning): 32 محاضرة من الصفر، من عَصَبون واحد (neuron) إلى الشبكات العصبيّة (neural networks) والمُحوِّلات (Transformers) ونموذج لغويّ تبنيه بنفسك.",
    "desc_en": "A complete free course in Arabic on artificial intelligence and machine learning: 32 lectures from zero, from a single neuron to neural networks, Transformers and a small language model that you build yourself.",
-   "workload": "PT15H"
+   "workload": "PT15H",
+   "playlist": "PLGO0wDtPF4pI"
   },
   {
    "slug": "quantum-computing",
@@ -144,7 +145,8 @@
    "seo_en": "free course in Arabic",
    "desc_ar": "كورس كامل مجّانيّ بالعربية في الحوسبة الكمّيّة (Quantum computing): 32 محاضرة من الصفر، من الكيوبت (qubit) والتشابك (entanglement) إلى خوارزميّة شور (Shor's algorithm) وتصحيح الأخطاء الكمّيّة (quantum error correction).",
    "desc_en": "A complete free course in Arabic on quantum computing: 32 lectures from zero, from the qubit and entanglement to Shor's algorithm, Grover's search, quantum error correction and the surface code, with proofs and code.",
-   "workload": "PT16H"
+   "workload": "PT16H",
+   "playlist": "PLP37YP1ru5kk"
   },
   {
    "slug": "quantum",
