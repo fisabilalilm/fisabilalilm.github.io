@@ -72,7 +72,7 @@ def render(p, lang):
 <style>{STYLE}</style><script defer src="/assets/app.js?{JSV}"></script>{ld}</head>
 <body><a class="skip" href="#main">{T("إلى المحتوى", "Skip to content")}</a><header class="site-head"><div class="wrap bar">{brand}<a class="langtoggle" href="{other}" hreflang="{o}" lang="{o}">{'English' if o == 'en' else 'العربية'}</a><nav class="nav" aria-label="{T('الأقسام', 'Sections')}">{nav}</nav></div></header>
 <main id="main">{p['body']}</main>
-<footer class="site-foot"><div class="wrap foot">{brand}<p>{T(SITE["lede_ar"], SITE["lede_en"])}</p><p><a href="{SUB}" rel="noopener">{T("اشترك في قناتنا على يوتيوب", "Subscribe to our YouTube channel")}</a></p></div></footer></body></html>"""
+<footer class="site-foot"><div class="wrap foot">{brand}<p>{T(SITE["lede_ar"], SITE["lede_en"])}</p><p><a href="{SUB}" rel="noopener">{T("اشترك في قناتنا على يوتيوب", "Subscribe to our YouTube channel")}</a></p><p><a href="/scholarship/">{T("منحة للطلّاب (لم تُفتح بعد)", "Student scholarship (not open yet)")}</a></p></div></footer></body></html>"""
     # the language button already points to its exact address: hide it from the link rewriting
     doc = doc.replace(f'class="langtoggle" href="{other}"', 'class="langtoggle" href="\x04"')
     return localize(doc, lang).replace("\x04", other)
@@ -246,15 +246,25 @@ def ccard(c, wide, first=False):
 def questions():
     return block("أسئلة شائعة", "Common questions", "".join(panel(q["q_ar"], q["q_en"], f'<p>{T(q["ar"], q["en"])}</p>') for q in SITE["questions"]))
 
+# The scholarship: a plan for the future (moaz, Jan 1 2027). Apart from the courses; no amount, date, conditions or form until he decides them
+def grant_status(): g = SITE["scholarship"]; return f'<span class="status">{T(g["status_ar"], g["status_en"])}</span>'
+def grant_box(): g = SITE["scholarship"]; return f'<section class="block" id="scholarship"><div class="wrap"><div class="grant"><div><h2>{T(g["ar"], g["en"])}</h2>{grant_status()}<p>{T(g["line_ar"], g["line_en"])}</p></div><a class="btn ghost" href="/scholarship/">{T("عن المنحة", "About the scholarship")}</a></div></div></section>'
+def grant_page():
+    g = SITE["scholarship"]; way = [HOME, (None, "المنحة", "Scholarship")]
+    body = head(g["ar"], g["en"], f'<p class="lede">{T(g["line_ar"], g["line_en"])}</p>{grant_status()}', crumbs(*way)) + '<section class="block"><div class="wrap narrow">' + panel("أين وصلنا؟", "Where things stand", f'<p>{T(g["now_ar"], g["now_en"])}</p>') + panel("كيف تعرف أنّها فُتحت؟", "How you will know it is open", f'<p>{T(g["news_ar"], g["news_en"])}</p><p class="actions"><a class="btn" href="{SUB}" rel="noopener">{T("تابع القناة", "Follow the channel")}</a></p>') + "</div></section>"
+    add("/scholarship/", (f"{g['ar']}، {g['status_ar']}", f"{g['en']} ({g['status_en'].lower()})"), (f"{g['line_ar']} {g['status_ar']}.", f"{g['line_en']} {g['status_en']}."), body, ld=lambda lang: [crumb_ld(lang, way)])
+    INDEX.append({"u": "/scholarship/", "x": 1, "ka": "المنحة", "ke": "Scholarship", "ar": g["ar"], "en": g["en"], "sa": g["status_ar"], "se": g["status_en"], "b": f"{g['line_ar']} {g['line_en']} منحة منح"})
+
 # ---------- the site ----------
 def main():
     global BOTH
-    for g in ["assets", "films", "shorts", "v", "en", "courses"] + [c["slug"] for c in COURSES]: shutil.rmtree(f"{OUT}/{g}", ignore_errors=True)
+    for g in ["assets", "films", "shorts", "v", "en", "courses", "scholarship"] + [c["slug"] for c in COURSES]: shutil.rmtree(f"{OUT}/{g}", ignore_errors=True)
     shutil.copytree(A, f"{OUT}/assets", ignore=shutil.ignore_patterns("*.css")); os.replace(f"{OUT}/assets/favicon.ico", f"{OUT}/favicon.ico"); write(".nojekyll", "")
     order = sorted(VIDEOS.items(), key=lambda kv: kv[1]["date"] or "", reverse=True)
     of = lambda kind: [(i, v) for i, v in order if SHOWS[v["show"]]["kind"] == kind]
-    BOTH = {"/", "/films/", "/shorts/", "/courses/"} | {f"/{c['slug']}/" for c in COURSES} | {f"/{c['slug']}/{x['lecture']}/" for c in COURSES for u in c["data"]["units"] for x in u["lectures"]}
+    BOTH = {"/", "/films/", "/shorts/", "/courses/", "/scholarship/"} | {f"/{c['slug']}/" for c in COURSES} | {f"/{c['slug']}/{x['lecture']}/" for c in COURSES for u in c["data"]["units"] for x in u["lectures"]}
     for c in COURSES: course(c)
+    grant_page()
     many = len(COURSES) > 1; cards = '<div class="cards courses">' + "".join(ccard(c, not many, k == 0) for k, c in enumerate(COURSES)) + "</div>"
     if many: add("/courses/", (f"مقرّرات جامعية مجّانية بالعربية | {SITE['name_ar']}", f"Free university courses in Arabic | {SITE['name_en']}"), ("مقرّرات جامعية كاملة مجّانية بالعربية: " + "، ".join(c["data"]["title"]["ar"] for c in COURSES) + ".", "Complete free university courses taught in Arabic: " + "; ".join(c["data"]["title"]["en"] for c in COURSES) + "."), head("المقرّرات", "Courses", "", crumbs(HOME, (None, "المقرّرات", "Courses"))) + f'<section class="block"><div class="wrap">{cards}</div></section>' + questions(), "course")
     for kind, ar, en, dar, den in (("films", "الأفلام", "Films", "أفلام علمية كرتونية بالعربية الفصحى: ", "Animated science films in standard Arabic: "), ("shorts", "مقاطع قصيرة", "Shorts", "مقاطع علمية قصيرة بالعربية: ", "Short science videos in Arabic: ")):
@@ -286,7 +296,7 @@ def main():
 <form class="search" role="search"><div class="field"><input id="search-input" type="search" autocomplete="off" placeholder="{T("ابحث عن موضوع أو محاضرة", "Search topics")}" aria-label="{T("بحث", "Search")}"><button class="go" type="submit">{T("بحث", "Search")}</button></div><div id="results" aria-live="polite"></div></form></div></section>"""
     body += block("المقرّرات" if many else "المقرّر", "Courses" if many else "The course", cards, "/courses/" if many else "")
     if late: body += block(*NEWEST([p for _, p in late]), '<div class="cards">' + "".join(lcard(*x, len(late) == 1) for x in late) + "</div>", f"/{lead['slug']}/")
-    body += block("الأفلام", "Films", '<div class="cards films">' + "".join(vcard(*x) for x in pick) + "</div>", "/films/") + block("مقاطع قصيرة", "Shorts", '<div class="cards shorts">' + "".join(vcard(*x) for x in shorts[:4]) + "</div>", "/shorts/")
+    body += block("الأفلام", "Films", '<div class="cards films">' + "".join(vcard(*x) for x in pick) + "</div>", "/films/") + block("مقاطع قصيرة", "Shorts", '<div class="cards shorts">' + "".join(vcard(*x) for x in shorts[:4]) + "</div>", "/shorts/") + grant_box()
     org = {"@type": "Organization", "name": SITE["name_ar"], "alternateName": SITE["name_en"], "url": URL + "/", "logo": f"{URL}/assets/logo-512.png", "sameAs": [SITE["youtube"]]}
     add("/", (f"{SITE['name_ar']} | {SITE['home_ar']}", f"{SITE['name_en']} | {SITE['home_en']}"), (SITE["desc_ar"], SITE["desc_en"]), body, "home",
         ld=lambda lang: [{"@type": "WebSite", "name": SITE["name_ar"], "alternateName": [SITE["name_en"], SITE["domain"]], "url": URL + "/", "inLanguage": ["ar", "en"]}, org])

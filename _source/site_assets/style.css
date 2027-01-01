@@ -51,3 +51,6 @@ h1,h2,h3{text-wrap:balance;line-height:1.35;margin:0 0 .5em;font-weight:800} h1{
 .terms{font-family:Inter,system-ui,sans-serif;font-size:.94rem;color:var(--muted);margin:6px 0 0;unicode-bidi:isolate} [dir=rtl] .terms{text-align:right} .lectures .terms{font-size:.84rem;margin:2px 0 0}
 .site-foot{background:var(--ink);color:#cdd7ec;margin-top:44px;padding:30px 0} .site-foot a:not(.brand){color:var(--gold)} .foot p{margin:.7em 0 0}
 @media(max-width:700px){.nav{order:3;width:100%;margin:0;justify-content:space-between}.nav a{padding:6px 10px}.langtoggle{margin-inline-start:auto}.hero{padding:28px 0 34px}.panel{padding:16px}.card.wide{display:flex}.card.wide .body{padding:12px 16px 16px}.card.wide .ct{font-size:1.2rem}.cards.shorts{grid-template-columns:1fr 1fr;gap:12px}.cards.shorts .body{padding:10px 12px 12px}.cards.shorts .ct{font-size:.98rem}.badge{font-size:.76rem}}
+.status{display:inline-block;background:#fff5dd;border:1px solid #f0d695;border-radius:8px;padding:2px 12px;color:#5b3d00;font-weight:800;font-size:.94rem}
+.grant{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center;justify-content:space-between;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px 24px} .grant>div{flex:1 1 320px} .grant h2{margin:0 0 8px} .grant p{margin:10px 0 0;max-width:62ch}
+.panel p a.btn{text-decoration:none}

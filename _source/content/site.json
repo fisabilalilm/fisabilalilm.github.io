@@ -1,4 +1,17 @@
 {
+ "scholarship": {
+  "open": false,
+  "ar": "منحة «في سبيل العلم» للطلّاب",
+  "en": "The Fi Sabil al-Ilm scholarship",
+  "line_ar": "سيُخصَّص مستقبلًا جزء من دخل قناتنا لمنحة دراسيّة للطلّاب، مستقلّة عن المقرّرات.",
+  "line_en": "In the future, part of our channel's revenue will go to a scholarship for students, separate from the courses.",
+  "status_ar": "لم تُفتح بعد",
+  "status_en": "Not open yet",
+  "now_ar": "لا نستقبل طلبات الآن، ولا نطلب من أحد بيانات ولا رسومًا. لم نحدّد بعد قيمة المنحة ولا شروطها ولا موعدها.",
+  "now_en": "We are not taking applications now, and we are not asking anyone for personal details or fees. The amount, the conditions and the date have not been decided yet.",
+  "news_ar": "حين تُفتح المنحة، نعلن ذلك على هذه الصفحة وعلى قناتنا، مع الشروط وطريقة التقديم.",
+  "news_en": "When the scholarship opens, we will announce it on this page and on our channel, with the conditions and how to apply."
+ },
  "domain": "fisabilalilm.com",
  "name_ar": "في سبيل العلم",
  "name_en": "Fi Sabil al-Ilm",
