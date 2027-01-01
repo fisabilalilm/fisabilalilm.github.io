@@ -137,7 +137,11 @@
    "slug": "quantum",
    "kind": "lessons",
    "data": "quantum.json",
-   "guided": {"url": "https://learn.fisabilalilm.com/quantum/", "price": 9, "paying": false},
+   "guided": {
+    "url": "https://learn.fisabilalilm.com/quantum/",
+    "price": 9,
+    "paying": false
+   },
    "playlist": "PLAgzdZjelZa52NdnW8hYCPP6m6U62cPi-",
    "short_ar": "ميكانيكا الكمّ",
    "short_en": "Quantum mechanics",
@@ -150,6 +154,44 @@
    "desc_ar": "كورس كامل مجّانيّ في ميكانيكا الكمّ (Quantum mechanics) بالعربية: 37 درسًا في نحو 29 ساعة، من الدالّة الموجيّة (wave function) إلى ذرّة الهيدروجين (hydrogen atom) واللفّ المغزلي (spin).",
    "desc_en": "A complete free quantum mechanics course in Arabic: 37 lessons, about 29 hours, from the wave function, square wells and the harmonic oscillator to the hydrogen atom and spin.",
    "workload": "PT29H"
+  }
+ ],
+ "questions": [
+  {
+   "q_ar": "أين أدرس ميكانيكا الكمّ بالعربيّة مجّانًا؟",
+   "q_en": "Where can I study quantum mechanics in Arabic for free?",
+   "ar": "في موقع «في سبيل العلم» مقرّر كامل من 37 درسًا مصوّرًا في نحو 29 ساعة. يبدأ من معادلة شرودنغر والدالّة الموجيّة، ويمرّ بالبئر اللانهائيّة والمهتزّ التوافقي وذرّة الهيدروجين واللفّ المغزلي، وينتهي بالإحصاء الكمّيّ. كلّ الفيديوهات مفتوحة للجميع بلا تسجيل.",
+   "en": "Fi Sabil al-Ilm has a complete course of 37 video lessons, about 29 hours. It starts from the Schrödinger equation and the wave function, goes through the infinite well, the harmonic oscillator, the hydrogen atom and spin, and ends with quantum statistics. Every video is open to everyone, without an account."
+  },
+  {
+   "q_ar": "هل يوجد مقرّر في الذكاء الاصطناعي بالعربيّة يشرح الرياضيات؟",
+   "q_en": "Is there an AI course in Arabic that explains the mathematics?",
+   "ar": "نعم. مقرّر «الذكاء الاصطناعي من الصفر» من 32 محاضرة بالعربيّة الفصحى، ويبدأ عرضه يوم 7 يناير 2027. يبدأ من عصبون واحد، ويصل إلى نموذج لغويّ صغير تبنيه بنفسك. مع كلّ محاضرة ملاحظات مكتوبة فيها البراهين، وبرامج تجرّبها، ومسائل مع حلولها.",
+   "en": "Yes. “Artificial intelligence from zero” is a course of 32 lectures in standard Arabic, starting on 7 January 2027. It begins with a single neuron and ends with a small language model that you build yourself. Each lecture comes with written notes that contain the proofs, code to run, and problems with solutions."
+  },
+  {
+   "q_ar": "كيف أتعلّم الحوسبة الكمّيّة بالعربيّة؟",
+   "q_en": "How can I learn quantum computing in Arabic?",
+   "ar": "مقرّر «الحوسبة الكمّيّة من الصفر إلى حدود البحث» من 32 محاضرة، ويبدأ عرضه يوم 5 يناير 2027. يبدأ من الكيوبت، ثمّ التشابك والدوائر الكمّيّة وخوارزميّتي شور وغروفر، ثمّ تصحيح الأخطاء والشفرة السطحيّة. ومعه فيديوهات تحلّ المسائل خطوة خطوة.",
+   "en": "“Quantum computing: from zero to the edge of research” is a course of 32 lectures, starting on 5 January 2027. It begins with the qubit, continues with entanglement, quantum circuits and the algorithms of Shor and Grover, and reaches error correction and the surface code. Extra videos solve the problems step by step."
+  },
+  {
+   "q_ar": "ما المادة الطوبولوجيّة، وأين أدرسها بالعربيّة؟",
+   "q_en": "What is topological matter, and where can I study it in Arabic?",
+   "ar": "المادة الطوبولوجيّة موادّ تحدّد بعضَ خواصّها أعدادٌ صحيحة لا تتغيّر بالشوائب ولا بالتشوّهات الصغيرة، مثل مواصلة هول الكمّيّة. لها عندنا مقرّر من 32 محاضرة، من عدد اللفّات إلى العوازل الطوبولوجيّة وأشباه معادن فايل والأنيونات، ويبدأ عرضه يوم 4 يناير 2027.",
+   "en": "Topological matter is matter in which some properties are fixed by whole numbers that impurities and small deformations do not change, such as the quantized Hall conductance. We have a course of 32 lectures on it, from winding numbers to topological insulators, Weyl semimetals and anyons, starting on 4 January 2027."
+  },
+  {
+   "q_ar": "ماذا أحتاج قبل أن أبدأ؟",
+   "q_en": "What do I need before I start?",
+   "ar": "التفاضل والتكامل والأعداد المركّبة تكفي لميكانيكا الكمّ. ومن يبدأ الحوسبة الكمّيّة أو المادة الطوبولوجيّة يستفيد من دروس ميكانيكا الكمّ أوّلًا. في صفحة كلّ مقرّر خطّته كاملة وما يحتاج إليه.",
+   "en": "Calculus and complex numbers are enough for quantum mechanics. If you plan to study quantum computing or topological matter, the quantum mechanics lessons are a good first step. The page of each course gives its full plan and what it needs."
+  },
+  {
+   "q_ar": "هل المقرّرات مجّانيّة؟ وهل توجد شهادة؟",
+   "q_en": "Are the courses free? Is there a certificate?",
+   "ar": "الفيديوهات والملاحظات والبرامج مجّانيّة. ولمقرّر ميكانيكا الكمّ نسخة موجّهة اختياريّة فيها أسئلة تشرح الأخطاء واختبارات وشهادة إتمام، وسعرها 9 دولارات مرّة واحدة، ودرسها الأوّل مفتوح. الشهادة من «في سبيل العلم»، وليست شهادة جامعيّة معتمدة.",
+   "en": "The videos, notes and code are free. Quantum mechanics also has an optional guided version with questions that explain mistakes, tests and a certificate of completion. It costs $9 once, and its first lesson is open. The certificate comes from Fi Sabil al-Ilm and is not an accredited university certificate."
   }
  ]
 }

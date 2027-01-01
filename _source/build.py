@@ -188,14 +188,18 @@ def guided(c):      # "guided" in site.json: the course's guided version (questi
 def practice(c, n):
     g = c.get("guided")
     return f'<p class="note"><a href="{E(g["url"])}#{n}">{T(f"تدرّب على هذا الدرس: أسئلته وشروحها واختباره في المقرّر الموجّه{" (الدرس الأوّل مجّانيّ)" if n == 1 else ""}", f"Practise this lesson: questions, explanations and a test in the guided course{" (Lesson 1 is free)" if n == 1 else ""}")}</a></p>' if g else ""
+NOTES = load(f"{C}/quantum_notes.json")      # for each lesson: what you can do after it, and its chapters by second
 def lesson(c, u, x, total):
     n, i, path = x["lecture"], x["id"], f"/{c['slug']}/{x['lecture']}/"; ct = c["data"]["title"]
     way = [HOME, (f"/{c['slug']}/", c["short_ar"], c["short_en"]), (None, f"الدرس {n} من {total}", f"Lesson {n} of {total}")]
     pn = "".join(f'<a href="/{c["slug"]}/{k}/">{T(a, e)}</a>' for k, a, e in ((n - 1, "الدرس السابق", "Previous lesson"), (n + 1, "الدرس التالي", "Next lesson")) if 1 <= k <= total)
     rest = "".join(f'<li>{"<div aria-current=true>" if y is x else f'<a href="/{c["slug"]}/{y["lecture"]}/">'}<span class="n">{y["lecture"]}</span><span><b>{T(y["title_ar"], y["title_en"])}</b>{term(y)}</span><em dir="ltr">{clock(y["seconds"])}</em>{"</div>" if y is x else "</a>"}</li>' for y in u["lectures"])
-    body = head(x["title_ar"], x["title_en"], f'<p class="lec-q">{T(f"{x["title_en"]}، {u["ar"]}", u["en"])}</p>', crumbs(*way)) + f'<section class="block"><div class="wrap narrow">{player(i, x["title_ar"])}{actions(x["title_ar"])}{practice(c, n)}<div class="pn">{pn}</div><div class="panel unit"><h2>{T(u["ar"], u["en"])}</h2><ul class="lectures">{rest}</ul></div></div></section>'
+    k = NOTES.get(str(n)) if c["slug"] == "quantum" else None
+    about = k and f'''<div class="panel"><h2>{T("ماذا ستتعلّم؟", "What will you learn?")}</h2><p>{T(k["ar"], k["en"])}</p></div>{panel("المحطّات", "Chapters", '<ul class="chapters">' + "".join(f'<li><button type="button" data-seek="{y["t"]}"><span class="tm" dir="ltr">{clock(y["t"])}</span><span>{T(y["ar"], y["en"])}</span></button></li>' for y in k["chapters"]) + "</ul>")}''' or ""
+    body = head(x["title_ar"], x["title_en"], f'<p class="lec-q">{T(f"{x["title_en"]}، {u["ar"]}", u["en"])}</p>', crumbs(*way)) + f'<section class="block"><div class="wrap narrow">{player(i, x["title_ar"])}{actions(x["title_ar"])}{practice(c, n)}{about}<div class="pn">{pn}</div><div class="panel unit"><h2>{T(u["ar"], u["en"])}</h2><ul class="lectures">{rest}</ul></div></div></section>'
     desc = (f"{x['title_ar']} ({x['title_en']}). الدرس {n} من {total} في مقرّر {ct['ar']}، شرح مجّانيّ كامل بالعربية. {u['ar']}.", f"{x['title_en']}. Lesson {n} of {total} of {ct['en']}, taught in Arabic, free. {u['en']}.")
-    vid = video_ld(i, f"{x['title_ar']} | {ct['ar']}", desc[0], f"https://i.ytimg.com/vi/{i}/hqdefault.jpg", x.get("date"), x["seconds"])
+    if k: desc = (f"{k['ar']} الدرس {n} من {total}، شرح مجّانيّ بالعربية.", f"{k['en']} Lesson {n} of {total}, in Arabic, free.")
+    vid = video_ld(i, f"{x['title_ar']} | {ct['ar']}", desc[0], f"https://i.ytimg.com/vi/{i}/hqdefault.jpg", x.get("date"), x["seconds"], k and k["chapters"], URL + path)
     add(path, (f"{x['title_ar']} ({x['title_en']}) | {c['short_ar']}" + (f"، الدرس {n}" if len(x["title_ar"] + x["title_en"]) < 75 else ""), f"{x['title_en']} | {c['short_en']} in Arabic, Lesson {n}"), desc, body, "course", (f"/assets/share-{c['slug']}-ar.jpg", f"/assets/share-{c['slug']}-en.jpg", 1200, 630), lambda lang: ([vid] if x.get("date") else []) + [crumb_ld(lang, way)], vid)
     INDEX.append({"u": path, "x": 1, "ka": f"{c['short_ar']}، الدرس {n}", "ke": f"{c['short_en']}, Lesson {n}", "ar": x["title_ar"], "en": x["title_en"], "sa": u["ar"], "se": u["en"], "b": ct["ar"] + " " + ct["en"]})
 
@@ -238,6 +242,10 @@ def ccard(c, wide, first=False):
     return f"""<a class="card course{' wide' if wide else ''}" href="/{c['slug']}/"><div class="thumb"><img {lazy(first)} src="/assets/art-{c['slug']}.webp" width="960" height="540" alt=""></div>
 <div class="body"><div class="no">{T(c['count_ar'] + ("، وشهادة اختياريّة" if c.get("guided") else ""), c['count_en'] + (", optional certificate" if c.get("guided") else ""))}</div><div class="ct">{T(d['title']['ar'], d['title']['en'])}</div><div class="cq">{T(d['every_lecture']['ar'], d['every_lecture']['en'])}</div><div class="go2">{T('إلى المقرّر', 'Go to the course')}</div></div></a>"""
 
+# The questions people type into a search engine or an AI tool, answered in full sentences: site.json, "questions"
+def questions():
+    return block("أسئلة شائعة", "Common questions", "".join(panel(q["q_ar"], q["q_en"], f'<p>{T(q["ar"], q["en"])}</p>') for q in SITE["questions"]))
+
 # ---------- the site ----------
 def main():
     global BOTH
@@ -248,7 +256,7 @@ def main():
     BOTH = {"/", "/films/", "/shorts/", "/courses/"} | {f"/{c['slug']}/" for c in COURSES} | {f"/{c['slug']}/{x['lecture']}/" for c in COURSES for u in c["data"]["units"] for x in u["lectures"]}
     for c in COURSES: course(c)
     many = len(COURSES) > 1; cards = '<div class="cards courses">' + "".join(ccard(c, not many, k == 0) for k, c in enumerate(COURSES)) + "</div>"
-    if many: add("/courses/", (f"مقرّرات جامعية مجّانية بالعربية | {SITE['name_ar']}", f"Free university courses in Arabic | {SITE['name_en']}"), ("مقرّرات جامعية كاملة مجّانية بالعربية: " + "، ".join(c["data"]["title"]["ar"] for c in COURSES) + ".", "Complete free university courses taught in Arabic: " + "; ".join(c["data"]["title"]["en"] for c in COURSES) + "."), head("المقرّرات", "Courses", "", crumbs(HOME, (None, "المقرّرات", "Courses"))) + f'<section class="block"><div class="wrap">{cards}</div></section>', "course")
+    if many: add("/courses/", (f"مقرّرات جامعية مجّانية بالعربية | {SITE['name_ar']}", f"Free university courses in Arabic | {SITE['name_en']}"), ("مقرّرات جامعية كاملة مجّانية بالعربية: " + "، ".join(c["data"]["title"]["ar"] for c in COURSES) + ".", "Complete free university courses taught in Arabic: " + "; ".join(c["data"]["title"]["en"] for c in COURSES) + "."), head("المقرّرات", "Courses", "", crumbs(HOME, (None, "المقرّرات", "Courses"))) + f'<section class="block"><div class="wrap">{cards}</div></section>' + questions(), "course")
     for kind, ar, en, dar, den in (("films", "الأفلام", "Films", "أفلام علمية كرتونية بالعربية الفصحى: ", "Animated science films in standard Arabic: "), ("shorts", "مقاطع قصيرة", "Shorts", "مقاطع علمية قصيرة بالعربية: ", "Short science videos in Arabic: ")):
         shows = [s for s in SITE["shows"] if s["kind"] == kind]
         body = head(ar, en, '<p class="jump">' + "".join(f'<a href="#{s["slug"]}">{T(s["ar"], s["en"])}</a>' for s in shows) + "</p>", crumbs(HOME, (None, ar, en))); k = 0

@@ -1,0 +1,1319 @@
+{
+ "1": {
+  "ar": "بعد هذا الدرس تعرف ما الذي ستدرسه، ولماذا تختلف ميكانيكا الكمّ عن بقيّة فروع الفيزياء، وتتأكّد من الرياضيات التي ستحتاج إليها.",
+  "en": "After this lesson you know what you will study, why quantum mechanics differs from the rest of physics, and check the mathematics you will need.",
+  "chapters": [
+   {
+    "t": 0,
+    "ar": "المعادلة الأساسيّة والثوابت",
+    "en": "The basic equation and the constants"
+   },
+   {
+    "t": 200,
+    "ar": "خطّة المقرّر: النظريّة ثمّ التطبيقات",
+    "en": "Plan of the course: theory, then applications"
+   },
+   {
+    "t": 340,
+    "ar": "الحساب متّفق عليه، والتفسير مختلف فيه",
+    "en": "The calculation is agreed on, the interpretation is not"
+   },
+   {
+    "t": 500,
+    "ar": "ما يُحلّ بالضبط وما يحتاج إلى تقريب",
+    "en": "What can be solved exactly and what needs approximation"
+   },
+   {
+    "t": 580,
+    "ar": "الأعداد المركّبة، التفاضل والتكامل",
+    "en": "Complex numbers, derivatives and integrals"
+   },
+   {
+    "t": 660,
+    "ar": "دالّة دلتا",
+    "en": "The delta function"
+   }
+  ]
+ },
+ "2": {
+  "ar": "بعد هذا الدرس تعرف ما الذي يحلّ محلّ قانون نيوتن في عالم الجسيمات الصغيرة، وما المعطيات التي تحتاج إليها لتبدأ، ولماذا لا نرى الدالّة الموجيّة نفسها في المختبر.",
+  "en": "After this lesson you know what replaces Newton's law in the world of small particles, which data you need to start, and why we never see the wave function itself in the laboratory.",
+  "chapters": [
+   {
+    "t": 104,
+    "ar": "الوصف الكلاسيكي: القوّة والموضع والسرعة",
+    "en": "The classical description: force, position and velocity"
+   },
+   {
+    "t": 200,
+    "ar": "المعطيات الابتدائيّة",
+    "en": "Initial data"
+   },
+   {
+    "t": 260,
+    "ar": "حدود معادلة شرودنغر",
+    "en": "The terms of the Schrödinger equation"
+   },
+   {
+    "t": 350,
+    "ar": "الدالّة الموجيّة عدد مركّب",
+    "en": "The wave function is complex"
+   },
+   {
+    "t": 385,
+    "ar": "|Ψ|² حقيقيّة دائمًا",
+    "en": "|Ψ|² is always real"
+   }
+  ]
+ },
+ "3": {
+  "ar": "بعد هذا الدرس تستطيع أن تحسب احتمال وجود الجسيم في مدى معيّن، وأن تشرح الآراء الثلاثة في سؤال «أين كان قبل القياس؟»، وما الذي حسمته متباينة بل، وماذا يفعل القياس بالدالّة الموجيّة.",
+  "en": "After this lesson you can calculate the probability of finding the particle in a given range, explain the three answers to “where was it before the measurement?”, what Bell's inequality settled, and what a measurement does to the wave function.",
+  "chapters": [
+   {
+    "t": 160,
+    "ar": "قاعدة بورن: الاحتمال مساحة تحت المنحنى",
+    "en": "The Born rule: probability is an area under the curve"
+   },
+   {
+    "t": 375,
+    "ar": "الآراء الثلاثة في ما كان قبل القياس",
+    "en": "Three views of what was there before the measurement"
+   },
+   {
+    "t": 540,
+    "ar": "المتغيّرات الخفيّة ومفارقة أينشتاين وبودولسكي وروزن",
+    "en": "Hidden variables and the Einstein-Podolsky-Rosen paradox"
+   },
+   {
+    "t": 1130,
+    "ar": "متباينة بل",
+    "en": "Bell's inequality"
+   },
+   {
+    "t": 1340,
+    "ar": "انهيار الدالّة الموجيّة عند القياس",
+    "en": "Collapse of the wave function"
+   }
+  ]
+ },
+ "4": {
+  "ar": "بعد هذا الدرس تستطيع أن تحسب من جدول بسيط الاحتمال والمتوسّط والوسيط والانحراف المعياري، وأن تعرف ماذا يقول كلّ رقم منها وما الذي يخفيه.",
+  "en": "After this lesson you can from a simple table, calculate the probability, mean, median and standard deviation, and know what each number says and what it hides.",
+  "chapters": [
+   {
+    "t": 260,
+    "ar": "من العدد إلى الاحتمال",
+    "en": "From counting to probability"
+   },
+   {
+    "t": 540,
+    "ar": "الأكثر احتمالًا والوسيط والمتوسّط",
+    "en": "Most probable value, median and mean"
+   },
+   {
+    "t": 860,
+    "ar": "متوسّط أيّ دالّة، و ⟨j²⟩ خاصّة",
+    "en": "The mean of any function, and ⟨j²⟩ in particular"
+   },
+   {
+    "t": 1380,
+    "ar": "لماذا لا يصلح متوسّط الانحراف",
+    "en": "Why the mean deviation does not work"
+   },
+   {
+    "t": 1610,
+    "ar": "التباين والانحراف المعياري",
+    "en": "Variance and standard deviation"
+   }
+  ]
+ },
+ "5": {
+  "ar": "بعد هذا الدرس تستطيع أن تتعامل مع كثافة الاحتمال، وأن تحوّل قوانين الدرس السابق من مجموع إلى تكامل، وأن تحسب متوسّط موضع حجر ساقط من صور عشوائيّة له.",
+  "en": "After this lesson you can work with a probability density, turn the sums of the previous lesson into integrals, and find the mean position of a falling stone from random photographs.",
+  "chapters": [
+   {
+    "t": 125,
+    "ar": "كثافة الاحتمال ووحدتها",
+    "en": "Probability density and its units"
+   },
+   {
+    "t": 230,
+    "ar": "المساحة الكلّيّة واحد",
+    "en": "The total area is one"
+   },
+   {
+    "t": 260,
+    "ar": "المتوسّط والانتشار بالتكامل",
+    "en": "Mean and spread by integration"
+   },
+   {
+    "t": 640,
+    "ar": "كثافة احتمال الحجر الساقط",
+    "en": "The density of the falling stone"
+   },
+   {
+    "t": 800,
+    "ar": "احتمال مدى من المسافة",
+    "en": "Probability of a range of distance"
+   }
+  ]
+ },
+ "6": {
+  "ar": "بعد هذا الدرس تستطيع أن تطبّع دالّة موجيّة، وأن تشرح لماذا تبقى مطبّعة مع الزمن، وأن تحسب منها المتوسّط والانتشار من البداية إلى النهاية.",
+  "en": "After this lesson you can normalize a wave function, explain why it stays normalized in time, and calculate its mean and spread from start to finish.",
+  "chapters": [
+   {
+    "t": 40,
+    "ar": "شرط التطبيع وحساب الثابت",
+    "en": "The normalization condition and the constant"
+   },
+   {
+    "t": 571,
+    "ar": "الحلول المقبولة فيزيائيًّا",
+    "en": "Physically acceptable solutions"
+   },
+   {
+    "t": 790,
+    "ar": "لماذا يبقى التطبيع مع الزمن",
+    "en": "Why normalization survives in time"
+   },
+   {
+    "t": 1633,
+    "ar": "التطبيع في مثال e^(−λ|x|)",
+    "en": "Normalizing the example e^(−λ|x|)"
+   },
+   {
+    "t": 1721,
+    "ar": "⟨x⟩ و σ من الدالّة الموجيّة",
+    "en": "⟨x⟩ and σ from the wave function"
+   }
+  ]
+ },
+ "7": {
+  "ar": "بعد هذا الدرس تعرف ما معنى القيمة المتوقّعة حين نقيس، وكيف نحسب الزخم من الدالّة الموجيّة بالمؤثّر، ولماذا تطيع المتوسّطات قانون نيوتن.",
+  "en": "After this lesson you know what an expectation value means when we measure, how an operator gives the momentum from the wave function, and why the averages obey Newton's law.",
+  "chapters": [
+   {
+    "t": 40,
+    "ar": "ما معنى ⟨x⟩",
+    "en": "What ⟨x⟩ means"
+   },
+   {
+    "t": 852,
+    "ar": "من سرعة ⟨x⟩ إلى ⟨p⟩",
+    "en": "From the velocity of ⟨x⟩ to ⟨p⟩"
+   },
+   {
+    "t": 1123,
+    "ar": "المؤثّرات",
+    "en": "Operators"
+   },
+   {
+    "t": 1213,
+    "ar": "متوسّط أيّ كمّيّة، والطاقة الحركيّة",
+    "en": "The mean of any quantity, and kinetic energy"
+   },
+   {
+    "t": 1483,
+    "ar": "مبرهنة إهرنفست",
+    "en": "Ehrenfest's theorem"
+   }
+  ]
+ },
+ "8": {
+  "ar": "بعد هذا الدرس تستطيع أن تشرح من أين يأتي مبدأ عدم اليقين، وأن تحسب به أقلّ انتشار للزخم، وأن تردّ على من يظنّ أنّ السبب ضعف الأجهزة.",
+  "en": "After this lesson you can explain where the uncertainty principle comes from, use it to find the smallest spread of momentum, and answer those who blame weak instruments.",
+  "chapters": [
+   {
+    "t": 30,
+    "ar": "الموضع والطول الموجي لا يتحدّدان معًا",
+    "en": "Position and wavelength are not both definite"
+   },
+   {
+    "t": 297,
+    "ar": "علاقة دي بروي",
+    "en": "The de Broglie relation"
+   },
+   {
+    "t": 390,
+    "ar": "الحساب من σx σp ≥ ħ/2",
+    "en": "Calculating with σx σp ≥ ħ/2"
+   },
+   {
+    "t": 498,
+    "ar": "ضيّق هنا يعني واسعًا هناك",
+    "en": "Narrow here means wide there"
+   },
+   {
+    "t": 565,
+    "ar": "ما الذي يقوله المبدأ",
+    "en": "What the principle says"
+   }
+  ]
+ },
+ "9": {
+  "ar": "بعد هذا الدرس تستطيع أن تحسب تيّار الاحتمال، وأن تصف جسيمًا يتحلّل، وأن تستعمل برهان التطبيع نفسه في مسائل جديدة.",
+  "en": "After this lesson you can calculate the probability current, describe a particle that decays, and reuse the proof of normalization in new problems.",
+  "chapters": [
+   {
+    "t": 40,
+    "ar": "تيّار الاحتمال: ما يدخل وما يخرج",
+    "en": "Probability current: what goes in and what comes out"
+   },
+   {
+    "t": 1163,
+    "ar": "حساب J لدالّة معيّنة",
+    "en": "Calculating J for a given function"
+   },
+   {
+    "t": 1351,
+    "ar": "لماذا ينقص الاحتمال الكلّي",
+    "en": "Why the total probability decreases"
+   },
+   {
+    "t": 1632,
+    "ar": "زمن الحياة",
+    "en": "Lifetime"
+   },
+   {
+    "t": 2360,
+    "ar": "حاصل دالّتين لا يتغيّر مع الزمن",
+    "en": "The product of two solutions does not change in time"
+   }
+  ]
+ },
+ "10": {
+  "ar": "بعد هذا الدرس تعرف كيف تنقسم معادلة شرودنغر إلى معادلتين، ولماذا تبقى حالة الطاقة المحدّدة كما هي مع الزمن، وكيف تأتي الحركة من جمع حالتين.",
+  "en": "After this lesson you know how the Schrödinger equation splits in two, why a state of definite energy stays the same in time, and how motion comes from adding two states.",
+  "chapters": [
+   {
+    "t": 240,
+    "ar": "فصل المتغيّرين",
+    "en": "Separation of variables"
+   },
+   {
+    "t": 772,
+    "ar": "العامل الزمني",
+    "en": "The time factor"
+   },
+   {
+    "t": 960,
+    "ar": "لماذا نسمّيها مستقرّة",
+    "en": "Why we call them stationary"
+   },
+   {
+    "t": 1170,
+    "ar": "طاقة واحدة بلا انتشار",
+    "en": "One energy, no spread"
+   },
+   {
+    "t": 1626,
+    "ar": "جمع الحالات والحركة",
+    "en": "Adding states, and motion"
+   },
+   {
+    "t": 2480,
+    "ar": "قواعد عامّة للحلول",
+    "en": "General rules for solutions"
+   }
+  ]
+ },
+ "11": {
+  "ar": "بعد هذا الدرس تستطيع أن تحسب طاقات جسيم محصور بين جدارين، وأن تعرف ماذا يعطيك قياس طاقته، وأن تشرح لماذا تأتي الطاقة على درجات.",
+  "en": "After this lesson you can calculate the energies of a particle between two walls, know what a measurement of its energy gives, and explain why energy comes in steps.",
+  "chapters": [
+   {
+    "t": 212,
+    "ar": "اتّصال الدالّة الموجيّة عند الجدار",
+    "en": "Continuity of the wave function at the wall"
+   },
+   {
+    "t": 542,
+    "ar": "شروط الحدود وأصل التكميم، كيف تتغيّر الطاقة مع n وعرض البئر",
+    "en": "Boundary conditions, the origin of quantization, and how energy depends on n and the width"
+   },
+   {
+    "t": 792,
+    "ar": "التطبيع والاحتمال",
+    "en": "Normalization and probability"
+   },
+   {
+    "t": 996,
+    "ar": "العُقد والتماثل",
+    "en": "Nodes and symmetry"
+   },
+   {
+    "t": 1365,
+    "ar": "تعامد الحالات",
+    "en": "Orthogonality of the states"
+   },
+   {
+    "t": 1700,
+    "ar": "استخراج المعاملات cₙ",
+    "en": "Finding the coefficients cₙ"
+   },
+   {
+    "t": 2030,
+    "ar": "تغيّر الحالة مع الزمن",
+    "en": "Change of the state in time"
+   },
+   {
+    "t": 2653,
+    "ar": "معنى المعاملات ونتيجة القياس",
+    "en": "Meaning of the coefficients and the result of a measurement"
+   },
+   {
+    "t": 3144,
+    "ar": "متوسّط الطاقة",
+    "en": "Mean energy"
+   }
+  ]
+ },
+ "12": {
+  "ar": "بعد هذا الدرس تصعد سلّم الطاقة وتنزل عليه بمؤثّرين، وتحسب الطاقات والمتوسّطات من غير أن تحلّ معادلة تفاضليّة إلّا مرّة واحدة.",
+  "en": "After this lesson you can climb and descend the energy ladder with two operators, and find the energies and averages while solving a differential equation only once.",
+  "chapters": [
+   {
+    "t": 420,
+    "ar": "كلّ قاع يشبه نابضًا",
+    "en": "Every minimum looks like a spring"
+   },
+   {
+    "t": 1383,
+    "ar": "المبدّل",
+    "en": "The commutator"
+   },
+   {
+    "t": 1971,
+    "ar": "الطاقة مكتوبة بـ a₊ و a₋",
+    "en": "The energy written with a₊ and a₋"
+   },
+   {
+    "t": 2265,
+    "ar": "الصعود والنزول على السلّم",
+    "en": "Going up and down the ladder"
+   },
+   {
+    "t": 2880,
+    "ar": "أدنى درجة",
+    "en": "The lowest rung"
+   },
+   {
+    "t": 4176,
+    "ar": "أعداد الصعود والنزول",
+    "en": "The raising and lowering factors"
+   },
+   {
+    "t": 5793,
+    "ar": "المتوسّطات بالمؤثّرين",
+    "en": "Averages with operators"
+   }
+  ]
+ },
+ "13": {
+  "ar": "بعد هذا الدرس تعرف من أين تأتي الطاقات المنفصلة: لا يعود ذيل الدالّة إلى الصفر إلّا عند طاقات معيّنة. وترى كيف يشبه الكمّ الكرة المهتزّة حين يكبر رقم الحالة.",
+  "en": "After this lesson you know where discrete energies come from: the tail of the function returns to zero only at certain energies. See how quantum mechanics comes to resemble a swinging ball for high states.",
+  "chapters": [
+   {
+    "t": 141,
+    "ar": "المتغيّر ξ والعدد K",
+    "en": "The variable ξ and the number K"
+   },
+   {
+    "t": 352,
+    "ar": "شكل الحلّ بعيدًا",
+    "en": "The shape of the solution far away"
+   },
+   {
+    "t": 1500,
+    "ar": "علاقة المعاملات",
+    "en": "The recursion for the coefficients"
+   },
+   {
+    "t": 1831,
+    "ar": "لماذا تتوقّف المتسلسلة",
+    "en": "Why the series must stop"
+   },
+   {
+    "t": 2676,
+    "ar": "كثيرات حدود هرميت",
+    "en": "Hermite polynomials"
+   },
+   {
+    "t": 3205,
+    "ar": "خارج نقطتي الارتداد",
+    "en": "Beyond the turning points"
+   },
+   {
+    "t": 3416,
+    "ar": "العودة إلى الكلاسيكي",
+    "en": "Back to the classical limit"
+   }
+  ]
+ },
+ "14": {
+  "ar": "بعد هذا الدرس تعرف لماذا لا توجد موجة واحدة تصف جسيمًا، وكيف نبني حزمة من موجات كثيرة، ولماذا تسير الحزمة ضعف سرعة تموّجاتها.",
+  "en": "After this lesson you know why no single wave describes a particle, how to build a packet from many waves, and why the packet moves at twice the speed of its ripples.",
+  "chapters": [
+   {
+    "t": 35,
+    "ar": "الموجة المستوية واتّجاهها",
+    "en": "The plane wave and its direction"
+   },
+   {
+    "t": 1075,
+    "ar": "لماذا لا تكفي موجة واحدة",
+    "en": "Why one wave is not enough"
+   },
+   {
+    "t": 1283,
+    "ar": "الحزمة والدالّة φ(k)",
+    "en": "The packet and the function φ(k)"
+   },
+   {
+    "t": 1699,
+    "ar": "مكان ضيّق وموجات كثيرة",
+    "en": "A narrow place needs many waves"
+   },
+   {
+    "t": 2427,
+    "ar": "سرعة الطور وسرعة المجموعة",
+    "en": "Phase velocity and group velocity"
+   }
+  ]
+ },
+ "15": {
+  "ar": "بعد هذا الدرس تميّز الحالات المقيّدة من حالات التشتّت، وتعرف لماذا ينكسر ميل الدالّة عند دلتا، وتحسب احتمال أن يعبر الجسيم حاجزًا لا تعبره كرة.",
+  "en": "After this lesson you can tell bound states from scattering states, know why the slope of the function breaks at a delta, and calculate the chance that a particle crosses a barrier a ball cannot cross.",
+  "chapters": [
+   {
+    "t": 371,
+    "ar": "مقيّدة أم متشتّتة",
+    "en": "Bound or scattering"
+   },
+   {
+    "t": 818,
+    "ar": "دالّة دلتا داخل التكامل",
+    "en": "The delta function inside an integral"
+   },
+   {
+    "t": 1714,
+    "ar": "انكسار الميل",
+    "en": "The break in the slope"
+   },
+   {
+    "t": 2385,
+    "ar": "الحالة المقيّدة الوحيدة",
+    "en": "The only bound state"
+   },
+   {
+    "t": 2809,
+    "ar": "موجات على الجانبين",
+    "en": "Waves on both sides"
+   },
+   {
+    "t": 3393,
+    "ar": "الانعكاس والنفاذ",
+    "en": "Reflection and transmission"
+   },
+   {
+    "t": 4134,
+    "ar": "النفق الكمّي",
+    "en": "Quantum tunnelling"
+   }
+  ]
+ },
+ "16": {
+  "ar": "بعد هذا الدرس تعرف كم حالة تتّسع لها بئر حقيقيّة، وكيف نجد طاقاتها من تقاطع منحنيين، ولماذا يعبر الإلكترون بعض الآبار كأنّها غير موجودة.",
+  "en": "After this lesson you know how many states a real well holds, how two crossing curves give its energies, and why an electron passes some wells as if they were not there.",
+  "chapters": [
+   {
+    "t": 220,
+    "ar": "ثلاث مناطق",
+    "en": "Three regions"
+   },
+   {
+    "t": 674,
+    "ar": "شرط المطابقة",
+    "en": "The matching condition"
+   },
+   {
+    "t": 834,
+    "ar": "قوّة البئر z₀",
+    "en": "The strength of the well z₀"
+   },
+   {
+    "t": 1153,
+    "ar": "عدد الحالات المقيّدة",
+    "en": "The number of bound states"
+   },
+   {
+    "t": 1313,
+    "ar": "بئر عميقة وبئر ضحلة",
+    "en": "Deep well and shallow well"
+   },
+   {
+    "t": 2272,
+    "ar": "النفاذ الكامل",
+    "en": "Perfect transmission"
+   }
+  ]
+ },
+ "17": {
+  "ar": "بعد هذا الدرس ترى الدالّة الموجيّة متّجهًا: لها طول، وبينها وبين غيرها زاوية، ونكتبها بمركّباتها على أيّ أساس نختاره.",
+  "en": "After this lesson you see the wave function as a vector: it has a length, it makes an angle with others, and we write it by components in any basis we choose.",
+  "chapters": [
+   {
+    "t": 200,
+    "ar": "المؤثّر الخطّي",
+    "en": "The linear operator"
+   },
+   {
+    "t": 480,
+    "ar": "المتّجه وطوله",
+    "en": "The vector and its length"
+   },
+   {
+    "t": 720,
+    "ar": "دوالّ يمكن تطبيعها",
+    "en": "Functions that can be normalized"
+   },
+   {
+    "t": 1160,
+    "ar": "الضرب الداخلي لدالّتين",
+    "en": "The inner product of two functions"
+   },
+   {
+    "t": 1240,
+    "ar": "متباينة شفارتز",
+    "en": "The Schwarz inequality"
+   },
+   {
+    "t": 1590,
+    "ar": "الأساس والمعاملات",
+    "en": "Basis and coefficients"
+   }
+  ]
+ },
+ "18": {
+  "ar": "بعد هذا الدرس تعرف لماذا يكون مؤثّر كلّ كمّيّة نقيسها هرميتيًّا، وما الحالة التي تعطي النتيجة نفسها في كلّ قياس.",
+  "en": "After this lesson you know why the operator of every measurable quantity is Hermitian, and which state gives the same result in every measurement.",
+  "chapters": [
+   {
+    "t": 210,
+    "ar": "المؤثّر الهرميتي",
+    "en": "The Hermitian operator"
+   },
+   {
+    "t": 400,
+    "ar": "لماذا في مؤثّر الزخم حرف i",
+    "en": "Why there is an i in the momentum operator"
+   },
+   {
+    "t": 800,
+    "ar": "حالات بلا انتشار",
+    "en": "States without spread"
+   },
+   {
+    "t": 1110,
+    "ar": "معادلة القيم الذاتية",
+    "en": "The eigenvalue equation"
+   },
+   {
+    "t": 1290,
+    "ar": "الطيف والانحلال",
+    "en": "Spectrum and degeneracy"
+   },
+   {
+    "t": 1380,
+    "ar": "مؤثّر على دائرة",
+    "en": "An operator on a circle"
+   }
+  ]
+ },
+ "19": {
+  "ar": "بعد هذا الدرس تعرف لماذا تكون نتائج القياس حقيقيّة وحالاتها متعامدة، وكيف نتعامل مع زخم محدّد أو موضع محدّد مع أنّهما خارج فضاء هلبرت.",
+  "en": "After this lesson you know why results of measurement are real and their states orthogonal, and how to handle a definite momentum or position although both lie outside Hilbert space.",
+  "chapters": [
+   {
+    "t": 180,
+    "ar": "القيم الذاتية حقيقيّة",
+    "en": "Eigenvalues are real"
+   },
+   {
+    "t": 390,
+    "ar": "تعامد الدوالّ الذاتية",
+    "en": "Orthogonality of eigenfunctions"
+   },
+   {
+    "t": 630,
+    "ar": "الانحلال وغرام-شميت",
+    "en": "Degeneracy and Gram-Schmidt"
+   },
+   {
+    "t": 960,
+    "ar": "تعامد ديراك في الطيف المتّصل",
+    "en": "Dirac orthogonality in a continuous spectrum"
+   },
+   {
+    "t": 1560,
+    "ar": "خارج فضاء هلبرت",
+    "en": "Outside Hilbert space"
+   },
+   {
+    "t": 1920,
+    "ar": "حالات الموضع المحدّد",
+    "en": "States of definite position"
+   }
+  ]
+ },
+ "20": {
+  "ar": "بعد هذا الدرس تملك قاعدة واحدة تعطي نتائج أيّ قياس واحتمالاتها، وتستعملها لتجد توزيع الزخم.",
+  "en": "After this lesson you hold one rule that gives the results of any measurement and their probabilities, and use it to find the distribution of momentum.",
+  "chapters": [
+   {
+    "t": 120,
+    "ar": "قاعدة القياس العامّة",
+    "en": "The general rule of measurement"
+   },
+   {
+    "t": 480,
+    "ar": "مجموع الاحتمالات واحد",
+    "en": "The probabilities add up to one"
+   },
+   {
+    "t": 710,
+    "ar": "المتوسّط من المعاملات",
+    "en": "The mean from the coefficients"
+   },
+   {
+    "t": 920,
+    "ar": "الموضع حالة خاصّة",
+    "en": "Position is a special case"
+   },
+   {
+    "t": 1140,
+    "ar": "الدالّة الموجيّة للزخم",
+    "en": "The wave function of momentum"
+   },
+   {
+    "t": 1340,
+    "ar": "احتمال مدى من الزخم",
+    "en": "Probability of a range of momentum"
+   }
+  ]
+ },
+ "21": {
+  "ar": "بعد هذا الدرس تبرهن مبدأ الارتياب لأيّ كمّيّتين من متباينة هندسيّة واحدة، وتعرف أيّ الكمّيّات نستطيع أن نحدّدها معًا.",
+  "en": "After this lesson you can prove the uncertainty principle for any two quantities from one geometric inequality, and know which quantities can be definite together.",
+  "chapters": [
+   {
+    "t": 290,
+    "ar": "من شفارتز إلى الانتشار",
+    "en": "From Schwarz to the spread"
+   },
+   {
+    "t": 690,
+    "ar": "المتباينة العامّة والمبدّل",
+    "en": "The general inequality and the commutator"
+   },
+   {
+    "t": 1220,
+    "ar": "الموضع والزخم",
+    "en": "Position and momentum"
+   },
+   {
+    "t": 1490,
+    "ar": "كمّيّات نحدّدها معًا",
+    "en": "Quantities that are definite together"
+   },
+   {
+    "t": 2290,
+    "ar": "كمّيّات متنافرة",
+    "en": "Incompatible quantities"
+   },
+   {
+    "t": 2510,
+    "ar": "حزمة الارتياب الأصغر",
+    "en": "The packet of minimum uncertainty"
+   }
+  ]
+ },
+ "22": {
+  "ar": "بعد هذا الدرس تعرف ما معنى الزمن في هذه المتباينة، وتحسب منها سرعة تغيّر حالة وعرض خطّ جسيم قصير العمر.",
+  "en": "After this lesson you know what time means in this inequality, and use it to find how fast a state changes and the line width of a short-lived particle.",
+  "chapters": [
+   {
+    "t": 300,
+    "ar": "معدّل تغيّر المتوسّط",
+    "en": "The rate of change of a mean"
+   },
+   {
+    "t": 750,
+    "ar": "الكمّيّة المحفوظة",
+    "en": "Conserved quantities"
+   },
+   {
+    "t": 975,
+    "ar": "ما معنى Δt",
+    "en": "What Δt means"
+   },
+   {
+    "t": 1125,
+    "ar": "حالتان وحزمة تمرّ",
+    "en": "Two states, and a passing packet"
+   },
+   {
+    "t": 1500,
+    "ar": "العمر وعرض الخطّ",
+    "en": "Lifetime and line width"
+   },
+   {
+    "t": 1690,
+    "ar": "الطاقة لا تُستعار",
+    "en": "Energy is not borrowed"
+   }
+  ]
+ },
+ "23": {
+  "ar": "بعد هذا الدرس تكتب الحالة متّجهًا لا يعتمد على المحاور، والمؤثّر مصفوفة، وتحلّ أبسط منظومة كمّيّة: منظومة لها حالتان.",
+  "en": "After this lesson you can write a state as a vector that does not depend on the axes and an operator as a matrix, and solve the simplest quantum system: one with two states.",
+  "chapters": [
+   {
+    "t": 80,
+    "ar": "الحالة متّجه، والدوالّ مركّباته",
+    "en": "The state is a vector, functions are its components"
+   },
+   {
+    "t": 480,
+    "ar": "المركّبات على أساس",
+    "en": "Components in a basis"
+   },
+   {
+    "t": 590,
+    "ar": "المؤثّر مصفوفة",
+    "en": "The operator is a matrix"
+   },
+   {
+    "t": 720,
+    "ar": "منظومة لها حالتان",
+    "en": "A system with two states"
+   },
+   {
+    "t": 1310,
+    "ar": "التذبذب بين حالتين",
+    "en": "Oscillation between two states"
+   },
+   {
+    "t": 1590,
+    "ar": "البرا والإسقاط والتمام",
+    "en": "The bra, projection and completeness"
+   }
+  ]
+ },
+ "24": {
+  "ar": "بعد هذا الدرس تفصل معادلة شرودنغر في ثلاثة أبعاد إلى جزء للزاويتين وجزء للبعد عن المركز، وتقرأ معنى العددين l و m، وتحسب طاقات بئر كرويّة.",
+  "en": "After this lesson you can separate the three-dimensional Schrödinger equation into a part for the angles and a part for the distance, read the meaning of l and m, and find the energies of a spherical well.",
+  "chapters": [
+   {
+    "t": 460,
+    "ar": "فصل المتغيّرات في الإحداثيّات الكرويّة",
+    "en": "Separation of variables in spherical coordinates"
+   },
+   {
+    "t": 930,
+    "ar": "العددان l و m من المعادلة الزاويّة",
+    "en": "The numbers l and m from the angular equation"
+   },
+   {
+    "t": 1780,
+    "ar": "عنصر الحجم والتطبيع",
+    "en": "The volume element and normalization"
+   },
+   {
+    "t": 2100,
+    "ar": "التوافقيّات الكرويّة",
+    "en": "Spherical harmonics"
+   },
+   {
+    "t": 2440,
+    "ar": "المعادلة الشعاعيّة والجهد الفعّال",
+    "en": "The radial equation and the effective potential"
+   },
+   {
+    "t": 2770,
+    "ar": "البئر الكرويّة اللانهائيّة",
+    "en": "The infinite spherical well"
+   }
+  ]
+ },
+ "25": {
+  "ar": "بعد هذا الدرس تشتقّ طاقات ذرّة الهيدروجين من معادلة شرودنغر، وتحسب حجم الذرّة، وتصف أين نجد الإلكترون في كلّ حالة.",
+  "en": "After this lesson you can derive the energies of hydrogen from the Schrödinger equation, calculate the size of the atom, and describe where the electron is found in each state.",
+  "chapters": [
+   {
+    "t": 90,
+    "ar": "جذب البروتون والجهد الفعّال",
+    "en": "The pull of the proton and the effective potential"
+   },
+   {
+    "t": 770,
+    "ar": "السلسلة ولماذا يجب أن تتوقّف",
+    "en": "The series and why it must stop"
+   },
+   {
+    "t": 1550,
+    "ar": "العدد الكمّي الرئيسي وصيغة بور",
+    "en": "The principal quantum number and Bohr's formula"
+   },
+   {
+    "t": 1860,
+    "ar": "نصف قطر بور",
+    "en": "The Bohr radius"
+   },
+   {
+    "t": 2100,
+    "ar": "الحالة الدنيا وتوزيع الاحتمال",
+    "en": "The ground state and its probability distribution"
+   },
+   {
+    "t": 2310,
+    "ar": "الحالات التي لها الطاقة نفسها",
+    "en": "States with the same energy"
+   }
+  ]
+ },
+ "26": {
+  "ar": "بعد هذا الدرس تحسب لون الضوء الذي يخرج حين تقفز ذرّة الهيدروجين من مستوى إلى آخر، وتعرف كيف نتأكّد في المختبر من أنّ معادلة شرودنغر صحيحة.",
+  "en": "After this lesson you can calculate the colour of the light hydrogen gives when it jumps between levels, and know how the laboratory confirms the Schrödinger equation.",
+  "chapters": [
+   {
+    "t": 60,
+    "ar": "الانبعاث والامتصاص وعدد الخطوط",
+    "en": "Emission, absorption and the number of lines"
+   },
+   {
+    "t": 100,
+    "ar": "طاقة الفوتون فرق بين مستويين",
+    "en": "The photon energy is a difference of two levels"
+   },
+   {
+    "t": 160,
+    "ar": "من الطاقة إلى الطول الموجي",
+    "en": "From energy to wavelength"
+   },
+   {
+    "t": 240,
+    "ar": "صيغة ريدبرغ",
+    "en": "The Rydberg formula"
+   },
+   {
+    "t": 330,
+    "ar": "سلسلة ليمان",
+    "en": "The Lyman series"
+   },
+   {
+    "t": 345,
+    "ar": "سلسلة بالمر",
+    "en": "The Balmer series"
+   }
+  ]
+ },
+ "27": {
+  "ar": "بعد هذا الدرس تشتقّ القيم المسموحة للزخم الزاوي من المبدّلات وحدها، وتفهم لماذا لا ينطبق متّجهه على محور أبدًا.",
+  "en": "After this lesson you can derive the allowed values of angular momentum from the commutators alone, and understand why its vector never lies along an axis.",
+  "chapters": [
+   {
+    "t": 140,
+    "ar": "المبدّلات بين المركّبات",
+    "en": "Commutators of the components"
+   },
+   {
+    "t": 710,
+    "ar": "مربّع الزخم الزاوي مع مركّبة واحدة",
+    "en": "The square of angular momentum with one component"
+   },
+   {
+    "t": 1200,
+    "ar": "مؤثّرا الرفع والخفض",
+    "en": "Raising and lowering operators"
+   },
+   {
+    "t": 2410,
+    "ar": "القيم المسموحة",
+    "en": "The allowed values"
+   },
+   {
+    "t": 3030,
+    "ar": "المتّجه لا ينطبق على المحور",
+    "en": "The vector never lies along the axis"
+   },
+   {
+    "t": 3320,
+    "ar": "الدوالّ الذاتيّة",
+    "en": "Eigenfunctions"
+   }
+  ]
+ },
+ "28": {
+  "ar": "بعد هذا الدرس تصف لفّ الإلكترون بعمود من عددين، وتحسب نتائج قياسه على أيّ محور، وتتوقّع ما يحدث حين تقيس محورين واحدًا بعد الآخر.",
+  "en": "After this lesson you can describe the electron's spin by a column of two numbers, calculate measurements along any axis, and predict what happens when two axes are measured in turn.",
+  "chapters": [
+   {
+    "t": 240,
+    "ar": "اللفّ زخم زاوي ذاتي",
+    "en": "Spin is intrinsic angular momentum"
+   },
+   {
+    "t": 360,
+    "ar": "جبر اللفّ وقيمه",
+    "en": "The algebra of spin and its values"
+   },
+   {
+    "t": 980,
+    "ar": "المدوّم",
+    "en": "The spinor"
+   },
+   {
+    "t": 1330,
+    "ar": "مصفوفات اللفّ ومصفوفات باولي",
+    "en": "Spin matrices and Pauli matrices"
+   },
+   {
+    "t": 1940,
+    "ar": "قياس المركّبة x",
+    "en": "Measuring the x component"
+   },
+   {
+    "t": 2820,
+    "ar": "القياسات المتتالية",
+    "en": "Successive measurements"
+   }
+  ]
+ },
+ "29": {
+  "ar": "بعد هذا الدرس تحسب كيف يدور لفّ الإلكترون حول مجال مغناطيسي، وتشرح تجربة شتيرن وغيرلاخ التي أظهرت أنّ اتّجاه اللفّ مكمّم.",
+  "en": "After this lesson you can calculate how the electron's spin turns about a magnetic field, and explain the Stern-Gerlach experiment that showed its direction is quantized.",
+  "chapters": [
+   {
+    "t": 140,
+    "ar": "العزم المغناطيسي للفّ",
+    "en": "The magnetic moment of spin"
+   },
+   {
+    "t": 400,
+    "ar": "طاقتا اللفّ في المجال",
+    "en": "The two energies of spin in the field"
+   },
+   {
+    "t": 790,
+    "ar": "مبادرة لارمور",
+    "en": "Larmor precession"
+   },
+   {
+    "t": 1860,
+    "ar": "القوّة في مجال غير منتظم",
+    "en": "The force in a non-uniform field"
+   },
+   {
+    "t": 2650,
+    "ar": "عدد الحزم",
+    "en": "The number of beams"
+   },
+   {
+    "t": 3110,
+    "ar": "المغناطيس جهاز قياس",
+    "en": "The magnet is a measuring instrument"
+   }
+  ]
+ },
+ "30": {
+  "ar": "بعد هذا الدرس تجمع لفّي جسيمين، وتعرف القيم المسموحة للمجموع، وتقرأ جدول معاملات كلبش وغوردن.",
+  "en": "After this lesson you can add the spins of two particles, know the allowed values of the total, and read a table of Clebsch-Gordan coefficients.",
+  "chapters": [
+   {
+    "t": 340,
+    "ar": "جمع المركّبات على z",
+    "en": "Adding the z components"
+   },
+   {
+    "t": 700,
+    "ar": "الحالات الثلاث للمجموع",
+    "en": "The triplet states"
+   },
+   {
+    "t": 1180,
+    "ar": "الحالة المفردة",
+    "en": "The singlet state"
+   },
+   {
+    "t": 1470,
+    "ar": "حاصل ضرب اللفّين",
+    "en": "The product of the two spins"
+   },
+   {
+    "t": 2220,
+    "ar": "قاعدة القيم المسموحة",
+    "en": "The rule for the allowed values"
+   },
+   {
+    "t": 2520,
+    "ar": "معاملات كلبش وغوردن",
+    "en": "Clebsch-Gordan coefficients"
+   }
+  ]
+ },
+ "31": {
+  "ar": "بعد هذا الدرس تكتب دالّة موجة لجسيمين معًا، وتعرف لماذا تنقسم جسيمات الكون إلى بوزونات وفرميونات، ومن أين يأتي مبدأ الاستبعاد.",
+  "en": "After this lesson you can write one wave function for two particles, and know why the particles of the universe are bosons or fermions and where the exclusion principle comes from.",
+  "chapters": [
+   {
+    "t": 80,
+    "ar": "دالّة موجة لجسيمين",
+    "en": "The wave function of two particles"
+   },
+   {
+    "t": 320,
+    "ar": "مركز الكتلة والكتلة المختزلة",
+    "en": "Centre of mass and reduced mass"
+   },
+   {
+    "t": 800,
+    "ar": "الجسيمات المتطابقة",
+    "en": "Identical particles"
+   },
+   {
+    "t": 1100,
+    "ar": "البوزونات والفرميونات",
+    "en": "Bosons and fermions"
+   },
+   {
+    "t": 1380,
+    "ar": "مبدأ الاستبعاد لباولي",
+    "en": "The Pauli exclusion principle"
+   },
+   {
+    "t": 2220,
+    "ar": "عدّ الحالات والطاقات",
+    "en": "Counting states and energies"
+   }
+  ]
+ },
+ "32": {
+  "ar": "بعد هذا الدرس تحسب متوسّط مربّع المسافة بين جسيمين متطابقين، وترى كيف تقرّب إشارة الجمع البوزونات وتبعد إشارة الطرح الفرميونات، وكيف تصنع هذه الفكرة رابطة جزيء الهيدروجين.",
+  "en": "After this lesson you can calculate the mean square distance between two identical particles, see how a plus sign brings bosons closer and a minus sign pushes fermions apart, and how this makes the bond of the hydrogen molecule.",
+  "chapters": [
+   {
+    "t": 170,
+    "ar": "متوسّط مربّع المسافة",
+    "en": "The mean square distance"
+   },
+   {
+    "t": 1440,
+    "ar": "الحدّ المتبادل",
+    "en": "The exchange term"
+   },
+   {
+    "t": 1528,
+    "ar": "قوّة التبادل",
+    "en": "The exchange force"
+   },
+   {
+    "t": 1680,
+    "ar": "أثر التداخل",
+    "en": "The effect of overlap"
+   },
+   {
+    "t": 1890,
+    "ar": "الرابطة في جزيء الهيدروجين",
+    "en": "The bond in the hydrogen molecule"
+   },
+   {
+    "t": 2020,
+    "ar": "الجزء المكاني وجزء اللفّ",
+    "en": "The spatial part and the spin part"
+   }
+  ]
+ },
+ "33": {
+  "ar": "بعد هذا الدرس تقدّر طاقة ذرّة الهيليوم، وتشرح ترتيب الجدول الدوري، وتقرأ رموز حالات الذرّات وتجد الحالة الدنيا بقواعد هوند.",
+  "en": "After this lesson you can estimate the energy of helium, explain the order of the periodic table, read the symbols of atomic states and find the ground state with Hund's rules.",
+  "chapters": [
+   {
+    "t": 120,
+    "ar": "هاملتونيّ الذرّة",
+    "en": "The Hamiltonian of an atom"
+   },
+   {
+    "t": 520,
+    "ar": "طاقة الهيليوم",
+    "en": "The energy of helium"
+   },
+   {
+    "t": 1140,
+    "ar": "البارا هيليوم والأورثو هيليوم",
+    "en": "Parahelium and orthohelium"
+   },
+   {
+    "t": 2060,
+    "ar": "امتلاء المستويات",
+    "en": "Filling the shells"
+   },
+   {
+    "t": 2260,
+    "ar": "حجب النواة",
+    "en": "Screening of the nucleus"
+   },
+   {
+    "t": 3000,
+    "ar": "رموز الحالات وقواعد هوند",
+    "en": "State symbols and Hund's rules"
+   }
+  ]
+ },
+ "34": {
+  "ar": "بعد هذا الدرس تحسب طاقة فيرمي لمعدن، وتشرح لماذا تقاوم المادّة الضغط، ومن أين تأتي نطاقات الطاقة التي تفرّق بين الموصل والعازل.",
+  "en": "After this lesson you can calculate the Fermi energy of a metal, explain why matter resists pressure, and where the energy bands come from that separate conductors from insulators.",
+  "chapters": [
+   {
+    "t": 240,
+    "ar": "الإلكترونات الحرّة في صندوق",
+    "en": "Free electrons in a box"
+   },
+   {
+    "t": 1600,
+    "ar": "سطح فيرمي وطاقته",
+    "en": "The Fermi surface and its energy"
+   },
+   {
+    "t": 2480,
+    "ar": "ضغط الانحلال",
+    "en": "Degeneracy pressure"
+   },
+   {
+    "t": 2850,
+    "ar": "مبرهنة بلوخ",
+    "en": "Bloch's theorem"
+   },
+   {
+    "t": 4970,
+    "ar": "نطاقات الطاقة والفجوات",
+    "en": "Energy bands and gaps"
+   },
+   {
+    "t": 5460,
+    "ar": "الموصل والعازل",
+    "en": "Conductors and insulators"
+   }
+  ]
+ },
+ "35": {
+  "ar": "بعد هذا الدرس تعدّ حالات ثلاثة جسيمات طاقتها معلومة، وتحسب احتمال أن تجد أحدها في مستوى معيّن، وترى كيف يغيّر نوع الجسيم هذا الاحتمال.",
+  "en": "After this lesson you can count the states of three particles of known energy, calculate the chance of finding one at a given level, and see how the kind of particle changes that chance.",
+  "chapters": [
+   {
+    "t": 100,
+    "ar": "فرض الاحتمالات المتساوية",
+    "en": "The assumption of equal probabilities"
+   },
+   {
+    "t": 488,
+    "ar": "عدّ الحالات",
+    "en": "Counting the states"
+   },
+   {
+    "t": 750,
+    "ar": "التشكيلة",
+    "en": "The configuration"
+   },
+   {
+    "t": 1104,
+    "ar": "التشكيلة الأكثر احتمالًا",
+    "en": "The most probable configuration"
+   },
+   {
+    "t": 1216,
+    "ar": "احتمال كلّ مستوى",
+    "en": "The probability of each level"
+   },
+   {
+    "t": 1552,
+    "ar": "أثر نوع الجسيم",
+    "en": "The effect of the kind of particle"
+   }
+  ]
+ },
+ "36": {
+  "ar": "بعد هذا الدرس تعدّ الطرق التي تتحقّق بها أيّ تشكيلة، للجسيمات المتمايزة والفرميونات والبوزونات، وتتأكّد من الصيغ الثلاث بمثال تعرف جوابه.",
+  "en": "After this lesson you can count the ways any configuration can occur, for distinguishable particles, fermions and bosons, and test the three formulas on an example whose answer you know.",
+  "chapters": [
+   {
+    "t": 180,
+    "ar": "المستوى وانحلاله",
+    "en": "A level and its degeneracy"
+   },
+   {
+    "t": 328,
+    "ar": "عدد الطرق Q",
+    "en": "The number of ways Q"
+   },
+   {
+    "t": 510,
+    "ar": "عدّ المتمايزة",
+    "en": "Counting distinguishable particles"
+   },
+   {
+    "t": 1408,
+    "ar": "عدّ الفرميونات",
+    "en": "Counting fermions"
+   },
+   {
+    "t": 1912,
+    "ar": "عدّ البوزونات",
+    "en": "Counting bosons"
+   },
+   {
+    "t": 2488,
+    "ar": "اختبار الصيغ",
+    "en": "Testing the formulas"
+   }
+  ]
+ },
+ "37": {
+  "ar": "بعد هذا الدرس تصل إلى توزيعات ماكسويل وبولتزمان، وفيرمي وديراك، وبوز وأينشتاين، وتعرف معنى درجة الحرارة والجهد الكيميائي فيها، وتستنتج منها طيف الجسم الأسود الذي بدأت به ميكانيكا الكمّ.",
+  "en": "After this lesson you can reach the Maxwell-Boltzmann, Fermi-Dirac and Bose-Einstein distributions, know what temperature and chemical potential mean in them, and derive the black-body spectrum that started quantum mechanics.",
+  "chapters": [
+   {
+    "t": 90,
+    "ar": "القمّة الحادّة",
+    "en": "The sharp peak"
+   },
+   {
+    "t": 280,
+    "ar": "مضاريب لاغرانج",
+    "en": "Lagrange multipliers"
+   },
+   {
+    "t": 1400,
+    "ar": "التوزيعات الثلاثة",
+    "en": "The three distributions"
+   },
+   {
+    "t": 2820,
+    "ar": "الحرارة والجهد الكيميائي",
+    "en": "Temperature and chemical potential"
+   },
+   {
+    "t": 2944,
+    "ar": "عدد الجسيمات في حالة واحدة",
+    "en": "The number of particles in one state"
+   },
+   {
+    "t": 3648,
+    "ar": "طيف الجسم الأسود",
+    "en": "The black-body spectrum"
+   }
+  ]
+ }
+}
