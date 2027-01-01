@@ -118,6 +118,22 @@
    "workload": "PT15H"
   },
   {
+   "slug": "quantum-computing",
+   "kind": "lectures",
+   "data": "quantum-computing.json",
+   "short_ar": "الحوسبة الكمّيّة",
+   "short_en": "Quantum computing",
+   "count_ar": "مقرّر من 32 محاضرة",
+   "count_en": "Course in 32 lectures",
+   "rhythm_ar": "فيديو جديد كلّ ثلاثة أيّام، بدءًا من 5 يناير 2027",
+   "rhythm_en": "A new video every three days, from 5 January 2027",
+   "seo_ar": "Quantum computing، كورس مجّانيّ بالعربية",
+   "seo_en": "free course in Arabic",
+   "desc_ar": "كورس كامل مجّانيّ بالعربية في الحوسبة الكمّيّة (Quantum computing): 32 محاضرة من الصفر، من الكيوبت (qubit) والتشابك (entanglement) إلى خوارزميّة شور (Shor's algorithm) وتصحيح الأخطاء الكمّيّة (quantum error correction).",
+   "desc_en": "A complete free course in Arabic on quantum computing: 32 lectures from zero, from the qubit and entanglement to Shor's algorithm, Grover's search, quantum error correction and the surface code, with proofs and code.",
+   "workload": "PT16H"
+  },
+  {
    "slug": "quantum",
    "kind": "lessons",
    "data": "quantum.json",

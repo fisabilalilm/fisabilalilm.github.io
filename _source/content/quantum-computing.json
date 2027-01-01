@@ -1,0 +1,306 @@
+{
+ "title": {
+  "ar": "الحوسبة الكمّيّة: من الصفر إلى حدود البحث",
+  "en": "Quantum computing: from zero to the edge of research"
+ },
+ "lectures": 32,
+ "per_week": 2,
+ "language": "ar",
+ "needs": {
+  "ar": "الجمع والضرب ومبرهنة فيثاغورس والجيب وجيب التمام، وفي محاضرات قليلة شيء من التكامل. أمّا ميكانيكا الكمّ فنبنيها داخل المقرّر، من فوتون واحد صعودًا.",
+  "en": "Addition, multiplication, the theorem of Pythagoras, sine and cosine, and a little integration in a few lectures. Quantum mechanics itself is built inside the course, from a single photon upward."
+ },
+ "every_lecture": {
+  "ar": "من فوتون واحد إلى خوارزميّة شور والشفرة السطحيّة وأسئلة البحث المفتوحة. لكلّ محاضرة فيلمها، وملاحظات مكتوبة مع البراهين، وبرامج المحاكاة، ومسائل مع حلولها. وبعد كلّ محاضرتين إلى أربع، فيديو يحلّ مسائلها خطوة خطوة.",
+  "en": "From a single photon to Shor's algorithm, the surface code and the open questions of research. Every lecture has its film, written notes with the proofs, simulation programs, and problems with solutions. After every two to four lectures, a video solves their problems step by step."
+ },
+ "units": [
+  {
+   "unit": 1,
+   "ar": "الكيوبت: المعلومة الكمّيّة",
+   "en": "The qubit: quantum information",
+   "lectures": [
+    {
+     "lecture": 1,
+     "title_ar": "فوتون واحد وطريقان",
+     "title_en": "One photon, two paths",
+     "question_ar": "سددنا طريقًا، فوصل الضوء إلى مكان لم يكن يصل إليه. كيف؟",
+     "question_en": "We blocked a path, and light arrived where none had arrived before. How?"
+    },
+    {
+     "lecture": 2,
+     "title_ar": "الكيوبت على سطح كرة",
+     "title_en": "The qubit on the surface of a sphere",
+     "question_ar": "مهما أدرنا المغناطيس، تعطي ذرّة الفضّة نتيجتين فقط. فأين الاتّجاه في حالة الكيوبت؟",
+     "question_en": "However we turn the magnet, a silver atom gives only two outcomes. Where is the direction in the state of a qubit?"
+    },
+    {
+     "lecture": 3,
+     "title_ar": "كلّ بوّابة دوران",
+     "title_en": "Every gate is a rotation",
+     "question_ar": "بعد دورة كاملة، يعود العزم المغناطيسيّ للنيوترون إلى اتّجاهه. فلماذا لا تعود حالته كما كانت إلّا بعد دورتين؟",
+     "question_en": "After one full turn the magnetic moment of a neutron is back in its direction. Why does its state come back only after two turns?"
+    },
+    {
+     "lecture": 4,
+     "title_ar": "لحظة القياس",
+     "title_en": "The moment of measurement",
+     "question_ar": "موجة تدير الأيون من الصفر إلى الواحد في ربع ثانية. فلماذا يبقى في الصفر إذا قسناه أربعًا وستّين مرّة في هذه المدّة؟",
+     "question_en": "A wave turns an ion from zero to one in a quarter of a second. Why does it stay in zero if we measure it sixty-four times during that time?"
+    }
+   ]
+  },
+  {
+   "unit": 2,
+   "ar": "التشابك الكمّيّ",
+   "en": "Entanglement",
+   "lectures": [
+    {
+     "lecture": 5,
+     "title_ar": "كيوبتان وأربع سعات",
+     "title_en": "Two qubits and four amplitudes",
+     "question_ar": "قاس باحثون فوتونين في قريتين بينهما نحو أحد عشر كيلومترًا. فلماذا يظهر التداخل حين نقارن القائمتين، ولا يظهر في أيّ قائمة وحدها؟",
+     "question_en": "Researchers measured two photons in two villages about eleven kilometres apart. Why does the interference appear when we compare the two lists, and never in one list alone?"
+    },
+    {
+     "lecture": 6,
+     "title_ar": "نصنع التشابك",
+     "title_en": "Making entanglement",
+     "question_ar": "نبضة ليزر واحدة جعلت أيونين يتّفقان في 89 مرّة من كلّ مئة. فكيف نثبت أنّهما متشابكان، وليسا مثل قطعة نقد؟",
+     "question_en": "One laser pulse made two ions agree in 89 runs out of every hundred. How do we prove that they are entangled, and not like a coin?"
+    },
+    {
+     "lecture": 7,
+     "title_ar": "هل كانت النتائج محدّدة مسبقًا؟",
+     "title_en": "Were the outcomes fixed in advance?",
+     "question_ar": "إلكترونان في مختبرين بينهما 1280 مترًا نجحا في 80 مرّة من كلّ مئة، ولا تنجح أيّ نتائج مكتوبة مسبقًا في أكثر من 75 في المتوسّط. فما الذي سقط؟",
+     "question_en": "Two electrons in two laboratories 1280 metres apart won 80 trials out of every hundred, and no outcomes written in advance win more than 75 on average. What has fallen?"
+    },
+    {
+     "lecture": 8,
+     "title_ar": "ننقل الحالة، ولا ننسخها",
+     "title_en": "We move the state, we do not copy it",
+     "question_ar": "في عام 2017 ظهرت حالة فوتون على فوتون آخر عند قمر اصطناعيّ، مع أنّ الأوّل بقي على الأرض ولم يعرف أحد حالته من القياس. فكيف وصلت؟",
+     "question_en": "In 2017 the state of a photon appeared on another photon at a satellite, although the first one stayed on the ground and nobody learned its state from a measurement. How did it get there?"
+    },
+    {
+     "lecture": 9,
+     "title_ar": "مفتاح لا يُقرأ من غير أثر",
+     "title_en": "A key that nobody can read without a trace",
+     "question_ar": "في عام 2016 أرسل قمر اصطناعيّ مفتاحًا سرّيًّا بالضوء في الهواء المفتوح. فكيف عرفوا أنّ أحدًا لم يقرأه في الطريق؟",
+     "question_en": "In 2016 a satellite sent a secret key with light through the open air. How did they know that nobody had read it on the way?"
+    }
+   ]
+  },
+  {
+   "unit": 3,
+   "ar": "الدارات والبوّابات",
+   "en": "Circuits and gates",
+   "lectures": [
+    {
+     "lecture": 10,
+     "title_ar": "دارات لا تمحو",
+     "title_en": "Circuits that erase nothing",
+     "question_ar": "في عام 2012 محا باحثون في ليون بتًّا واحدًا، وقاسوا الحرارة التي أخذها الماء حوله. ومهما أبطأوا العمليّة، لم ينزل المتوسّط تحت حدّ معيّن. فمن أين يأتي هذا الحدّ؟ وكيف نحسب من غير محو؟",
+     "question_en": "In 2012 researchers in Lyon erased a single bit and measured the heat that the water around it took. However slowly they worked, the average did not fall below a certain limit. Where does the limit come from, and how do we compute without erasing?"
+    },
+    {
+     "lecture": 11,
+     "title_ar": "بوّابات قليلة تكفي",
+     "title_en": "A few gates are enough",
+     "question_ar": "الخوارزميّات تحتاج إلى دورانات بزوايا كثيرة جدًّا، والزوايا لا نهاية لها. لكنّ الكيوبت المنطقيّ ليس له إلّا أربع بوّابات. فهل تكفي؟ وكم مرّة نستعملها؟",
+     "question_en": "Algorithms need rotations by very many angles, and there is no end to the angles. But a logical qubit has only four gates. Are they enough, and how many times do we use them?"
+    },
+    {
+     "lecture": 12,
+     "title_ar": "الكلّ معلوم، والجزء عشوائيّ",
+     "title_en": "The whole is known, its parts are random",
+     "question_ar": "ستّ ذرّات معزولة نعرف حالتها معًا، لكنّ عدد الذرّات في كلّ موقع عشوائيّ كما في جسم ساخن. فكيف نعرف حالة الكلّ، ولا نعرف حالة الجزء؟",
+     "question_en": "We know the state of six isolated atoms together, but the number of atoms in every site is random, as in a hot body. How can we know the state of the whole, and not the state of a part?"
+    }
+   ]
+  },
+  {
+   "unit": 4,
+   "ar": "الخوارزميّات الأولى: كيف يربح الحاسوب الكمّيّ؟",
+   "en": "The first algorithms: how a quantum computer wins",
+   "lectures": [
+    {
+     "lecture": 13,
+     "title_ar": "سؤال واحد يكفي",
+     "title_en": "One question is enough",
+     "question_ar": "دالّة صغيرة لها قيمتان، ونريد أن نعرف هل هما متساويتان. الحاسوب العاديّ يستعمل الدالّة مرّتين. فكيف عرف جزيء في سائل النتيجة من استعمال واحد؟",
+     "question_en": "A small function has two values, and we want to know whether they are equal. An ordinary computer uses the function twice. How did a molecule in a liquid know the result from one use?"
+    },
+    {
+     "lecture": 14,
+     "title_ar": "السرّ المخفيّ",
+     "title_en": "The hidden secret",
+     "question_ar": "صندوق يخفي عددًا من ستّة بتّات، ولا يعطي إلّا بتًّا واحدًا في كلّ استعمال. فكيف عرفت رقاقة كمّيّة العدد كلّه من استعمال واحد، في ثلاثة أرباع المرّات تقريبًا؟",
+     "question_en": "A box hides a number of six bits, and gives only one bit in each use. How did a quantum chip learn the whole number from one use, in about three quarters of the games?"
+    },
+    {
+     "lecture": 15,
+     "title_ar": "تحويل فورييه الكمّيّ",
+     "title_en": "The quantum Fourier transform",
+     "question_ar": "أربعة أعداد بينها خطوة ثابتة، والقياس يعطي عددًا واحدًا فقط. فكيف كشفت نبضات ليزر على ثلاثة أيونات هذه الخطوة، بلا أيّ بوّابة بين أيونين؟",
+     "question_en": "Four numbers with a fixed step between them, and a measurement gives only one number. How did laser pulses on three ions reveal the step, without any gate between two ions?"
+    },
+    {
+     "lecture": 16,
+     "title_ar": "تقدير الطور",
+     "title_en": "Phase estimation",
+     "question_ar": "كلّ فوتون يعطي نقرة واحدة: صفرًا أو واحدًا. فكيف قرأت فوتونات قليلة زاوية مجهولة بدقّة تحتاج عادة إلى آلاف الفوتونات؟",
+     "question_en": "Every photon gives one click: zero or one. How did a few photons read an unknown angle with a precision that usually needs thousands of photons?"
+    }
+   ]
+  },
+  {
+   "unit": 5,
+   "ar": "الخوارزميّات المشهورة",
+   "en": "The famous algorithms",
+   "lectures": [
+    {
+     "lecture": 17,
+     "title_ar": "خوارزميّة شور",
+     "title_en": "Shor's algorithm",
+     "question_ar": "ضرب جهاز من خمسة أيونات عددًا في 7 مرّة بعد مرّة، فأخبرنا أنّ 15 هي 3 في 5. كيف؟",
+     "question_en": "A device of five ions multiplied a number by 7, time after time, and told us that 15 is 3 times 5. How?"
+    },
+    {
+     "lecture": 18,
+     "title_ar": "ماذا يلزم لفتح قفل حقيقيّ؟",
+     "title_en": "What does it take to open a real lock?",
+     "question_ar": "جهاز فيه 133 كيوبتًا لم يستطع أن يحلّل عددًا من ستّة بتّات. فماذا ينقصه؟",
+     "question_en": "A device with 133 qubits could not factor a number of six bits. What does it lack?"
+    },
+    {
+     "lecture": 19,
+     "title_ar": "كيف نبحث بلا نمط؟",
+     "title_en": "How do we search without a pattern?",
+     "question_ar": "مليون درج وفي واحد منها مفتاح. فكيف تكفي 785 محاولة؟",
+     "question_en": "A million drawers and a key in one of them. How can 785 tries be enough?"
+    },
+    {
+     "lecture": 20,
+     "title_ar": "ذرّة تمشي: تضخيم السعة والمشي الكمّيّ",
+     "title_en": "An atom that walks: amplitude amplification and quantum walks",
+     "question_ar": "ذرّة تختار بين اليمين واليسار في كلّ خطوة. فكيف تبتعد أسرع من إنسان يرمي قطعة نقود؟",
+     "question_en": "An atom has right and left in front of it in every step. How does it get away faster than a person who tosses a coin?"
+    }
+   ]
+  },
+  {
+   "unit": 6,
+   "ar": "الكيوبت الحقيقيّ: الفيزياء والضجيج",
+   "en": "The real qubit: physics and noise",
+   "lectures": [
+    {
+     "lecture": 21,
+     "title_ar": "ذرّة من صنعنا: كيف نصنع كيوبتًا؟",
+     "title_en": "An atom of our own: how do we make a qubit?",
+     "question_ar": "في دارة كهربائيّة مليارات الإلكترونات. فكيف تصير لها معًا مستويات طاقة، كأنّها جسيم واحد؟",
+     "question_en": "An electric circuit holds billions of electrons. How do they get energy levels together, as if they were a single particle?"
+    },
+    {
+     "lecture": 22,
+     "title_ar": "كم يعيش الكيوبت؟ ولماذا يفقد حالته؟",
+     "title_en": "How long does a qubit live, and why does it lose its state?",
+     "question_ar": "ضاعت إشارة الكيوبت بعد 7 ميكروثوانٍ، ثمّ أعادتها نبضة واحدة. فهل ضاع التراكب حقًّا؟",
+     "question_en": "The signal of the qubit was gone after 7 microseconds, and a single pulse brought it back. Was the superposition really lost?"
+    },
+    {
+     "lecture": 23,
+     "title_ar": "كم مرّة تخطئ بوّابة كمّيّة؟ وكيف نقيس ذلك؟",
+     "title_en": "How often does a quantum gate go wrong, and how do we measure it?",
+     "question_ar": "بوّابة تخطئ مرّة في كلّ سبعة ملايين، وجهاز القياس يخطئ مرّة في كلّ ألف. فكيف نقيس شيئًا أصغر كثيرًا من خطأ القياس؟",
+     "question_en": "A gate goes wrong once in seven million times, and the measurement once in a thousand. How do we measure something much smaller than the error of the measurement?"
+    }
+   ]
+  },
+  {
+   "unit": 7,
+   "ar": "تصحيح الأخطاء الكمّيّة",
+   "en": "Quantum error correction",
+   "lectures": [
+    {
+     "lecture": 24,
+     "title_ar": "كيف نصحّح خطأً في حالة لا نعرفها؟",
+     "title_en": "How do we correct an error in a state that we do not know?",
+     "question_ar": "في رقاقة من تسعة كيوبتات، تحفظ خمسة منها المعلومة وتحرسها أربعة. تبيّن الأربعة مكان الخطأ، ولا تبيّن أبدًا ماذا في الخمسة. فكيف يكون ذلك؟",
+     "question_en": "In a chip of nine qubits, five hold the information and four guard it. The four show the place of an error, and never what is in the five. How can that be?"
+    },
+    {
+     "lecture": 25,
+     "title_ar": "شفرة واحدة تصحّح كلّ خطأ في كيوبت واحد",
+     "title_en": "One code that corrects every error in one qubit",
+     "question_ar": "الأخطاء الممكنة في كيوبت واحد لا نهاية لعددها، ونتائج الكيوبتات المساعدة عددها محدود. فكيف تكفي هذه النتائج لتصحيح كلّ خطأ ممكن؟",
+     "question_en": "The possible errors in one qubit are infinitely many, while the outcomes of the helper qubits are limited in number. How are they enough to correct every possible error?"
+    },
+    {
+     "lecture": 26,
+     "title_ar": "الشفرة السطحيّة",
+     "title_en": "The surface code",
+     "question_ar": "كلّ مساعد يلمس أربعة كيوبتات على الأكثر، فلا يرى إلّا جزءًا صغيرًا من الرقاقة. فكيف تحمي هذه القياسات الصغيرة حالة موزّعة على الرقاقة كلّها؟",
+     "question_en": "Every helper touches four qubits at most, so it sees only a small part of the chip. How do these small measurements protect a state that is spread over the whole chip?"
+    },
+    {
+     "lecture": 27,
+     "title_ar": "العتبة",
+     "title_en": "The threshold",
+     "question_ar": "كلّ ترانزمون نضيفه يخطئ مثل غيره. فلماذا تنفع الزيادة في رقاقة، ولا تكاد تنفع في أخرى؟",
+     "question_en": "Every transmon we add fails like the others. Why does adding more help on one chip, and hardly help on another?"
+    }
+   ]
+  },
+  {
+   "unit": 8,
+   "ar": "فيمَ ينفع الحاسوب الكمّيّ؟",
+   "en": "What is a quantum computer good for?",
+   "lectures": [
+    {
+     "lecture": 28,
+     "title_ar": "محاكاة الطبيعة",
+     "title_en": "Simulating nature",
+     "question_ar": "صدى في جزيء يعطي المسافة بين نواتين. فكيف حسب تسعة كيوبتات المسافة نفسها؟",
+     "question_en": "An echo in a molecule gives the distance between two nuclei. How did nine qubits find the same distance?"
+    },
+    {
+     "lecture": 29,
+     "title_ar": "آلات اليوم: ماذا تستطيع؟",
+     "title_en": "What can today's machines do?",
+     "question_ar": "زاوية حُسبت على الورق حسابًا صحيحًا، وزاوية وجدها البحث على الرقاقة. فلماذا كان خطأ الأولى أكبر؟",
+     "question_en": "One angle was calculated correctly on paper, another was found by a search on the chip. Why did the first one give the larger error?"
+    },
+    {
+     "lecture": 30,
+     "title_ar": "متى يتفوّق الحاسوب الكمّيّ حقًّا؟",
+     "title_en": "When is a quantum computer truly ahead?",
+     "question_ar": "عمل أنجزته رقاقة كمّيّة في 200 ثانية، وقيل إنّه يحتاج إلى عشرة آلاف عام على حاسوب عاديّ. وبعد خمسة أعوام أُنجز في 86 ثانية. فما الذي تغيّر؟",
+     "question_en": "A quantum chip finished a job in 200 seconds, and it was said to need ten thousand years on an ordinary computer. Five years later it was done in 86 seconds. What changed?"
+    }
+   ]
+  },
+  {
+   "unit": 9,
+   "ar": "حدود البحث",
+   "en": "The edge of research",
+   "lectures": [
+    {
+     "lecture": 31,
+     "title_ar": "كيف نحسب على حالة محميّة؟",
+     "title_en": "How do we calculate with a protected state?",
+     "question_ar": "الحماية تمنع كلّ تغيير للحالة، والحساب تغيير للحالة. فكيف نحسب ولا نرفع الحماية؟ وكم كيوبتًا يحتاج كسر الشفرة؟",
+     "question_en": "Protection prevents every change of the state, and a calculation is a change of the state. How do we calculate without losing the protection? And how many qubits does it take to break the code?"
+    },
+    {
+     "lecture": 32,
+     "title_ar": "أسئلة بلا حلّ",
+     "title_en": "Open questions",
+     "question_ar": "ما الذي ينقص الحاسوب الكمّيّ؟ هل هو عدد الكيوبتات فقط، أم أنّ هناك أسئلة لا يعرف أحد حلّها؟",
+     "question_en": "What is a quantum computer still missing? Only the number of qubits, or are there questions that nobody can answer?"
+    }
+   ]
+  }
+ ]
+}
