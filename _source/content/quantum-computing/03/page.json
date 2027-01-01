@@ -1,0 +1,186 @@
+{
+ "course": {
+  "ar": "الحوسبة الكمّيّة: من الصفر إلى حدود البحث",
+  "en": "Quantum computing: from zero to the edge of research"
+ },
+ "kind": "lecture",
+ "lecture": 3,
+ "title": {
+  "ar": "كلّ بوّابة دوران",
+  "en": "Every gate is a rotation"
+ },
+ "question": {
+  "ar": "بعد دورة كاملة، يعود العزم المغناطيسيّ للنيوترون إلى اتّجاهه. فلماذا لا تعود حالته كما كانت إلّا بعد دورتين؟",
+  "en": "After one full turn the magnetic moment of a neutron is back in its direction. Why does its state come back only after two turns?"
+ },
+ "needs": {
+  "ar": "المحاضرتان 1 و2، والجيب وجيب التمام",
+  "en": "Lectures 1 and 2, the sine and the cosine"
+ },
+ "summary": {
+  "ar": [
+   "في عام 1975، في مدينة غرونوبل، أدار باحثون العزم المغناطيسيّ للنيوترون دورة كاملة، فعاد إلى اتّجاهه الأوّل. لكنّ عدد النيوترونات عند الكاشف لم يعد كما كان، إلّا بعد دورة ثانية! فما الذي تغيّر بعد الدورة الأولى؟ وحلّ هذا اللغز يشرح كيف تعمل كلّ بوّابة على كيوبت واحد في الحاسوب الكمّيّ: إنّها دوران لكرة بلوخ، له محور وزاوية.",
+   "هذه المحاضرة الثالثة من مقرّر كامل في الحوسبة الكمّيّة (quantum computing)، بالعربية الفصحى، من فوتون واحد إلى حدود البحث. نشرح كلّ كلمة في مكانها، وكلّ معادلة ومعناها الفيزيائيّ: لماذا كلّ بوّابة دوران (rotation)، ثمّ محور كلّ بوّابة مشهورة وزاويتها: بوّابات باولي (Pauli gates) وهادامار (Hadamard)، ثمّ نبرهن على نصف الزاوية ونحلّ اللغز، ثمّ معادلة شرودنغر (Schrödinger equation) والهاملتونيّ (Hamiltonian) والرنين (resonance): كيف ندير الحالة في المختبر. وفي النهاية نعيد تجربة غرونوبل في الحاسوب بمعادلة شرودنغر وحدها."
+  ],
+  "en": [
+   "In 1975, in Grenoble, researchers turned the magnetic moment of a neutron by one full turn, and it was back in its first direction. But the number of neutrons at the detector came back only after a second turn! What had changed after the first one? The solution of this puzzle explains how every gate on one qubit works in a quantum computer: it is a rotation of the Bloch sphere, with an axis and an angle.",
+   "This is the third lecture of a full course on quantum computing in standard Arabic with English captions, from one photon to the edge of research. Every word is explained where it first appears, and every equation with its physical meaning: why every gate is a rotation, then the axis and the angle of every famous gate (the Pauli gates and the Hadamard gate), then the proof of the half angle and the solution of the puzzle, then the Schrödinger equation, the Hamiltonian and resonance: how the state is turned in the laboratory. At the end we repeat the Grenoble experiment on the computer with the Schrödinger equation alone."
+  ]
+ },
+ "results": [
+  {
+   "ar": "كلّ بوّابة على كيوبت واحد دوران لكرة بلوخ، له محور وزاوية",
+   "en": "Every gate on one qubit is a rotation of the Bloch sphere, with an axis and an angle"
+  },
+  {
+   "ar": "لا توجد بوّابة تنقل كلّ حالة إلى النقطة المقابلة لها على الكرة",
+   "en": "No gate carries every state to the opposite point of the sphere"
+  },
+  {
+   "ar": "إذا دارت الكرة بزاوية، دار متّجه الحالة على السبّورة بنصفها",
+   "en": "When the sphere turns by an angle, the state vector on the board turns by half of it"
+  },
+  {
+   "ar": "بعد دورة كاملة تنعكس إشارة الحالة، ولا يظهر ذلك إلّا بالتداخل مع طريق لم تدر فيه",
+   "en": "After one full turn the sign of the state is reversed, and only interference with a way without a turn shows it"
+  },
+  {
+   "ar": "تردّد الدوران هو فرق الطاقة مقسومًا على ثابت بلانك، ومتّجه الهاملتونيّ يحدّد محور الدوران",
+   "en": "The frequency of the rotation is the energy difference divided by Planck's constant, and the vector of the Hamiltonian gives the axis"
+  },
+  {
+   "ar": "نبضة من الموجات الدقيقة تردّدها تردّد الكيوبت تنقله من الصفر إلى الواحد، ومدّتها تحدّد زاوية الدوران",
+   "en": "A microwave pulse at the frequency of the qubit carries it from zero to one, and its duration sets the angle"
+  }
+ ],
+ "video": {
+  "youtube_id": "stZDiI_94j0",
+  "premiere": "2027-01-11T18:00:00Z",
+  "title_ar": "دورة كاملة لا تكفي! لماذا يحتاج النيوترون إلى دورتين؟ | الحوسبة الكمّيّة من الصفر، المحاضرة 3",
+  "title_en": "One full turn is not enough! Every quantum gate is a rotation | Quantum Computing, Lecture 3 (in Arabic)",
+  "language": "ar",
+  "duration_s": 1617.8
+ },
+ "chapters": [
+  {
+   "t": 0,
+   "ar": "دورة كاملة لا تكفي",
+   "en": "One full turn is not enough"
+  },
+  {
+   "t": 172,
+   "ar": "كلّ بوّابة دوران",
+   "en": "Every gate is a rotation"
+  },
+  {
+   "t": 426,
+   "ar": "البوّابات المشهورة",
+   "en": "The famous gates"
+  },
+  {
+   "t": 645,
+   "ar": "نصف الزاوية وحلّ اللغز",
+   "en": "Half of the angle, and the solution of the puzzle"
+  },
+  {
+   "t": 986,
+   "ar": "كيف ندير الحالة في المختبر؟",
+   "en": "How do we turn the state in the laboratory?"
+  },
+  {
+   "t": 1291,
+   "ar": "نعيد التجربة في الحاسوب",
+   "en": "We repeat the experiment on the computer"
+  },
+  {
+   "t": 1434,
+   "ar": "خلاصة المحاضرة",
+   "en": "Summary of the lecture"
+  }
+ ],
+ "files": [
+  {
+   "kind": "notes",
+   "name": "L03_notes.pdf",
+   "bytes": 391316,
+   "ar": "النصّ الكامل مع البراهين، والأشكال، وثماني مسائل مع حلولها، والمراجع",
+   "en": "Full text with proofs, figures, eight problems with solutions, references"
+  },
+  {
+   "kind": "code",
+   "name": "L03_code.zip",
+   "bytes": 1242731,
+   "ar": "محاكاة تجربة غرونوبل من معادلة شرودنغر وحدها، واختبار اثنتي عشرة بوّابة ضوئيّة بأربع وعشرين حالة، ورسم الأشكال",
+   "en": "Simulation of the Grenoble experiment from the Schrödinger equation alone, a test of twelve photonic gates with 24 states, and the figures"
+  },
+  {
+   "kind": "cover",
+   "name": "L03_cover.jpg",
+   "bytes": 354807
+  },
+  {
+   "kind": "captions_ar",
+   "name": "L03_ar.srt",
+   "bytes": 39803
+  },
+  {
+   "kind": "captions_en",
+   "name": "L03_en.srt",
+   "bytes": 35720
+  }
+ ],
+ "references": [
+  {
+   "text": "H. Rauch, A. Zeilinger, G. Badurek, A. Wilfing, W. Bauspiess, U. Bonse, Verification of coherent spinor rotation of fermions, Phys. Lett. A 54, 425 (1975).",
+   "url": "https://doi.org/10.1016/0375-9601(75)90798-7"
+  },
+  {
+   "text": "S. A. Werner, R. Colella, A. W. Overhauser, C. F. Eagen, Observation of the phase shift of a neutron due to precession in a magnetic field, Phys. Rev. Lett. 35, 1053 (1975).",
+   "url": "https://doi.org/10.1103/PhysRevLett.35.1053"
+  },
+  {
+   "text": "H. Rauch, A. Wilfing, W. Bauspiess, U. Bonse, Precise determination of the 4π-periodicity factor of a spinor wave function, Z. Phys. B 29, 281 (1978).",
+   "url": "https://doi.org/10.1007/BF01321193"
+  },
+  {
+   "text": "H. Rauch, W. Treimer, U. Bonse, Test of a single crystal neutron interferometer, Phys. Lett. A 47, 369 (1974).",
+   "url": "https://doi.org/10.1016/0375-9601(74)90132-7"
+  },
+  {
+   "text": "H. J. Bernstein, Spin precession during interferometry of fermions and the phase factor associated with rotations through 2π radians, Phys. Rev. Lett. 18, 1102 (1967).",
+   "url": "https://doi.org/10.1103/PhysRevLett.18.1102"
+  },
+  {
+   "text": "Y. Aharonov, L. Susskind, Observability of the sign change of spinors under 2π rotations, Phys. Rev. 158, 1237 (1967).",
+   "url": "https://doi.org/10.1103/PhysRev.158.1237"
+  },
+  {
+   "text": "L. Euler, Formulae generales pro translatione quacunque corporum rigidorum, Novi Comm. Acad. Sci. Petrop. 20, 189 (1776).",
+   "url": null
+  },
+  {
+   "text": "E. Schrödinger, An undulatory theory of the mechanics of atoms and molecules, Phys. Rev. 28, 1049 (1926).",
+   "url": "https://doi.org/10.1103/PhysRev.28.1049"
+  },
+  {
+   "text": "R. P. Feynman, F. L. Vernon, R. W. Hellwarth, Geometrical representation of the Schrödinger equation for solving maser problems, J. Appl. Phys. 28, 49 (1957).",
+   "url": "https://doi.org/10.1063/1.1722572"
+  },
+  {
+   "text": "I. I. Rabi, Space quantization in a gyrating magnetic field, Phys. Rev. 51, 652 (1937).",
+   "url": "https://doi.org/10.1103/PhysRev.51.652"
+  },
+  {
+   "text": "F. Arute et al., Quantum supremacy using a programmable superconducting processor, Nature 574, 505 (2019).",
+   "url": "https://doi.org/10.1038/s41586-019-1666-5"
+  },
+  {
+   "text": "D. C. McKay, C. J. Wood, S. Sheldon, J. M. Chow, J. M. Gambetta, Efficient Z gates for quantum computing, Phys. Rev. A 96, 022330 (2017).",
+   "url": "https://doi.org/10.1103/PhysRevA.96.022330"
+  },
+  {
+   "text": "V. Bužek, M. Hillery, R. F. Werner, Optimal manipulations with qubits: Universal-NOT gate, Phys. Rev. A 60, R2626 (1999).",
+   "url": "https://doi.org/10.1103/PhysRevA.60.R2626"
+  }
+ ]
+}
