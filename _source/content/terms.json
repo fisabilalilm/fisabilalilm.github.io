@@ -1091,5 +1091,229 @@
    "diffusion model",
    "quantization"
   ]
+ },
+ "quantum-computing": {
+  "1": [
+   "qubit",
+   "superposition",
+   "Mach-Zehnder interferometer"
+  ],
+  "2": [
+   "Bloch sphere",
+   "Stern-Gerlach experiment",
+   "relative phase"
+  ],
+  "3": [
+   "quantum gates",
+   "Pauli gates",
+   "Hadamard gate"
+  ],
+  "4": [
+   "quantum measurement",
+   "projective measurement",
+   "quantum Zeno effect"
+  ],
+  "5": [
+   "two qubits",
+   "tensor product",
+   "two-photon interference"
+  ],
+  "6": [
+   "entanglement",
+   "CNOT gate",
+   "Bell states"
+  ],
+  "7": [
+   "Bell inequality",
+   "CHSH",
+   "EPR paradox"
+  ],
+  "8": [
+   "quantum teleportation",
+   "no-cloning theorem"
+  ],
+  "9": [
+   "BB84",
+   "quantum key distribution",
+   "quantum cryptography"
+  ],
+  "10": [
+   "reversible computing",
+   "Landauer's principle",
+   "Toffoli gate"
+  ],
+  "11": [
+   "universal gate set",
+   "Clifford+T",
+   "Solovay-Kitaev theorem"
+  ],
+  "12": [
+   "density matrix",
+   "entanglement entropy",
+   "partial trace"
+  ],
+  "13": [
+   "Deutsch algorithm",
+   "Deutsch-Jozsa algorithm",
+   "quantum parallelism"
+  ],
+  "14": [
+   "Bernstein-Vazirani algorithm",
+   "Simon's algorithm"
+  ],
+  "15": [
+   "quantum Fourier transform",
+   "QFT"
+  ],
+  "16": [
+   "quantum phase estimation"
+  ],
+  "17": [
+   "Shor's algorithm",
+   "order finding",
+   "factoring"
+  ],
+  "18": [
+   "breaking RSA",
+   "Shor's algorithm resources",
+   "modular multiplication"
+  ],
+  "19": [
+   "Grover's algorithm",
+   "quantum search"
+  ],
+  "20": [
+   "amplitude amplification",
+   "quantum walk"
+  ],
+  "21": [
+   "transmon",
+   "superconducting qubit",
+   "Josephson junction"
+  ],
+  "22": [
+   "decoherence",
+   "T1 and T2",
+   "Ramsey experiment",
+   "spin echo"
+  ],
+  "23": [
+   "randomized benchmarking",
+   "gate fidelity"
+  ],
+  "24": [
+   "quantum error correction",
+   "repetition code",
+   "parity checks"
+  ],
+  "25": [
+   "Shor code",
+   "Steane code",
+   "stabilizers"
+  ],
+  "26": [
+   "surface code",
+   "minimum-weight perfect matching",
+   "decoder"
+  ],
+  "27": [
+   "threshold theorem",
+   "logical error rate",
+   "Google Willow"
+  ],
+  "28": [
+   "quantum simulation",
+   "Trotter formula",
+   "Hubbard model"
+  ],
+  "29": [
+   "NISQ",
+   "VQE",
+   "QAOA"
+  ],
+  "30": [
+   "quantum advantage",
+   "random circuit sampling",
+   "quantum supremacy"
+  ],
+  "31": [
+   "fault-tolerant quantum computing",
+   "magic state distillation",
+   "lattice surgery"
+  ],
+  "32": [
+   "quantum LDPC codes",
+   "decoded quantum interferometry",
+   "open problems"
+  ],
+  "P1": [
+   "solved problems",
+   "qubit",
+   "pulse errors",
+   "qubit readout"
+  ],
+  "P2": [
+   "solved problems",
+   "entanglement",
+   "Bell states",
+   "CHSH"
+  ],
+  "P3": [
+   "solved problems",
+   "teleportation",
+   "BB84",
+   "reversible circuits"
+  ],
+  "P4": [
+   "solved problems",
+   "Clifford+T",
+   "density matrix",
+   "Deutsch-Jozsa"
+  ],
+  "P5": [
+   "solved problems",
+   "Simon's algorithm",
+   "QFT",
+   "phase estimation"
+  ],
+  "P6": [
+   "solved problems",
+   "Shor's algorithm",
+   "RSA"
+  ],
+  "P7": [
+   "solved problems",
+   "Grover's algorithm",
+   "amplitude amplification"
+  ],
+  "P8": [
+   "solved problems",
+   "transmon",
+   "T1 and T2",
+   "randomized benchmarking"
+  ],
+  "P9": [
+   "solved problems",
+   "repetition code",
+   "Steane code"
+  ],
+  "P10": [
+   "solved problems",
+   "surface code",
+   "threshold",
+   "transmon"
+  ],
+  "P11": [
+   "solved problems",
+   "quantum simulation",
+   "QAOA",
+   "quantum advantage"
+  ],
+  "P12": [
+   "solved problems",
+   "fault tolerance",
+   "magic states",
+   "entanglement"
+  ]
  }
 }

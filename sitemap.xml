@@ -1,19 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
-<url><loc>https://fisabilalilm.com/</loc><lastmod>2026-12-31</lastmod></url>
-<url><loc>https://fisabilalilm.com/en/</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://fisabilalilm.com/</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://fisabilalilm.com/en/</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://fisabilalilm.com/ai/</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://fisabilalilm.com/en/ai/</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://fisabilalilm.com/films/</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://fisabilalilm.com/en/films/</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://fisabilalilm.com/shorts/</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://fisabilalilm.com/en/shorts/</loc><lastmod>2026-12-31</lastmod></url>
-<url><loc>https://fisabilalilm.com/courses/</loc><lastmod>2026-12-30</lastmod></url>
-<url><loc>https://fisabilalilm.com/en/courses/</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://fisabilalilm.com/courses/</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://fisabilalilm.com/en/courses/</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://fisabilalilm.com/quantum/</loc><lastmod>2026-12-25</lastmod></url>
 <url><loc>https://fisabilalilm.com/en/quantum/</loc><lastmod>2026-12-25</lastmod></url>
-<url><loc>https://fisabilalilm.com/topology/</loc><lastmod>2026-12-31</lastmod></url>
-<url><loc>https://fisabilalilm.com/en/topology/</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://fisabilalilm.com/topology/</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://fisabilalilm.com/en/topology/</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://fisabilalilm.com/quantum-computing/</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://fisabilalilm.com/en/quantum-computing/</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://fisabilalilm.com/ai/1/</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://fisabilalilm.com/en/ai/1/</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://fisabilalilm.com/ai/2/</loc><lastmod>2026-12-31</lastmod></url>
@@ -118,6 +120,12 @@
 <url><loc>https://fisabilalilm.com/en/topology/12/</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://fisabilalilm.com/topology/13/</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://fisabilalilm.com/en/topology/13/</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://fisabilalilm.com/quantum-computing/1/</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://fisabilalilm.com/en/quantum-computing/1/</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://fisabilalilm.com/quantum-computing/2/</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://fisabilalilm.com/en/quantum-computing/2/</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://fisabilalilm.com/quantum-computing/4/</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://fisabilalilm.com/en/quantum-computing/4/</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://fisabilalilm.com/ai/problems/1/</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://fisabilalilm.com/en/ai/problems/1/</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://fisabilalilm.com/topology/problems/1/</loc><lastmod>2026-12-31</lastmod></url>

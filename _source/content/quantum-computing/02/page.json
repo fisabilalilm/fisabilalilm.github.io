@@ -1,0 +1,171 @@
+{
+ "course": {
+  "ar": "الحوسبة الكمّيّة: من الصفر إلى حدود البحث",
+  "en": "Quantum computing: from zero to the edge of research"
+ },
+ "kind": "lecture",
+ "lecture": 2,
+ "title": {
+  "ar": "الكيوبت على سطح كرة",
+  "en": "The qubit on the surface of a sphere"
+ },
+ "question": {
+  "ar": "مهما أدرنا المغناطيس، تعطي ذرّة الفضّة نتيجتين فقط. فأين الاتّجاه في حالة الكيوبت؟",
+  "en": "However we turn the magnet, a silver atom gives only two outcomes. Where is the direction in the state of a qubit?"
+ },
+ "needs": {
+  "ar": "المحاضرة 1، والجيب وجيب التمام",
+  "en": "Lecture 1, the sine and the cosine"
+ },
+ "summary": {
+  "ar": [
+   "في شتاء عام 1922، في مدينة فرانكفورت، مرّر باحثان ذرّات الفضّة بين قطبي مغناطيس. نتوقّع أن نرى على الزجاج بقعة واحدة ممتدّة، لكنّ الذي ظهر خطّان! تعطي الذرّة نتيجتين فقط مهما كان اتّجاه المغناطيس، ومع ذلك يتغيّر عدد الذرّات عند كلّ نتيجة مع الزاوية. ومن حلّ هذا اللغز نرسم كلّ حالات الكيوبت على سطح كرة واحدة: كرة بلوخ.",
+   "هذه المحاضرة الثانية من مقرّر كامل في الحوسبة الكمّيّة (quantum computing)، بالعربية الفصحى، من فوتون واحد إلى حدود البحث. نشرح كلّ كلمة في مكانها، وكلّ معادلة ومعناها الفيزيائيّ: الطور المشترك (global phase) والطور النسبيّ (relative phase)، ثمّ كرة بلوخ (Bloch sphere) ومتّجه بلوخ (Bloch vector)، ثمّ احتمال كلّ نتيجة في أيّ اتّجاه، ثمّ التصوير المقطعيّ للحالة (quantum state tomography). وفي النهاية نختبر الكرة بمحاكاة لا تعرفها."
+  ],
+  "en": [
+   "In the winter of 1922, in Frankfurt, two researchers sent silver atoms between the poles of a magnet. We expect one long spot on the glass, but two lines appeared! The atom gives only two outcomes, however the magnet is turned, and yet the number of atoms at each outcome changes with the angle. The solution of this puzzle draws all states of a qubit on the surface of one sphere: the Bloch sphere.",
+   "This is the second lecture of a full course on quantum computing in standard Arabic with English captions, from one photon to the edge of research. Every word is explained where it first appears, and every equation with its physical meaning: the global phase and the relative phase, then the Bloch sphere and the Bloch vector, then the probability of each outcome in any direction, then quantum state tomography. At the end we test the sphere with a simulation that does not know it."
+  ]
+ },
+ "results": [
+  {
+   "ar": "الطور المشترك لا يغيّر أيّ احتمال، فيكفي عددان لوصف الكيوبت",
+   "en": "The global phase changes no probability, so two numbers are enough to describe a qubit"
+  },
+  {
+   "ar": "لكلّ حالة نقطة واحدة على كرة نصف قطرها واحد، ونصف القطر جاء من شرط الاستنظام",
+   "en": "Every state is one point on a sphere of radius one, and the radius comes from the normalization condition"
+  },
+  {
+   "ar": "الزاوية على السبّورة نصف الزاوية على الكرة، فالحالتان المتعامدتان نقطتان متقابلتان",
+   "en": "The angle on the board is half the angle on the sphere, so orthogonal states are opposite points"
+  },
+  {
+   "ar": "احتمال النتيجة نعم هو نصف مجموع الواحد وجيب تمام الزاوية بين متّجه بلوخ واتّجاه القياس",
+   "en": "The probability of the outcome yes is one half of one plus the cosine of the angle between the Bloch vector and the measurement direction"
+  },
+  {
+   "ar": "الأثر الذي يتركه الكيوبت فيما حوله يقصّر المسقط الأفقيّ لمتّجه بلوخ، ولا يغيّر ارتفاعه",
+   "en": "A trace that the qubit leaves in its surroundings shortens the horizontal projection of the Bloch vector and leaves its height as it was"
+  },
+  {
+   "ar": "قياس واحد لكيوبت واحد يعطي بتًّا واحدًا، مع أنّ على الكرة نقاطًا لا نهاية لها",
+   "en": "One measurement of one qubit gives one bit, although the sphere has infinitely many points"
+  }
+ ],
+ "video": {
+  "youtube_id": "eQTXKZDL31A",
+  "premiere": "2027-01-08T18:00:00Z",
+  "title_ar": "ذرّات الفضّة تعطي نتيجتين فقط! كرة بلوخ | الحوسبة الكمّيّة من الصفر، المحاضرة 2",
+  "title_en": "Silver atoms give only two outcomes! The Bloch sphere | Quantum Computing, Lecture 2 (in Arabic)",
+  "language": "ar",
+  "duration_s": 1649.9,
+  "private": true
+ },
+ "chapters": [
+  {
+   "t": 0,
+   "ar": "ذرّات الفضّة: نتيجتان فقط",
+   "en": "Silver atoms: only two outcomes"
+  },
+  {
+   "t": 234,
+   "ar": "الطور المشترك لا يظهر",
+   "en": "The global phase does not show"
+  },
+  {
+   "t": 417,
+   "ar": "نصف الزاوية",
+   "en": "Half of the angle"
+  },
+  {
+   "t": 655,
+   "ar": "كرة بلوخ",
+   "en": "The Bloch sphere"
+  },
+  {
+   "t": 962,
+   "ar": "القياس في أيّ اتّجاه",
+   "en": "A measurement in any direction"
+  },
+  {
+   "t": 1220,
+   "ar": "نختبر الكرة بالحاسوب",
+   "en": "We test the sphere on the computer"
+  },
+  {
+   "t": 1440,
+   "ar": "خلاصة المحاضرة",
+   "en": "Summary of the lecture"
+  }
+ ],
+ "files": [
+  {
+   "kind": "notes",
+   "name": "L02_notes.pdf",
+   "bytes": 314328,
+   "ar": "النصّ الكامل مع البراهين، والأشكال، وثماني مسائل مع حلولها، والمراجع",
+   "en": "Full text with proofs, figures, eight problems with solutions, references"
+  },
+  {
+   "kind": "code",
+   "name": "L02_code.zip",
+   "bytes": 1145334,
+   "ar": "محاكاة موجة ضوء في دائرة ضوئيّة لأربع وعشرين حالة (من معادلة الموجة وحدها)، وقياسها في ثلاثة اتّجاهات ثمّ في اتّجاه رابع، ورسم الأشكال",
+   "en": "Simulation of a light wave in a photonic circuit for 24 states (from the wave equation alone), measured in three directions and then in a fourth one, and the figures"
+  },
+  {
+   "kind": "cover",
+   "name": "L02_cover.jpg",
+   "bytes": 332192
+  },
+  {
+   "kind": "captions_ar",
+   "name": "L02_ar.srt",
+   "bytes": 40223
+  },
+  {
+   "kind": "captions_en",
+   "name": "L02_en.srt",
+   "bytes": 37449
+  }
+ ],
+ "references": [
+  {
+   "text": "W. Gerlach, O. Stern, Der experimentelle Nachweis der Richtungsquantelung im Magnetfeld, Z. Phys. 9, 349 (1922).",
+   "url": "https://doi.org/10.1007/BF01326983"
+  },
+  {
+   "text": "M. Bauer, The Stern-Gerlach experiment, translation of: “Der experimentelle Nachweis der Richtungsquantelung im Magnetfeld”, arXiv:2301.11343 (2023).",
+   "url": "https://arxiv.org/abs/2301.11343"
+  },
+  {
+   "text": "B. Friedrich, D. Herschbach, Stern and Gerlach: how a bad cigar helped reorient atomic physics, Physics Today 56 (12), 53 (2003).",
+   "url": "https://doi.org/10.1063/1.1650229"
+  },
+  {
+   "text": "G. E. Uhlenbeck, S. Goudsmit, Ersetzung der Hypothese vom unmechanischen Zwang durch eine Forderung bezüglich des inneren Verhaltens jedes einzelnen Elektrons, Naturwissenschaften 13, 953 (1925).",
+   "url": "https://doi.org/10.1007/BF01558878"
+  },
+  {
+   "text": "R. Frisch, E. Segrè, Über die Einstellung der Richtungsquantelung. II, Z. Phys. 80, 610 (1933).",
+   "url": "https://doi.org/10.1007/BF01335699"
+  },
+  {
+   "text": "F. Bloch, Nuclear induction, Phys. Rev. 70, 460 (1946).",
+   "url": "https://doi.org/10.1103/PhysRev.70.460"
+  },
+  {
+   "text": "R. P. Feynman, F. L. Vernon, R. W. Hellwarth, Geometrical representation of the Schrödinger equation for solving maser problems, J. Appl. Phys. 28, 49 (1957).",
+   "url": "https://doi.org/10.1063/1.1722572"
+  },
+  {
+   "text": "M. Steffen et al., State tomography of capacitively shunted phase qubits with high fidelity, Phys. Rev. Lett. 97, 050502 (2006).",
+   "url": "https://doi.org/10.1103/PhysRevLett.97.050502"
+  },
+  {
+   "text": "A. S. Holevo, Bounds for the quantity of information transmitted by a quantum communication channel, Probl. Inf. Transm. 9, 177 (1973).",
+   "url": null
+  }
+ ]
+}

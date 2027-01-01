@@ -1,0 +1,155 @@
+{
+ "course": {
+  "ar": "الحوسبة الكمّيّة: من الصفر إلى حدود البحث",
+  "en": "Quantum computing: from zero to the edge of research"
+ },
+ "kind": "lecture",
+ "lecture": 1,
+ "title": {
+  "ar": "فوتون واحد وطريقان",
+  "en": "One photon, two paths"
+ },
+ "question": {
+  "ar": "سددنا طريقًا، فوصل الضوء إلى مكان لم يكن يصل إليه. كيف؟",
+  "en": "We blocked a path, and light arrived where none had arrived before. How?"
+ },
+ "needs": {
+  "ar": "الجمع والضرب ومبرهنة فيثاغورس، وجيب التمام",
+  "en": "Addition, multiplication, the theorem of Pythagoras and the cosine"
+ },
+ "summary": {
+  "ar": [
+   "في منتصف الثمانينيّات، قرب باريس، كان ثلاثة باحثين يعدّون فوتونات الضوء واحدًا بعد واحد. جعلوا أمام الفوتون طريقين، وضبطوا الجهاز حتّى لا يصل أيّ فوتون إلى أحد المخرجين. فإذا سددنا أحد الطريقين، وصلت إلى هذا المخرج فوتونات! ومن حلّ هذا اللغز نصل إلى الكيوبت، وهو أساس الحاسوب الكمّيّ.",
+   "هذه المحاضرة الأولى من مقرّر كامل في الحوسبة الكمّيّة (quantum computing)، بالعربية الفصحى، من فوتون واحد إلى حدود البحث. نشرح كلّ كلمة في مكانها، وكلّ معادلة ومعناها الفيزيائيّ: سعة الاحتمال (probability amplitude) والطور (phase) وقاعدة بورن (Born rule)، ثمّ الكيوبت (qubit) والتراكب (superposition)، ثمّ بوّابة هادامار (Hadamard gate) والتداخل (interference)، ثمّ القياس بلا تفاعل (interaction-free measurement). وفي النهاية نختبر القواعد بمحاكاة لا تعرفها."
+  ],
+  "en": [
+   "In the middle of the nineteen eighties, near Paris, three researchers were counting photons one after another. They gave the photon two paths, and set the device so that no photon reached one of the two exits. If we block one of the paths, photons arrive at that exit! The solution of this puzzle leads us to the qubit, the foundation of the quantum computer.",
+   "This is the first lecture of a full course on quantum computing in standard Arabic with English captions, from one photon to the edge of research. Every word is explained where it first appears, and every equation with its physical meaning: the probability amplitude, the phase and the Born rule, then the qubit and superposition, then the Hadamard gate and interference, then the interaction-free measurement. At the end we test the rules with a simulation that does not know them."
+  ]
+ },
+ "results": [
+  {
+   "ar": "الطبيعة تجمع السعات أوّلًا ثمّ تربّع، فقد تلغي سعةُ طريقٍ سعةَ الطريق الآخر",
+   "en": "Nature adds amplitudes first and squares afterwards, so the amplitude of one path can cancel that of the other"
+  },
+  {
+   "ar": "حالة الكيوبت سعتان، ألفا وبيتا، ومجموع مربّعي طوليهما واحد",
+   "en": "The state of a qubit is two amplitudes, alpha and beta, and their squared lengths add up to one"
+  },
+  {
+   "ar": "إشارة الناقص في بوّابة هادامار يفرضها شرط واحد: لا يضيع فوتون",
+   "en": "The minus sign of the Hadamard gate is forced by one condition: no photon is lost"
+  },
+  {
+   "ar": "التراكب يختلف عن طريق واحد لا نعرفه: في التراكب يساوي احتمال المخرج صفر مربّع جيب التمام لنصف الطور، وفي الطريق الواحد المجهول يبقى نصفًا دائمًا",
+   "en": "Superposition differs from one path that we do not know: in superposition the probability of exit 0 is the squared cosine of half the phase, with one unknown path it is always one half"
+  },
+  {
+   "ar": "كلّ معرفة بالطريق تُنقص وضوح الأهداب، ومجموع مربّعيهما لا يزيد على واحد",
+   "en": "Every bit of knowledge about the path costs fringe visibility, and the sum of their squares never exceeds one"
+  }
+ ],
+ "video": {
+  "youtube_id": "bGHlqjWnt-8",
+  "premiere": "2027-01-05T18:00:00Z",
+  "title_ar": "سددنا طريقًا، فوصل الضوء! | الحوسبة الكمّيّة من الصفر، المحاضرة 1",
+  "title_en": "We blocked a path, and the light arrived! | Quantum Computing from Zero, Lecture 1 (in Arabic)",
+  "language": "ar",
+  "duration_s": 1382.6,
+  "private": true
+ },
+ "chapters": [
+  {
+   "t": 0,
+   "ar": "فوتون واحد وطريقان",
+   "en": "One photon, two paths"
+  },
+  {
+   "t": 169,
+   "ar": "الاحتمال لا يكفي",
+   "en": "Probability is not enough"
+  },
+  {
+   "t": 296,
+   "ar": "السعة",
+   "en": "The amplitude: a number we draw as an arrow"
+  },
+  {
+   "t": 553,
+   "ar": "حالة الكيوبت",
+   "en": "The state of a qubit"
+  },
+  {
+   "t": 777,
+   "ar": "البوابة والتداخل",
+   "en": "The gate and interference"
+  },
+  {
+   "t": 1082,
+   "ar": "نمتحن القواعد",
+   "en": "We test the rules on the computer"
+  },
+  {
+   "t": 1202,
+   "ar": "ماذا بقي معنا؟",
+   "en": "Summary of the lecture"
+  }
+ ],
+ "files": [
+  {
+   "kind": "notes",
+   "name": "L01_notes.pdf",
+   "bytes": 390107,
+   "ar": "النصّ الكامل مع البراهين، والأشكال، وستّ مسائل مع حلولها، والمراجع",
+   "en": "Full text with proofs, figures, six problems with solutions, references"
+  },
+  {
+   "kind": "code",
+   "name": "L01_code.zip",
+   "bytes": 1420509,
+   "ar": "محاكاة موجة ضوء في دائرة ضوئيّة (من معادلة الموجة وحدها)، ونقرات فوتون بعد فوتون، ورسم الأشكال",
+   "en": "Simulation of a light wave in a photonic circuit (from the wave equation alone), clicks photon by photon, and the figures"
+  },
+  {
+   "kind": "cover",
+   "name": "L01_cover.jpg",
+   "bytes": 366257
+  },
+  {
+   "kind": "captions_ar",
+   "name": "L01_ar.srt",
+   "bytes": 34142
+  },
+  {
+   "kind": "captions_en",
+   "name": "L01_en.srt",
+   "bytes": 31650
+  }
+ ],
+ "references": [
+  {
+   "text": "P. Grangier, G. Roger, A. Aspect, Experimental evidence for a photon anticorrelation effect on a beam splitter: a new light on single-photon interferences, Europhys. Lett. 1, 173 (1986).",
+   "url": "https://doi.org/10.1209/0295-5075/1/4/004"
+  },
+  {
+   "text": "A. Aspect, P. Grangier, G. Roger, Experimental tests of realistic local theories via Bell's theorem, Phys. Rev. Lett. 47, 460 (1981).",
+   "url": "https://doi.org/10.1103/PhysRevLett.47.460"
+  },
+  {
+   "text": "P. Kwiat, H. Weinfurter, T. Herzog, A. Zeilinger, M. A. Kasevich, Interaction-free measurement, Phys. Rev. Lett. 74, 4763 (1995).",
+   "url": "https://doi.org/10.1103/PhysRevLett.74.4763"
+  },
+  {
+   "text": "B.-G. Englert, Fringe visibility and which-way information: an inequality, Phys. Rev. Lett. 77, 2154 (1996).",
+   "url": "https://doi.org/10.1103/PhysRevLett.77.2154"
+  },
+  {
+   "text": "A. C. Elitzur, L. Vaidman, Quantum mechanical interaction-free measurements, Found. Phys. 23, 987 (1993).",
+   "url": "https://doi.org/10.1007/BF00736012"
+  },
+  {
+   "text": "M. Born, Zur Quantenmechanik der Stoßvorgänge, Z. Phys. 37, 863 (1926).",
+   "url": "https://doi.org/10.1007/BF01397477"
+  }
+ ]
+}
